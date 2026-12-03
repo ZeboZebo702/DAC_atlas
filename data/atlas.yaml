@@ -1,0 +1,25 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: dac                        # short id, lower case; ids of papers start with it ("dac2025:004")
+short: DAC
+name: Design Automation Conference
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/DAC_atlas
+site: https://zebozebo702.github.io/DAC_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at DAC (the ACM/IEEE Design Automation
+  Conference, now also called the Chips to Systems Conference), the oldest and largest conference on
+  electronic design automation, held every year since 1964.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at DAC.
+  The papers and their authors come from Crossref, the registry of DOIs, where the publishers (IEEE,
+  ACM) list every paper of the proceedings. A person is found by the name; two people with the same
+  name are kept apart when their ORCIDs (personal researcher ids) differ.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: only DAC 2025 and 2026 are in so far; keynotes, panels and session chairs are not in yet.
+talks_note: >-
+  Keynotes, panels and session chairs are not in yet; when they are, they will be shown with a label
+  and counted apart from the papers.
