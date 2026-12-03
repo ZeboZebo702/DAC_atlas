@@ -680,7 +680,7 @@ code, .mono { font-family: var(--font-mono); font-size: 0.85em; }
       S.slice().sort((a, b) => b.year - a.year || ABC.indexOf(a.c || 0) - ABC.indexOf(b.c || 0)).map(s => `<tr>${MULTI ? `<td>${esc(cOf(s).short)}</td>` : ""}<td>${s.n}</td><td>${s.web ? `<a href="${esc(s.web)}" target="_blank" rel="noopener">${s.year}</a>` : s.year}</td><td>${esc(s.place || "")}</td><td class="num">${s.papers || "—"}</td>` +
         `<td class="num">${s.talks ? "+" + s.talks : ""}</td>` +
         `<td><span class="bar" style="width:${Math.round(60 * s.papers / maxN)}px"></span>` +
-        `${s.has ? "" : ` <span class="muted">${s.place ? L.upcoming : L.missing}</span>`}</td></tr>`).join("") + "</table>";
+        `${s.has ? "" : ` <span class="muted">${s.place && s.year >= new Date().getFullYear() ? L.upcoming : L.missing}</span>`}</td></tr>`).join("") + "</table>";
   }
   function stats(shown) {
     // with one conference chosen, count only its papers, talks and workshops
