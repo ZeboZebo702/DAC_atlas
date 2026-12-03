@@ -1,0 +1,599 @@
+# DAC 2026
+# source: https://api.crossref.org/works?filter=container-title:Proceedings+of+the+63rd+ACM/IEEE+Design+Automation+Conference (Crossref, fetched 2026-12-03)
+# All papers of the proceedings as the publisher lists them in Crossref, in the order of their DOIs.
+# GAP: no sessions, session chairs, keynotes or panels yet (Crossref lists the papers only).
+# Left out: 0 records with no authors (committees, chairs' message, awards page).
+Warp-STAR: High-performance, Differentiable GPU-Accelerated Static Timing Analysis through Warp-oriented Parallel Orchestration | En-Ming Huang; Shih-Hao Hung
+ModuPlace: LLM-Assisted Modular PCB Placement via Preference-Optimized Constraint Graph Generation | Yaohui Han; Beichen Li; Mingyang Zhao; Rongliang Fu; Qunsong Ye; Tinghuan Chen; Bei Yu; Tsung-Yi Ho
+PowerPath: Internal-Probe-Free Search Interval Reduction for Efficient Statistical Sequential Constraint Characterization | Junzhuo Zhou; Li Huang; Wei W Xing; Ting-Jung Lin; Lei He
+Quantum Circuit Synthesis Using an Exact T Library | Hanyu Wang; Mingfei Yu; Xinrui Wu; Jason Cong
+TDH-GNN: An Efficient Topology-driven Accelerator for Dynamic Heterogeneous GNN | Hui Yu; Wei Zhang {Wei Zhang Orcidaaaayaaacyhgccyghbe}; Ligang He; Jin Zhao {Jin Zhao Orcidaaaayaaadyecbhyhiig}; Yu Zhang {Yu Zhang Orcidaaaayaaadyahbiyiaef}; Zixiao Wang {Zixiao Wang Orcidaaaayaaacyhdbjyehcj}
+Strix: Re-thinking NPU Reliability from a System Perspective | Jiapeng Guan; Jie Zhang {Jie Zhang Orcidaaajyaaaeycddayjddb}; Hao Zhou; Ran Wei; Dean You; Hui Wang {Hui Wang Orcidaaajyaaaayeahiygggh}; Yingquan Wang; Tinglue Wang; Xudong Zhao; Jing Li {Jing Li Orcidaaaayaaacygigfyhcja}; Zhe Jiang
+GEMIR: Graph-Based Joint Modeling of Electromigration and IR Drop for Power Grid | Feng Guo; Yueyue Xi; Jingyu Jia; Jiawei Liu; Tianshu Hou; Yuyang Ye; Jianwang Zhai; Kang Zhao; Chuan Shi
+Brain-Like Hyper-Dimensional Graph Learning System with Hardware-Efficient Adaptive Sparsity | Haomin Li; Fangxin Liu; Zongwu Wang; Shiyuan Huang; Ning Yang; Chenyang Guan; Tao Yang; Xinran Liang; Li Jiang; Haibing Guan
+GEMM-GS: Accelerating 3D Gaussian Splatting on Tensor Cores with GEMM-Compatible Blending | Haomin Li; Bowen Zhu; Fangxin Liu; Zongwu Wang; Xinran Liang; Li Jiang; Haibing Guan
+A Differentiable Approach to Task Graph Partitioning: A Case Study in RTL Simulation | Aditya Das Sarma; Wan-Luan Lee; Shui Jiang; Boyang Zhang {Boyang Zhang Orcidaaaayaaacyfacbyhdfa}; Tsung-Wei Huang
+BLADE: Bi-Level Bayesian Optimization for Metal-Density-Constrained Multi-Layer Package Power/Ground Plane Synthesis | Siyuan Liang; Shanyi Li; Leilei Jin; Yuan Pu; Yushen Zhang; Zhen Zhuang; Kai-Yuan Chao; Ulf Schlichtmann; Tsung-Yi Ho
+Beyond Flat Netlist: Hierarchical Graph Representation Learning for Scalable Analysis of Sequential Circuits | Jingyi Zhou {Jingyi Zhou Orcidaaajyaaacydcefybiba}; Zhengyuan Shi; Jiaying Zhu; Ziyang Zheng; Qiang Xu
+DataFlowGen: An MLIR-based Compiler for Efficient Dataflow Accelerator Generation | Jiangnan Li; Kaixiang Zhu; Zhengyi Zhang; Lingli Wang
+KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence | Zeyu Zhu; Gang Li; Minnan Pei; Zitao Mo; Peihuan Ni; Peisong Wang; Tielong Liu; Jian Cheng
+CANNON: A CXL-Based Near-Memory Processing Architecture for Approximate Nearest Neighbor Search on Real Hardware | Ganghyun Kim; Hyeonjun An; Hyunjoon Kim; Rathijit Sen; Kangkyu Park; Jinho Baek; Kwangsik Shin; Youngpyo Joo; Kwanghyun Park
+ExQuant: Global Expert Ranking-Guided Mixed-Precision Quantization for Efficient MoE Inference | Chenyang Guan; Fangxin Liu; Junjie Wang; Ning Yang; Haibing Guan
+FlashFPS: Efficient Farthest Point Sampling for Large-Scale Point Clouds via Pruning and Caching | Yuzhe Fu; Hancheng Ye; Cong Guo; Junyao Zhang; Qinsi Wang; Yueqian Lin; Changchun Zhou; Hai Li; Yiran Chen
+Optimizing Dynamic-Shape Neural Networks: A Unified Approach to Adaptive Tuning | Zheng Zhang; Donglin Yang; Xiaobo Zhou; Yili Gong; Dazhao Cheng
+C2C-Explorer: An Exploration Framework for Chip-to-Chip Interconnect Architectures in LLM Cloud Computing Systems | Jiayi Li; Di Wu; Qingxu Li; Hongxiao Zhao; Jiaqi Yang; Anjunyi Fan; Wenbin Zhang; Boqiang Wu; Shuting Liu; Shifeng Fang; Jianbo Dong; Dimin Niu; Bonan Yan
+LegoTherm: Modular and Reusable Thermal Model for Chiplet-based Heterogeneous Integration | Pengju Chen; Dan Niu; Depeng Xie; Gang Wang; Chen Wu; Wei W Xing; Lei He
+PFGEMM: Fully Exploiting the Parallelism of SpGEMM With Element-Wise Out-of-Order Execution Flow and Prefix Decomposition of Indices | Yufeng Gao; Chen Zhang {Chen Zhang Orcidaaaayaaabyjdebyjccx}; Shuyao Cheng; Di Huang; Zhipeng Zhao; Xuehai Zhou
+PRO-V-R1: Reasoning Enhanced Programming Agent for RTL Verification | Yujie Zhao; Zhijing Wu; Boqin Yuan; Zhongming Yu; Hejia Zhang; Wentao Ni; Chia-Tung Ho; Haoxing Ren; Jishen Zhao
+Syndrome Extraction Circuits with Near-Optimal Depths for Practical Quantum Error Correcting Code Families | Daniel Bochen Tan; J. Pablo Bonilla Ataides; Varun Menon; Jin Ming Koh; Andrei C. Diaconu; Mikhail D. Lukin
+FreeBit: Unleashing the Performance Potential of Low-Bit LLMs through PIM | Jiaxian Chen; Haoran Duan; Zhenxuan Ou; Qin Chen; Shangyu Wu; Kecheng Huang; Rui Mao; Yi Wang {Yi Wang Orcidaaaayaaacyfhhdydibh}
+TRIDENT: An End-to-End Streaming Accelerator for TriSpGEMM | Yiyue Hu; An Hu; Hui Guo; Luchen Zhou; Yongzhang Nie; Runzhang Mao; Gaoyang Zhao; Xia Zhao; Yongwen Wang
+RISCSmith: Finding RISC-V CPU Bugs via Rich Instruction Construction and On-the-fly Differential Analysis | Xudong Zhang; Yuanliang Chen; Zehong Yu; Zhen Yan; Fuchen Ma; Dalong Shi; Yu Jiang
+Neural Domain Decomposition for Scalable Multi-Physics: Chip-Scale Thermal-Stress Analysis | Min-Chul Park; Ji-Hye Lee; Hong-hyun Park; In Huh; Sungyeop Lee; Hyunjae Jang {Hyunjae Jang Orcidaaajyaaaiyhicjyjcbd}; Giyong Hong; Seokki Lee; Changwook Jeong; Young-Gu Kim; Dae Sin Kim
+ROSA: Robust and Energy-Efficient Microring-Based Optical Neural Networks via Optical Shift-and-Add and Layer-Wise Hybrid Mapping | Huifan Zhang; Yun Hu; Caizhi Sheng; Yurui Qu; Pingqiang Zhou
+Per Flow Asynchronous Traffic Shaping in Time Sensitive Networking | Wenxue Wu; Tong Zhang; Wanchun Jiang; Wufan Wang; Zhen Li; Fengyuan Ren
+Finding Behavior Bugs in IoT Messaging Protocols with Automated Oracle Generation and Monitoring | Qingpeng Du; Zhengxiong Luo; Yuanliang Chen; Fuchen Ma; Yu Jiang
+LLMVA: LLMs Empowered Verilog-A Iterative for MRAM Design Technology Co-Optimization | Jiongzhe Su; Quanhai Zhu; Jie Zhou; Xiangyi Meng; Haoran Du; Huanghui Wang; Yusheng Yin; Bo Liu {Bo Liu Orcidaaaayaaacyaijeybafe}; Yan Cui; Hugo Jiang; Hao Cai
+TRACE: Learning to Compute on Circuit Graphs | Ziyang Zheng; Jiaying Zhu; Jingyi Zhou {Jingyi Zhou Orcidaaajyaaacydcefybiba}; Qiang Xu
+TernaInfer: Pushing the Compression Boundary of Ternary LLMs towards 1.58-Bit GPU Inference | Jie Gu {Jie Gu Orcidaaajyaaafyigjayjbhb}; Edwin Hsing-Mean Sha; Longshan Xu; Yuhong Song; Yunfan Chi; Qingfeng Zhuge
+S2CIM: A Secure-Computation and Secure-Storage Compute-in-Memory Architecture with Circuit-Algorithm Co-Design for Efficient and Trustworthy Edge Inference | Hanyong Shao; Zhiyuan Ning; Wenshuai Yao; Runteng Zhu; Wenpu Luo; Xiaolei Wang; Xunzhao Yin; Meng Li; Kechao Tang; Ru Huang {Ru Huang Orcidaaaayaaacyhcjgyiefe}
+Pushing the Limits of Inverse Lithography with Generative Reinforcement Learning | Haoyu Yang; Haoxing Ren
+CryoZip: An Efficient Cryogenic Compressor for Quantum Error Correction Syndromes | Guanchen Tao; Alexander Knapen; Jacob Mack; Gokul Subramanian Ravi; Qirui Zhang; Mehdi Saligane; Dennis Sylvester
+Exploiting Per-Core Leakage: Electromagnetic Side-Channel Monitoring of Multicore Architectures | Daehyeon Bae; Sujin Park; Insup Lee; Younggiu Jung; Kyeongsik Lee; HeeSeok Kim; Seokhie Hong
+Miter-Aware LUT Mapping: Aligning Structure and Solvability for Efficient Logic Equivalence Checking | Jiaying Zhu; Zhengyuan Shi; Mengxia Tao; Kezhi Li; Min Li; Qiang Xu
+iHyperG: Incremental Hypergraph Partitioning on GPU | Wan-Luan Lee; Aditya Das Sarma; Che Chang; Chih-Chun Chang; Tsung-Wei Huang
+Sandwich: Joint Configuration Search and Hot-Switching for Efficient CPU LLM Serving | Juntao Zhao; Jiuru Li; Chuan Wu
+EdgeSC: Universal Stochastic Computing Architecture for Efficient Edge Detection | Xincheng Feng; Wenyong Zhou; Taiqiang Wu; Zhengwu Liu; Meng Li; Ngai Wong
+A Locality-Aware Temporal Motif Mining Accelerator with Chunk-Based Search Tree Expansion | Yinbo Hou; Hao Qi; Jin Zhao {Jin Zhao Orcidaaaayaaadyecbhyhiig}; Yu Zhang {Yu Zhang Orcidaaaayaaadyahbiyiaef}; Yiling Lu; Hui Yu; Longlong Lin; Wenbin Jiang; Xiaofei Liao; Hai Jin
+PCBgen: Self-Evolving LLM Agent for Specification-to-Schematic PCB Design with Parameter Tuning | Yiming Zhang {Yiming Zhang Orcidaaaayaaadyejfiyejgx}; Yangbo Wei; Zhangqi Huang; Yuhao Gao; Ting-Jung Lin; Jinmei Lai; Chen Wu; Lei He
+PREBA: A Hardware/Software Co-Design for Multi-Instance GPU based AI Inference Servers | Jiin Kim; Gwangoo Yeo; Yujeong Choi; Minsoo Rhu
+SpecMoE: A Fast and Efficient Mixture-of-Experts Inference via Self-Assisted Speculative Decoding | Jehyeon Bang; Eunyeong Cho; Ranggi Hwang; Jinha Chung; Minsoo Rhu
+HierPAS: Accelerating Video Generation Models with Hierarchical Precision and Adaptive Sparsity | Changxu Liu; Yifan Song; Ruibin Chen; Fan Yang {Fan Yang Orcidaaaayaaadycbgeyibhf}
+3D-ReSAC: A Near-3D-Stacked-DRAM Processor with Area-Efficient Sequential Refresh-Skip and High-Link-Utilization ArrowMesh Communication for Fast Low-batch LLM Inference | Wenbin Jia; Haocheng Li; Xiang Li; Xinyuan Lin; Yongpan Liu
+Learning the "Why": Causal-Aware Learning in Explainable and Efficient CPU Design Optimization | Yiyang Zhao; Tianning Gao; Hongyang Pan; Liangji Wu; Yiming Wei; Zhaori Bi; Changhao Yan; Xuan Zeng {Xuan Zeng Orcidaaaayaaacyiajhyeafd}
+ZK-Flex: A Flexible and Scalable Framework for Accelerating Zero-Knowledge Proofs | Adiwena Putra; Cuong Manh Duong; Anh Quang Pham; Joo-Young Kim
+CellE: Automated Standard Cell Library Extension via Equality Saturation | Yi Ren; Yukun Wang; Xiang Meng; Guoyao Cheng; Baokang Peng; Lining Zhang; Yibo Lin; Runsheng Wang; Guangyu Sun
+SiTA: Exploiting Sparsity in Tensor-Product for Accelerating Quantum Readout Error Mitigation | Hanyu Zhang; Zhiwei Ye; Liqiang Lu; Kaiwen Zhou; Fangxu Guo; Siwei Tan; Fangxin Liu; Size Zheng; Jianwei Yin
+HiBand: A Hierarchical Bandwidth-Aware HB-DRAM Accelerator with Array-Level Co-Execution and Reconfigurable NoC for LLM Inference | Huanyu Wang; Yang Wang {Yang Wang Orcidaaaayaaacyicjdyiiib}; Yutong Su; Jiaxin Yang; Yang Hu; Shouyi Yin
+PRS: An Efficient Parallel SAT Framework | Zhihan Chen; Xindi Zhang; Yuhang Qian; Congyi Zhang; Shaowei Cai
+Parallel Combinational Equivalence Checking via Sweeping-based Task Scheduling | Zhihan Chen; Congyi Zhang; Shaohuang Chen; MengYu Zhao; Shaowei Cai
+Throughput-Oriented Speculative Decoding via Intra-Device Parallelism | Zehua Li; Zijian Zhu; Zhanhong Tan; Fei Ren; Kaisheng Ma
+SkiST: Memory-Efficient Fine-Tuning of Spiking Neural Networks via Spatio-Temporal Adaptation | Zhibai Huang; James Yen; Zhixiang Wei; Yun Wang; Fangxin Liu; Zhengwei Qi
+A Remote Side-Channel Attack on Post-Quantum Key Encapsulation Mechanisms: A Case Study of ML-KEM on Intel x86 | Mona Hashemi; Qianmei Wu; Fan Zhang; Shivam Bhasin; Trevor E. Carlson
+EtherSSD: An In-Storage Ethereum Analytics Platform with Minimized I/O and Authentication Overhead | Chenlin Ma; Yongbiao Zhu; Tianyu Wang; Jiaxian Chen; Kecheng Huang; Rui Mao; Yi Wang {Yi Wang Orcidaaaayaaacyfhhdydibh}
+Capacitive Touchscreens at Risk: Recovering Handwritten Trajectory on Smartphone via Electromagnetic Emanations | Yukun Cheng; Shiyu Zhu; Changhai Ou; Xingshuo Han; Yuan Li {Yuan Li Orcidaaajyaaajyfaheybfdx}; Shihui Zheng
+SAAP: An Efficient Spatial-Aware Analytic Partitioning Algorithm of VLSI Netlists for Parallel Routing | Chen Liu; Hongxin Kong; Lang Feng; Wenchao Qian; Wuxi Li
+BSPDN-Elite: A Comprehensive Framework for Optimizing Timing, Power and Routing Resources in BSPDN Designs | Leilei Jin; Haoyang Xu; Siyuan Liang; Zhen Zhuang; Zhou Hu; Zixiao Wang {Zixiao Wang Orcidaaajyaaaayibhjyajjg}; Bei Yu; Rongmei Chen; Tsung-Yi Ho
+TAG: A Topology-Aware Architecture for Configurable and Memory-Efficient GNN Acceleration | Ruoheng Yao; Yichen Ouyang; Wenneng Jiang; Tianji Wang; Yangyi Zhang; Zhiyue Gao; Zhiyong Lai; Lei Chen {Lei Chen Orcidaaaayaaadydfgiyeegi}; Fengwei An
+SpecANNS: Accelerating Graph-based Approximate Nearest Neighbor Search with Speculative In-Storage Computing | Yi Wang {Yi Wang Orcidaaaayaaacyfhhdydibh}; Yongxin Shen; Yongbiao Zhu; Tianyu Wang; Chenlin Ma; Jiaxian Chen; Kecheng Huang; Rui Mao
+Lyra: A Hardware-Accelerated RISC-V Verification Framework with Generative Model-Based Processor Fuzzing | Juncheng Huo; Yunfan Gao; Xinxin Liu; Sa Wang; Yungang Bao; Xitong Gao; Kan Shi
+Network Design for Wafer-Scale Systems with Wafer-on-Wafer Hybrid Bonding | Patrick Iff; Tommaso Bonato; Maciej Besta; Luca Benini; Torsten Hoefler
+Advancing Macro Placement: Integrating Proven Design Practices with Reinforcement Learning | Hsin-Chuan Kuo; Chia-Wei Chen; Yi-Ying Liao; Tai-Yu Cheng; Bo-Jiun Hsu; Sheng-Tai Tseng; Chun-Chih Yang; Kun-Chin Huang; Tai-Lai Tung
+TriMoE: Augmenting GPU with AMX-Enabled CPU and DIMM-NDP for High-Throughput MoE Inference via Offloading | Yudong Pan; Yintao He; Tianhua Han; Lian Liu; Shixin Zhao; Zhirong Chen; Mengdi Wang; Cangyuan Li; Yinhe Han; Ying Wang
+LATTE: Legality-Assured Differentiable Timing-Driven Detailed Placement | Jing Mai; Yi-Chen Lu; Yibo Lin; Haoxing Ren
+Sparsity- and Tolerance-Aware Temporally Redundant Neural Networks | Kyoji Awaki; Ali Haider Alvi; Yamato Saikawa; Shogo Semba; Yuichi Okuyama; Hiroshi Saito; Hirohide Demura; Yuta Takahashi; Sumio Morioka; Yoichi Tomioka
+Crystal-KV: Efficient KV Cache Management for Chain-of-Thought LLMs via Answer-First Principle | Zihan Wang; Cheng Tang; Lei Gong {Lei Gong Orcidaaaayaaacyidjbyffcg}; Cheng Li {Cheng Li Orcidaaaayaaabyhageygbca}; Chao Wang {Chao Wang Orcidaaaayaaacyjeadyffhf}; Teng Wang; Wenqi Lou; Xuehai Zhou
+ChiPlanner: Physically-Aware and Timing-Driven Design Planner for 2.5D Multi-Chiplet Systems | Zixuan Li; Kanglin Tian; Fan Hu; Zirui Li; Xinyue Wu; Hengyuan Zhang; Shixin Chen; Jianwang Zhai; Xinfei Guo; Kang Zhao
+AHASD: Asynchronous Heterogeneous Architecture for LLM Adaptive Drafting Speculative Decoding on Mobile Devices | Zirui Ma; Zhihua Fan; Wenxing Li; Haibin Wu; Fulin Zhang; Wenming Li; Xiaochun Ye
+CODA: COoperative register Distribution and Arbitration among Partitioned GPU Sub-Cores | Bo Yuan; Sheng Liu; Yang Guo; Zekun Jiang; Jianfeng Cui
+Toki: Profiling HBM Performance on FPGA Systems with RISC-V Soft Cores and PCIe Host DMA Traffic | Andrea Galimberti; Andrea Motta; Gianni Antichi; Davide Zoni
+LiPCon: A Physics-Aware Spatially Resolved Light Penetration Compensation Method for Low-Cost 3D-Printed Microfluidics | Yushen Zhang; Siyuan Liang; Tsun-Ming Tseng; Ulf Schlichtmann
+ChiSER: Surrogate-Enhanced Resource-aware Exploration of Chiplet-based Deep Neural Network Accelerators | Yi-Cheng Lo; Siva Satyendra Sahoo
+PAGE: Processing-Using-DRAM Architecture-Circuits Co-Optimization for Efficient Acceleration of General Matrix-Vector Multiplication | Yifan He; Hyung Joon Byun; Jimin Lee; Do-Yoon Lim; Houxiang Ji; Jungmin Choi; Hoshik Kim; Jae-sun Seo
+PS-CAM: An Efficient Content-addressable Memory based Accelerator for Point Search in Point Clouds | Xipeng Lin; Shaoxuan Li; Shanshi Huang; Hongwu Jiang
+AMS Layout Automation Using Circuit-Level Analog Standard Cells and Self-Biasing Techniques in Digital PnR Tools | Wonsik Oh; Luke Theogarajan
+Activity-Aware Partitioning for Effective Multi-Threaded Event-Driven RTL Simulation | Kexing Zhou; Youwei Zhuo; Yibo Lin; Weikang Qian; Pengpeng Ren; Yun Liang
+Cachence: Fine-Grained Cache Partitioning in Both Time and Space | Liujia Li; Yuanlong Li; Yiming Yao; Jianyu Wu; Yi Fan; Jinhao Guo {Jinhao Guo Orcidaaajyaaahyfjhcygcdf}; Liren Zhu; Jie Zhang {Jie Zhang Orcidaaaayaaacygcjjyegid}; Xiaolin Wang; Yingwei Luo; Zhenlin Wang; Diyu Zhou
+VALVE: Accelerating Visible Version Searching in HTAP systems via In-Storage Computing | Yi Wang {Yi Wang Orcidaaaayaaacyfhhdydibh}; Yang Zheng; Tianyu Wang; Chenlin Ma; Jiaxian Chen; Kecheng Huang; Jianbin Qin; Rui Mao
+GWrite: Offloading Replication in Disaggregated Memory Systems | Jianglang Zhu; Mingxing Zhang; Yingdi Shan; Yongwei Wu
+HyperAnalog: Domain-Aware Hypergraph Transformer for Analog Circuit Representation Learning | Taejin Paik; Suwan Kim
+MoE-Balance: Unleashing the Full Potential of CPU-GPU Heterogeneity for Efficient MoE Inference | Tiantian Lin; Xiaohang Wang; Yingtao Jiang; Amit Kumar Singh; Kui Ren
+SCIMI: Semantic-Aware Collaborative Intrusion Detection for Multi-domain In-Vehicle Networks | Chang Zhu; Xiaohang Wang; Abla Smahi; Kaiwei Wu; Yinhe Shen; Yingtao Jiang; Amit Kumar Singh; Kui Ren
+SmartSwap: Swap-Based Memory Optimization for LLM Training under Varying Operator Sequences | Zibo Wang; Yuhang Zhou; Zhibin Wang; Shipeng Li; Xinjing Huang; Chendong Cai; Bingxu Mu; Yuqing Sun; Zhiheng Hu; Bin She; Shu You; Guanghuan Fang; Rong Gu; Wanchun Dou; Guihai Chen; Chen Tian
+MBA: Mega-Buffer Architecture Based on 1T1C IGZO eDRAM for Efficient LLM Inference | Siyuan Chen; Ruiqi Chen; Jiaqi Li; Shiyang Li {Shiyang Li Orcidaaajyaaafydjdiyfhdb}; Ao Shi; Yiyang Chen; Yi Xiao; Zhuohua Tang; Lifeng Liu; Peng Huang
+AsymCheck: Asymmetric Partitioned Checkpointing for Efficient Large Language Model Training | Zhangqiang Ming; Yuchong Hu; Zhiyuan Luo; Patrick P. C. Lee; Yuanhao Shu; Xinjue Zheng; Wenxiang Zhou; Dan Feng
+The Phantom of PCIe: Constraining Generative Artificial Intelligences for Practical Peripherals Trace Synthesizing | Zhibai Huang; Chen Chen {Chen Chen Orcidaaaayaaacyiggiyfdjb}; James Yen; Yihan Shen; Yongchen Xie; Zhixiang Wei; Kailiang Xu; Yun Wang; Fangxin Liu; Tao Song; Mingyuan Xia; Zhengwei Qi
+FlexiCTS: CPPR-Aware 3D Clock Tree Synthesis for Face-to-Face Bonded ICs | Shanyi Li; Leilei Jin; Siyuan Liang; Zhen Zhuang; Rongmei Chen; Bei Yu; Tsung-Yi Ho
+Duplication-Aware Retiming and Cell Interface Redesign for Superconductor Circuit Minimization | Panagiotis Papanikolaou; Alex Vanasse; Haoran Jin; Georgios Tzimpragos; Jennifer Volk
+LeGend: A Data-Driven Framework for Lemma Generation in Hardware Model Checking | Mingkai Miao; Guangyu Hu; Wei Zhang {Wei Zhang Orcidaaaayaaacyhgccyghbe}; Hongce Zhang
+Onyx: Efficient Transaction Processing with Real Processing-in-Memory Prototypes | Menglei Chen; Yixiao Wang; Yu Hua
+MappingEvolve: LLM-Driven Code Evolution for Technology Mapping | Rongliang Fu; Yi Liu; Qiang Xu; Tsung-Yi Ho
+Amoeba: Runtime Tensor Parallel Transformation for LLM Inference Services | Haoyu Chen; Xue Li; Kun Qian; Yu Guan; Jin Zhao {Jin Zhao Orcidaaaayaaacyjiahycgei}; Xin Wang
+DRCA: Reliable Bitwise Logic in DRAM via Dual-Rail Compute and Access | Yuxuan Qin; Chuxiong Lin; Shuo Yan; Guoming Rao; Weiguang Sheng; Weifeng He
+CUTEv2: Unified and Configurable Matrix Extension for Diverse CPU Architectures with Minimal Design Overhead | Jinpeng Ye; Chongxi Wang; Wenqing Li; Bin Yuan; Shiyi Wang; Fenglu Zhang; Junyu Yue; Jianan Xie; Yunhao Ye; Haoyu Deng; Yingkun Zhou; Xin Cheng; Fuxin Zhang; Jian Wang
+From Fluid Dynamics to Chip Design: PDE Foundation Model Address Data Bottleneck in 3D-ICs Thermal Simulation | Zhen Huang; Xin HaiYang; Dongming Jiang; Yangbo Wei; Hong Wang; Yang Wenkai; Yu Zhang {Yu Zhang Orcidaaaayaaadybbaayeidf}; Wei W Xing; Ting-Jung Lin; Lei He
+cuPilot: A Strategy-Coordinated Multi-agent Framework for CUDA Kernel Evolution | Jinwu Chen; Qidie Wu; Bin Li; Lin Ma; Xin Si; Yang Hu; Jun Yang
+Multi-GPU Tensor-Level Fusion and Adaptive Memory Management for Private Inference | Homer Gamil; Michail Maniatakos
+Closing the Loop: Hybrid NAS Guided by Analytical and Hardware-Calibrated Quantum Cost Modeling | Muhammad Kashif; Alberto Marchisio; Muhammad Shafique
+Florella: Accelerating Graph Neural Networks by Sliding Reduction Convention and Flexible Architecture | Xiaobo Lu; Jianbin Fang; Lin Peng; Yang Liu {Yang Liu Orcidaaajyaaabyedeiyijfd}; Yixiang Di; Chun Huang
+COLA: Enabling Low-latency Reads for Flash-based SSDs via Code Length Adaptation | Zhengyao Ding; Dingxin Wang; Xiaolu Li; Patrick P. C. Lee; Lingling Song; Rui Lu; Yichen Zhang; Yuchong Hu; Dan Feng
+Knowledge-Driven Hybrid SSD Management Enhanced by Fine-Tuned LLMs | Qian Wei; Yi Li {Yi Li Orcidaaaayaaacybjajygcdj}; Zehao Chen; Tianren Zhou; Zhaoyan Shen {Zhaoyan Shen Orcidaaaayaaabyjfcgyggde}; Dongxiao Yu; Bingzhe Li
+Stateful Embedded Fuzzing Using Peripheral-Accurate SystemC Virtual Prototypes | Chiara Ghinami; Igor Pontes Tresolavy; Luis Seibt; Nils Bosbach; Rainer Leupers
+AttestLLM: Efficient Attestation Framework for Billion-scale On-device LLMs | Ruisi Zhang; Yifei Zhao; Neusha Javidnia; Mengxin Zheng; Farinaz Koushanfar
+Faster-MoA: Low-Latency Tree-Structured MoA Serving with Early Exit and Agent-Aware Prefill-Decode Overlap | Zijun Wang; Yijiahao Qi; Hanqiu Chen; Zishen Wan; Gongjin Sun; Dongyang Li; Shuyi Pei; Cong Hao
+AMBER: A Unified Accelerator for Multi-Precision LLM Inference Exploiting Bit-Level Redundancy and Reconfigurability | Yubin Qin; Yang Wang {Yang Wang Orcidaaaayaaacyicjdyiiib}; Zhiwei Lin; Yushu Zhao; Xiaolong Yang; Zhiheng Yue; Huiming Han; Yang Hu; Shouyi Yin
+TorR: Towards Brain-Inspired Task-Oriented Reasoning via Cache-Oriented Algorithm-Architecture Co-design | Hyunwoo Oh; SungHeon Jeong; Suyeon Jang; Hanning Chen; Sanggeon Yun; Tamoghno Das; Mohsen Imani
+Differentiable Fill Insertion with Explicit Delay Optimization | Jinoh Cho; Jinmo Ahn; Jakang Lee; Jaeseung Lee; Seonghyeon Park; Seokhyeong Kang
+Mask-Guided Diffusion with Process-Aware Metric Optimization for Long-Tailed Wafer Defect Analysis | Yumeng Liu; Qian Jin; Xiaotian Qiu; Qi Sun {Qi Sun Orcidaaaayaaabyfbfdyggji}; Cheng Zhuo
+Cache Where It Counts: Towards Workload-Aware I/O Coordination for NUMA Storage Systems | Wenda Tang; Yanwen Wang; Yiduo Wang; Jie Wu
+ASG-MOENN: Adaptive Sparsely-Gated Mixture of Experts Neural Network for Digital Predistortion in Quadrature Switched-Capacitor Power Amplifiers | Jiayu Yang; Wending Zhao; Yicheng Li; Yinyin Lin; Yun Yin; Hongtao Xu
+TRINE: A Token-Aware, Runtime-Adaptive FPGA Inference Engine for Multimodal AI | Hyunwoo Oh; Hanning Chen; Sanggeon Yun; Yang Ni; Suyeon Jang; Behnam Khaleghi; Fei Wen; Mohsen Imani
+EmuDRop: A Minimalistic, Hardware-based Emulation Detection Approach through Intel Reserved Opcodes | Kaiyuan Rong; Ke Fang; Pengfei Qiu; Dapeng Ju; Dongsheng Wang
+LiveVLM: Efficient Online Video Understanding via Streaming-Oriented KV Cache and Retrieval | Zhenyu Ning; Guangda Liu; Qihao Jin; Chengwei Li; Wenchao Ding; Minyi Guo; Jieru Zhao
+SAEM: Stage-Aware Expert Management for Memory-Efficient MoE Inference in Chain-of-Thought Reasoning | Yujie Zhang; Bin Gao; Tulika Mitra
+CLUE-ECC: Low-Cost LPDDR6 Reliability Enhancement by Integrating System ECC with On-Die ECC | Youngbae Kong; Jae-Youn Hong; Jongwoo Jeon; Junki Lee; Young Jung Kang; Joon-Sung Yang
+SPADE: An Input-Adaptive Sparse Attention Engine for Fast Video Diffusion Models Inference | Shanghao Liu; Renze Chen; Size Zheng; Yuanqiang Liu; Yun Liang; Hailong Yang
+MistleTunnel: Attacking KASLR on Apple M-Series Silicon with a Novel TLB Side Channel | Hanyin Liu; Jin Wu; Rihui Sun; Kaiyuan Rong; Hongpei Zheng; Yun Chen; Jian Dong; Dongsheng Wang
+ZipFloat: An Ultra-fast and Lossless Floating-Point Compressor for LLM Inference Systems | Shihao Wang; Xiangyu Zou; Wen Xia; Hao Hu
+IdealSim: Efficient Ideal Scenario Modeling for Processor Upper-Bound Performance Analysis | Yibo Zhang; Lei Gong {Lei Gong Orcidaaaayaaadybegfyadej}; Cheng Li {Cheng Li Orcidaaaayaaabyhageygbca}; Teng Wang; Wenqi Lou; Xuehai Zhou
+DiffDEG: Diffusion-Enhanced Design Evolution Graph Representation Learning for Post-Layout Optimization | Jiajie Xu; Leilei Jin; Ziyue Han; Yanlong Mao; Liangji Wu; Chenpu Shi; Yunfan Zuo; Lizheng Ren; Hao Yan; Xingquan Li; Longxing Shi
+MALIWAN: Performance and Energy Efficiency Co-Optimization of GEMM on Versal ACAP Architectures | Ilias Papalamprou; Dimosthenis Masouros; Ioannis Loudaros; Francky Catthoor; Dimitrios Soudris
+FreeZone: An On-Device Out-of-Order Writes Reordering Scheme for Consumer Zoned Storage | Dingcui Yu; Mengyang Ma; Tianyu Ren; Hongyu Zhu; Xinghui Duan; Yina Lv; Lei Qiao; Liang Shi
+RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing | Dan Chen; Huize Li; Zhaoying Li; Huiying Lan; Xiang Liu {Xiang Liu Orcidaaajyaaagyiffaydhgh}; Zerui Li; Dan Wu; Bin Gao; Tulika Mitra
+Early Design Stage Thermal Prediction and Optimization: Machine-Learning Driven Approach | Chanhee Jeon; Munwon Lee; Taewhan Kim
+AlphaPlacer: Analog Placement Enhanced by Monte Carlo Tree Search | Yapeng Li; Peng Xu {Peng Xu Orcidaaajyaaajyfggjyibag}; Mingzi Wang; Tinghuan Chen
+Provably Probabilistic Safe Controller Synthesis for Vision-Based Neural Network Control Systems | Qianlong Hu; Hanrui Zhao; Liqian Chen; Zhengfeng Yang; Banghu Yin; Ji Wang
+A Correlation-Aware GKP Decoder for Fault-Tolerant Continuous-Variable Photonic Quantum Computers | Ryosuke Matsuo; Junichiro Kadomoto
+Unified Rail-Signal Co-Design for Multilayer PCBs: Resource Allocation, IR-Drop, and Routability | Wei-Kai Huang; Jhih-Jie Lee; Yao-Wen Chang; Yang Lu; Jerry Bai; Bin-Chyi Tseng
+PIANO: Physics-Informed Admittance Neural Operator for Fast Power Integrity Analysis in 3D IC | Xiangqiao Meng; Siyuan Miao; Yiming Zhang {Yiming Zhang Orcidaaaayaaadyejfiyejgx}; Min Gao; Zhen Zhuang; Wei W Xing; Chen Wu; Lei He
+sMoE: Elastic MoE-Based Inference with Serverless Computing via Fine-grained Expert Scaling | Xiaofei Yue; Ziming Zhao; Jiongchi Yu; Huidong Ma; Zhaoxuan Li; Tingting Li; Jianwei Yin
+Stochastic Diffusion Prior: Knowledge Elicitation and Local Adaptation for Transistor Sizing | Wei W Xing; Zhuohua Liu; Weilun Xie; Yuxuan Zhang; Yuan Yao; Yuanqi Hu
+CQ-CiM: Hardware-Aware Embedding Shaping for Robust CiM-Based Retrieval | Xinzhao Li; Alptekin Vardar; Franz Müller; Navya Goli; Umamaheswara Tida; Kai Ni; X. Sharon Hu; Thomas Kämpfe; Ruiyang Qin
+Delay-Constrained Area Optimisation Using SAT-Based Local Improvement | Franz-Xaver Reichl; Christoph Scholl
+SP2RINT: Spatially-Decoupled Physics-Constrained Progressive Inverse Optimization for Diffractive Optical Neural Network Training | Pingchuan Ma; Ziang Yin; Qi Jing; Zhengqi Gao; Nicholas Gangi; Boyang Zhang {Boyang Zhang Orcidaaajyaaahycaaiyhjbf}; Tsung-Wei Huang; Rena Huang; Duane Boning; Yu Yao; Jiaqi Gu
+DiffSP: Differentiable Sequence Pair-based Analog Placement | Peng Xu {Peng Xu Orcidaaaayaaabyfhfgydeje}; Mingzi Wang; Yapeng Li; Yuyang Ye; Tinghuan Chen; Tsung-Yi Ho; Bei Yu
+SemCom: Semantic-enhanced On-board Satellite Image Compression at Ultra-low Bitrates | Ziyuan Zhang; Jun Liu; Hewu Li; Tianwei Zhang; Han Qiu
+RTL-3D: Timing-aware Tier Partitioning for 3D ICs Using Pre-synthesis Timing Analysis | Haoyang Xu; Zheng Yang; Zhen Zhuang; Leilei Jin; Bei Yu; Sung Kyu Lim; Tsung-Yi Ho
+GSR-GNN: Training Acceleration and Memory-Saving Framework of Deep GNNs on Circuit Graph | Yuebo Luo; Shiyang Li {Shiyang Li Orcidaaaayaaadydaegyaebe}; Yifei Feng; Vishal Kancharla; Shaoyi Huang; Caiwen Ding
+Prism: Reducing Arithmetic for High-Recall Approximate Nearest Neighbor Search on Processing-in-Memory | Weihan Kong; Shengan Zheng; Yingxue Zhou; Yifan Hua; Yuheng Wen; Cong Zhou; Guifeng Wang; Linpeng Huang
+Targeted Bit-flip Attacks on LLM-Based Agents | Jialai Wang; Ya Wen; Zhongmou Liu; Yuxiao Wu; Bingyi He; Zongpeng Li; Ee-Chien Chang
+Mixed-structure Double-sided Redistribution Layer Routing for Glass Interposer-based 5.5D ICs | Haoyang Xu; Zhen Zhuang; Leilei Jin; Zheng Yang; Chen Wu; Lei He; Sung Kyu Lim; Tsung-Yi Ho
+E3-CODE: Embedded and Efficient Error-Correcting Code for Error-Resilient Neural Networks | Venkata Nithin Kamineni; Habibur Rahaman; Ovishake Sen; Baibhab Chatterjee; Swarup Bhunia; Rickard Ewetz
+DRIFT: Harnessing Inherent Fault Tolerance for Efficient and Reliable Diffusion Model Inference | Jinqi Wen; Tong Xie; Runsheng Wang; Meng Li
+Runtime-ADAR: Runtime Anomaly Detection and Attack Recovery in encrypted DNNs | Jie Xiao; Jiajun Guo; Yuhao Huang; Hao Ying; Zhanhui Shi; Jianping Mei; Fan Zhang
+DR. OPC: Differentiable Rasterization for Advanced Optical Proximity Correction | Su Zheng; Xinyun Zhang; Bei Yu; Martin Wong
+CrediX: A Credit-driven Distributed Buffer Management for Large-scale Switching Chips | Xu Wang; Yang Zhang; Danfeng Shan; Fengyuan Ren
+SePArate: Segmenting Patterns from Defects in Wafer Manufacturing Using Weak Supervision | Dain Kwon; Changmin Shin; Sunjong Park; Kanghyun Choi; Hyeyoon Lee; Jaewon Jang; Minseok Choi; Jinho Lee
+Disentangled Differentiable Timing-Power Co-Optimization with Quad-Gradient Gate sizing | Zixuan Pan; Zizheng Guo; Yufan Du; Runsheng Wang; Yibo Lin
+TT-SEAL: TTD-Aware Selective Encryption for Adversarially-Robust and Low-Latency Edge AI | Kyeongpil Min; Sangmin Jeon; Jae-Jin Lee; Woojoo Lee
+SoberDSE: Sample-Efficient Design Space Exploration via Learning-Based Algorithm Selection | Lei Xu {Lei Xu Orcidaaajyaaacyhfaiyahib}; Shanshan Wang; Chenglong Xiao
+PRICE: An Operator Recomputation and Fission Framework for Computation Graphs via Attainable Arithmetic Intensity | Minghua Shen; Fuyu Wang; Zhaoyun Qin
+ParetoPilot: Global Optimization Reasoning on HLS Design Space Exploration with LLMs | Jia Xiong; Runkai Li; Haowen Fang; Cheng Ni; Ziran Zhu; Nan Guan; Zhe Jiang; Xi Wang
+FSGen: Agile Fused and Sparse Accelerator Generator with Accurate Power Model for LLM Applications | Jay Zhe-An Mok; Qijun Zhang; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacyeeecyfjcx}
+RTL-BenchMT: Dynamic Maintenance of RTL Generation Benchmark Through Agent-Assisted Analysis and Revision | Jing Wang; Shang Liu; Hangan Zhou; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacyeeecyfjcx}
+JSPlace: A Shape-Controllable and Length-Matching Placement for Rapid Single-Flux-Quantum Circuits | Rongliang Fu; Minglei Zhou; Huilong Jiang; Da Wang; Fei Wang; Huawei Cao; Junying Huang
+TDSnap: Enabling Secure Function-as-a-Service with Trusted Domain Snapshots | Seong-Joong Kim; Seungwon Shin; Myoungsung You
+RTL-Sequencer: Towards Scalable RTL Timing Prediction with the Sequence-based Paradigm | Ziyan Guo; Wenji Fang; Wenkai Li; Yuchao Wu; Shang Liu; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacyeeecyfjcx}
+Chimera: A Unified FHE Accelerator with Enhanced Compatibility for TFHE | Tenghui Hua; Huawei Li; Jianan Mu; Jing Ye {Jing Ye Orcidaaaayaaacyiacdyfaja}; Liang Kong; Mingzhe Zhang
+Parallelizing Complementary Approximate Reachability | Runxuan Fang; Geguang Pu; Jianwen Li; Hongtai Zhu; Yechuan Xia; Yi Gao
+MACH: Memory-Aware Configuration Generation for Homomorphically Encrypted Neural Networks | Honghui You; Linjie Xiao; Yuhang Fan; Wenzhe Wang; Tianxiang Sui; Zhuoran Ji; Lei Ju
+Integrated Timing-driven Placement for Hybrid-Bonding-based Face-to-Face 3D ICs | Yuhao Ji; Yunqi Shi; Tianshu Hou; Yuxuan Zhao; Chunyuan Zhao; Peiyu Liao; Zizheng Guo; Chao Qian; Yibo Lin; Bei Yu
+LEAP: A Self-Supervised Per-Cycle Toggle Propagation Model Supports Fast, Transferable, and Early Analysis of Layout Power | Wenkai Li; Yuchao Wu; Ziyan Guo; Yao Lu; Wenji Fang; Mengming Li; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacyeeecyfjcx}
+DRCGen: A Controllable DRC Violation Case Generator with Cross-PDK Transferability for Rule-Deck and Tool Validation | Shunjie Chang; Yuxuan Dong; Haodong Lu; Youran Wu; Jianli Chen {Jianli Chen Orcidaaaayaaabyghhdygcei}; Jun Yu; Kun Wang {Kun Wang Orcidaaaayaaacyhciiybhij}
+Hades: Harnessing Architecture Design Automation for Application-specific FHE Accelerators | Silin Liu; Yinghao Yang; Fuping Li; Hang Lu; Xiaowei Li
+Adaptive Spiking Neural Networks for Real-Time Multi-Object Detection Tasks | Donghwa Kang; Woojin Shin; Cheol-Ho Hong; Byunghoon Kang; Jinkyu Lee; Hyeongboo Baek
+WILL: Write Invalidation Skipping for QLC NAND by Leveraging Data Lifespan and Latency Awareness | Beichen Ning; Yina Lv; Tianyu Ren; Bin Gao; Xiangyu Yao; Jie Zhang {Jie Zhang Orcidaaaayaaacygcjjyegid}; Qiao Li; Chun Jason Xue
+ATOM-3D: Analytical Three-dimensional Orientation-aware Mixed-size Placer | Yutao Wang; Liang Xiao; Bangqi Fu; Lixin Liu; Evangeline Young
+SALUT: Efficient Sparse LU Factorization via Asynchronous Task Triggering on HBM FPGAs | Xin Xu; Zhenhua Wu; Dan Niu; Zhou Jin; Cheng Zhuo
+Exploiting Function-Family Structure in Analog Circuit Optimization | Zhuohua Liu; Kaiqi Huang; Qinxin Mei; Yuanqi Hu; Wei W Xing
+DeltaSight: Architecting Efficient Video AIoT Systems via Cross-Stage Consistent Redundancy Elimination | Qinyu Wang; Cen Chen; Jingkai Huang; Yawen Qiu; Hongen Shao; Xiaofeng Zou; Ziqian Zeng
+Module-Level Placement Using Force-Based Deformation for Efficient Early Design Estimation | Mengen Chen; Xu He; Tong Shen; Yao Wang
+Timing-Driven Scheduling and Placement under Pressure-Path Interference for Fully Programmable Valve Array Biochips | Jingyi Wang; Yuhan Zhu; Youlin Pan; Zhisheng Chen; Zhiwen Yu; Genggeng Liu; Xing Huang
+EnergyHDC: Intermittent Hyperdimensional Inference on Energy-Harvesting IoT | Yusheng Liu; Yong-Cheng Liaw; Shuo-Han Chen
+GreenLLM: SLO-Aware Dynamic Frequency Scaling for Energy-Efficient LLM Serving | Qunyou Liu; Darong Huang; Marina Zapater; David Atienza
+ATTINA: Spatial Acceleration of Additive Number Theoretic Transform for Energy-Efficient zkSNARKs at the Edge | Yanze Wu; Devin Park; Md Tanvir Arafin
+Procyon: Promoting Fine-Grained Multi-Tenancy to Optimize Sparse Streaming Accelerators | Ubaid Bakhtiar; Jeremy Xu Sha; Helya Hosseini; Bahar Asgari
+TAMI-MPC: Trusted Acceleration of Minimal-Interaction MPC for Efficient Nonlinear Inference | Zhuoran Li; Hanieh TotonchiAsl; Yifei Cai; Ebrahim Nouri; Danella Zhao
+GalaxyDiT: Efficient Video Generation with Guidance Alignment and Adaptive Proxy in Diffusion Transformers | Zhiye Song; Steve Dai; Ben Keller; Brucek Khailany
+Can Asymmetric Tile Buffering Be Beneficial? | Chengyue Wang; Qiran Pang; Xinrui Wu; HyeGang Gregory Jun; Luis Romero; Endri Taka; Diana Marculescu; Tony Nowatzki; Pranathi Vasireddy; Joseph Melber; Deming Chen; Jason Cong
+Towards Fast and Robust Split Federated Learning over Satellite-Based Computing Networks | Yuxin Zhang; Haoyu Chen; Zheng Lin; Wenjun Zhu; Ju Ren; Jin Zhao {Jin Zhao Orcidaaaayaaacyjiahycgei}; Yue Gao; Zhe Chen
+A Fully Analog Continuous-Time CIM Neural ODE Solver for Flow-Matching-Based Fluid Dynamics Generation | Songqi Wang; Meng Xu; Jichang Yang; Zhexu Chen; Hegan Chen; Sishuo Liu; Xinyuan Zhang; Kwun Hang Wong; Ning Lin; Yi Li {Yi Li Orcidaaaayaaadybjdayiffa}; Zhongrui Wang; Han Wang {Han Wang Orcidaaaayaaabyfbcbyddgc}
+CtxMem: OS-Hardware Co-designed Tiered Memory with DRAM-SSD Hybrid CXL Devices | Longyi Zhou; Kan Zhong; Haorui He; Zhenhua Tan; Duo Liu
+NEAT: A Neutral-Atom Transpiler for Joint Mapping and Scheduling of Syndrome Extraction Circuits | Dingchao Gao; Kai Zhang; Sanjiang Li; Shenggang Ying; Fangming Liu; Jianxin Chen
+Seeing the Unseen: Reverse Engineering Hidden PMU Events by Differential Analysis and Simulation Validation | Yihao Yang; Pengfei Qiu; Xiaojie Zhang; Yihao Deng; Chunlu Wang; Gang Qu; Dongsheng Wang
+GearLS: Generalizable Reinforcement Learning Framework for Logic Optimization via Policy Similarity Metric | Yusen Qin; Jiaqi Lyu; Zhi Li; Peng Cao
+GenDSE: Generative CPU Design Space Exploration via Sequential Decision Making | Meng Wu; Mingyu Yan; Duo Wang; Shijun Zhou; Guangyu Sun; Xiaochun Ye
+Fast Template Matching for Quantum Circuits Using Hypergraph | Xin Hong; Jintao Yu; Runhong He; Shenggang Ying; Sanjiang Li; Mingsheng Ying
+Icarus's Wings: Disabling MoE Offloading Acceleration via a Universal Hidden Prefix Attack | Qichao Ma; Zecheng Hao; Zihao Zheng; Ling Liang; Xing Hu; Zhaofei Yu; Tiejun Huang
+OpenSUN: An Open Platform for Exploring Scale-Up Network Systems | Yiqi Chen; Bizhao Shi; Tao Qian; Ying Liu; Xiaotong Sun; Mingtao Han; Cheng Zhang; Guojie Luo; Guangyu Sun; Zhe Zhou
+FLASH3D: A Fast Layered Analytical Solver for High-Accuracy Steady-State Thermal Simulation of 3D ICs | Hao Ai; Liang Chen; Jianhua Zhang; Wenxing Zhu
+PHAROS: Pipelined Heterogeneous Accelerators for Real-time Safety-critical Systems With Deadline Compliance | Shixin Ji; Jinming Zhuang; Sarah Schultz; Zhuoping Yang; Xingzhen Chen; Zheng Dong; Alex Jones; Yihui Ren; Peipei Zhou
+AccDRC: FPGA Acceleration for VLSI DRC with Cell-aware Layout Partitioning | Ruping Zhou; Zexu Zhang; You Hu; Jiahao Wang; Haodong Lu; Genggeng Liu; Jianli Chen {Jianli Chen Orcidaaaayaaabyghhdygcei}; Kun Wang {Kun Wang Orcidaaaayaaacyhciiybhij}
+KEEP: A KV-Cache-Centric Memory Management System for Efficient Embodied Planning | Zebin Yang; Tong Xie; Baotong Lu; Shaoshan Liu; Bo Yu; Meng Li
+DM-MARK: Software and hardware Co-design of Watermarking Accelerator for Authorized Diffusion Model Usage on Edge Devices | Shiyu Guo; Jie Gu {Jie Gu Orcidaaaayaaadycjbcyhcje}
+STEM-CAM: Segmented Thermometer-Encoded Multibit CAM with Wildcard Matching for Efficient Arbitrary-Order Minkowski Distance Metrics | Zeyu Zhang; Weikai Xu; Changyue Hao; Qianqian Huang; Ru Huang {Ru Huang Orcidaaaayaaacyibegyeicb}
+Is 2D Gaussian Enough? A Sort-Free 3D Gaussian Splatting Inference Architecture with Geometry Guidance | Yuanfang Wang; Yu Li; Runzhou Zhang; Jun Yu; Kun Wang {Kun Wang Orcidaaaayaaacyhciiybhij}
+LLM-Based Automatic Architecture Optimization for AI Model HLS Implementation on FPGA | Zhe Xiao; Mingyu Liu; Xu He; Haoying Wu; Jie Zhao; Yao Wang; Libo Huang
+Achieving Intra- and Inter-Operator Communication Lower Bounds in Near-Memory Processing | Lei Xu {Lei Xu Orcidaaaayaaacygccgydagd}; Chen Yin; Zelong Yuan; Weiguang Sheng; Jianfei Jiang; Qin Wang; Naifeng Jing
+ARTEMIS: Adaptive RL Test-time Ensemble for Model Inference in SSD Testing | Kyunghwan Son; Hyukil Kwon; Nayeon Kim; Sohyun Kim; Hyelyun Kim; Sunghee Lee; Jinje Park; Hyungdal Kwon; Yoon Hyeok Lee
+From Characterization to Microarchitecture: Designing an Elegant and Reliable BFP-Based NPU | Jie Zhang {Jie Zhang Orcidaaajyaaaeycddayjddb}; Jiapeng Guan; Hao Zhou; Xiaomeng Han; Tinglue Wang; Ran Wei; Zhe Jiang
+NoiseXplore: A Device-Aware Hierarchical Noise Modeling and DTCO Framework for Analog In-Pixel Computing Architectures | Jinghan Xu; Zheng Zhou; Yi Xiao; Nan Tang; Shuhan Wang; Ligong Zhang; Xiaoyan Liu
+FUSE-TCAD: A Diffusion-Based Multi-Field Surrogate for High-Fidelity TCAD Device Simulation | Xulin Zhang; Yupeng Hu; Zhuoran Song; Shucheng Huang; Qi Sun {Qi Sun Orcidaaaayaaabyfbfdyggji}
+ESCAPE: Elegant Scan Chain Activity Probability Establishment for Programmable Low-Power LBIST | Hairui Cai; Yumei Hu; Xiaohui Xue; Yaning Wang; Yu Huang {Yu Huang Orcidaaaayaaadycgbjyegig}; Zhouxing Su; Zhipeng Lv; Zezhong Wang; Xing Wang
+FuseDot: A Multiplication-Fused Dot Product Accelerator for Efficient LLM Inference | Wenju Zhao; Jianhui Yue; Pengcheng Yao; Yujia Cui; Qinggang Wang; Yufei Sun; Jiaqi Zhai; Hai Jin; Xiaofei Liao
+Dynamic-Cost Area Recovery for Fracturable LUT-Based FPGAs | Xianfeng Cao; Jiangnan Li; Lingli Wang
+CPA-BNN: A Secure and Efficient CIM and PUF Architecture for BNN Accelerator | Li Ni; Jinwei Pu; Xijun Huang; Wenhong Ma; Zhenyu Wang; Lei Liao; Wanli Chang; You Meng
+XSearch: Exploring Microarchitecture Design Space through Bayesian Optimization and Cross Evaluation on Multi-Fidelity Simulators | Honghua Zhu; Chunjie Luo; Xinke Zhao; Jianfeng Zhan
+FBS: Accelerating CNN Inference over RNS-CKKS with Fewer Bootstrapping Sparsity | Guiming Shi; Yuchen Wei; Zhanhong Tan; Muyang Li; Dapeng Cao; Jingwei Cai; Shuwen Deng; Kaisheng Ma
+A Levelized Load-Balanced and Structure-Adaptive GPU LU Factorization Method for Circuit Simulation | Yunfan Zuo; Renjie Xia; Yongtian Ren; Jiajie Xu; Chenpu Shi; Zhaohan Wang; Hao Yan; Lixin Ge; Longxing Shi
+DCTS: Differentiable Clock Tree Synthesis Based on Probabilistic Graphical Model | Han Zhang; Junming Jiao; Zhi Li; Qixun Tian; Peng Cao
+AttentionCap: Transformer Based Capacitance Matrix Learning Toward Full-Chip Extraction | Jiechen Huang; Hector R. Rodriguez; Dingcheng Yang; Zuochang Ye; Yibo Lin; Wenjian Yu
+CapBench: A Multi-PDK Dataset for Machine-Learning-Based Post-Layout Capacitance Extraction | Hector R. Rodriguez; Jiechen Huang; Wenjian Yu
+RM-CIMA: An Analog Computing-in-Memory Accelerator for a Robust UAV Trajectory Tracking Framework | Pingdan Xiao; Sichun Du; Yiliu Gu; Bingqian Zhang; Wanli Chang; Qinghui Hong
+BSGCN: Taming Diverse Sparsities in GCNs via Adaptive Band-Segmentation and Tailored Caching | Shangtong Zhang; Xueyan Wang; Yuan Xu; Yier Jin; Weisheng Zhao {Weisheng Zhao Orcidaaaayaaadybhdbyjefj}
+MATCHA: Efficient Deployment of Deep Neural Networks on Multi-Accelerator Heterogeneous Edge SoCs | Enrico Russo; Mohamed Amine Hamdi; Alessandro Ottaviano; Francesco Conti; Angelo Garofalo; Daniele Jahier Pagliari; Maurizio Palesi; Luca Benini; Alessio Burrello
+Bident: Optical Logic Synthesis via Optimal Configuration of Binary-Combiner Trees | Jun-Wei Liang; Iris Hui-Ru Jiang; Kai-Hsiang Chiu
+TRAC: Transparent Row Activation Counting for Efficient RowHammer Monitoring | Sunggi Ahn; Saeid Gorgin; Jungrae Kim
+CPW-SMO: Generating Mask Sets and Common Source for Maximum Common Process Window | Hongquan He; Ziyang Yu; Jiaqi Liu; Bei Yu; Jingyi Yu; Hao Geng
+WFH-BFs: Dynamic Defense against DNN Bit-Flips via a Weight Function Hierarchy | Jie Xiao; Hao Ying; Aizhu Liu; Jiajun Guo; Zhanhui Shi; Jungang Lou; Fuli Wu
+An Efficient Heterogeneous Co-Design for Fine-Tuning on a Single GPU | Ruijia Yang; Zeyi Wen
+From Fab to Mask Shop: A Differentiable MDP-ILT Framework for Co-optimization of Wafer Pattern Fidelity and Mask Writability | Jinchao Xu; Xinyun Zhang; Kun Ren; Qi Sun {Qi Sun Orcidaaaayaaabyfbfdyggji}; Cheng Zhuo
+Analytically-Derived Hybrid Net-Pin Weighting for Timing-Driven Global Placement | Junjin Li; Qiang Yang; Hao Ai; Wenxing Zhu
+NASiC: 3D NAND-based CAM-Selected Multibit CIM Architecture for Efficient On-Device Mixture-of-Experts LLM Inference | Weikai Xu; Meng Li; Shuzhang Zhong; Tianyang Luo; Dongxue Zhao; Ling Liang; Zongwei Wang; Qianqian Huang; Yimao Cai; Ru Huang {Ru Huang Orcidaaaayaaacyibegyeicb}
+IMPart: Integration of Memetic Operations into Multi-Level Framework for Large-k-Way Hypergraph Partitioning | Yugao Zhu; Zhicheng Guo; Shang Liu; Mengming Li; Jing Wang; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacyeeecyfjcx}
+FreqSEM: Frequency-Aware High-Precision Contour Extraction for Lithographic SEM Images | Xiaoyan Luo; Yumeng Liu; Qian Jin; Qi Sun {Qi Sun Orcidaaaayaaabyfbfdyggji}; Cheng Zhuo
+ComPart: Community-Guided Post-Coarsening for High-Quality Hypergraph Partitioning | Yugao Zhu; Zhicheng Guo; Yuchao Wu; Mengming Li; Jing Wang; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacyeeecyfjcx}
+Active Imitation Learning for Thermal- and Kernel-Aware LFM Inference on 3D S-NUCA Many-Cores | Yixian Shen; Chaoyao Shen; Jan Deen; George Floros; Andy Pimentel; Anuj Pathania
+MASQ: Accelerating Masked Diffusion via Stage-Wise Multi-Precision Quantization | Seeyeon Kim; Jaehun Lee; Sungyeob Yoo; Joo-Young Kim
+SDM: A Variation-Tolerant Soft Decision Machine with In-Memory Sigmoid Computation | Bo Wen; Zhicheng Xu; Pengyu Ren; Guoyun Gao; X. Sharon Hu; Can Li
+Agent-Per-Qubit: Automated Qubit Placement for Fault-Tolerant Quantum Computing | Tian Li; Yang Wang {Yang Wang Orcidaaaayaaabyjhheybage}; Tan Li; Wan-Su Bao
+Search Smarter, Not Harder: A Scalable, High-Quality Zoned Neutral Atom Compiler | Yannick Stade; Lukas Burgholzer; Robert Wille
+HyPAS: A Hybrid Optimization Framework for Placement and Sizing Co-Optimization | Fangzhou Liu; Wuqian Tang; Bo-Ying Wang; An-Chieh Shen; Han-Wen Tsao; Yuyang Ye; Yun Shao; Chun-Yao Wang; Bei Yu
+Shooting Falcon with One Fault: A Practical Rowhammer-based Fault Attack against Falcon | Zihao Xin; Xin Zhang {Xin Zhang Orcidaaaayaaadyebifyhcbe}; Zhe Liu; Qianmei Wu; Qingni Shen; Ruyi Ding; Yixin Jiang; Wenqian Xu; Zhihong Liang; Lu Zhou; Fan Zhang
+Keeping PIM Busy: Eliminating Execution Overheads for Full Throughput | Mun Seong Park; Jisung Pack; Junil Kim; Jun Sik Kim; Seok Young Kim; Seon Wook Kim
+Marlin: I/O-Efficient Prefix KV Cache Retrieval for Long-Prefix LLM Serving | Guifeng Wang; Shengan Zheng; Ji Fang; Yucheng Li; Shi Shu; Weihan Kong; Cong Zhou; Kaijiang Deng; Linpeng Huang
+PEL: A 4K@120FPS palette-based enhancement layer validated with JPEG XS achieving 18.13% bdrate reduction | Hanyang Cui; Shijie Yao; Wei Li; Hetao Xu; Chenlong He; Minge Jing; Leilei Huang; Yibo Fan
+ZK-Tracer: A High-Performance Heterogeneous Accelerator for Zero-Knowledge VM Trace Generation | Jieran Cui; Zhengkai Wen; Haowen Fang; Yinan Zhu; Jia Xiong; Cheng Ni; Mingchi Zhang; Nan Guan; Xi Wang
+TOB-Sched: Topological Order Balancing-Driven Static Scheduling for Processor-based Emulation | Shunyang Bi; Qiwang Chen; Jing Tang; Zhengguang Tang; Haonan Wu; Hailong You; Cong Li {Cong Li Orcidaaaayaaabygcijyggia}
+eLLM: Elastic Memory Management Framework for Efficient LLM Serving | Jiale Xu; Yi Xiong; Rui Zhang {Rui Zhang Orcidaaajyaaacydaedyhhhf}; Cong Guo; Zihan Liu; Yangjie Zhou; Weiming Hu; Hao Wu {Hao Wu Orcidaaajyaaadycgdayidgb}; Boyu Li; Junping Zhao; Minyi Guo; Jingwen Leng; Zongwei Zhu; Xuehai Zhou
+Debug Like a Human: Scaling LLM-based Fault Localization to Processor Design via Block-Level Instruction-Oriented Slicing | Zizhen Liu {Zizhen Liu Orcidaaajyaaaeygbahyfjch}; Xiaoguang Mao; Deheng Yang; Jiayu He; Yihao Qin; Guangda Zhang; Yan Lei; Jianjun Xu; Jiang Wu
+ChatSVA: Bridging SVA Generation for Hardware Verification via Task-Specific LLMs | Lik Tung Fu; Jie Zhou; Shaokai Ren; Mengli Zhang; Jia Xiong; Nan Guan; Hugo Jiang; Xi Wang; Jun Yang
+3D-DuRA: Accelerating Next-Resolution Generation via 3D Near/In-Memory Architecture with Dual-Ring Sparse Attention | Zecheng Zhou; Yuxiang Zhao; Xinyu Qu; Ruohang Xu; Yufei Ma
+Bringing Graphs Closer to Memory: Compiler-Driven Data Transfer Reduction in the PIM Accelerator | Jisung Pack; Junil Kim; Mun Seong Park; Seok Young Kim; Jaehan Park; Ilkon Kim; Seon Wook Kim
+SLCross: Cross-Component System-Level Cache Side-Channel Attacks on Apple M2 SoC | Yakun Wu; Guanlong Wu; Yusi Feng; Yinqian Zhang
+SpArC: Sparse Tensor Accelerator Compilation with Scheduling and Mapping | Xingyan Chen; Zihan Wang; Lei Gong {Lei Gong Orcidaaaayaaacyidjbyffcg}; Qianyu Cheng; Cheng Tang; Teng Wang; Wenqi Lou; Xuehai Zhou
+Leveraging Invariants for Scalable Verification of RISC-V Cryptography Extensions | Kim Fahrni; Katharina Ceesay-Seitz; Denis Zuppiger; Kaveh Razavi
+Accelerating AI+SAR Applications through Enhanced Graph Optimization | Yang Shi; Yaohua Wang; Zhe Li
+Parallel Combinational Equivalence Checking through Factored Form Sharing | Nanjiang Qu; Cong Tian; Nan Zhang; Zhenhua Duan
+ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge | Yuntao Dai; Hang Gu; Teng Wang; Qianyu Cheng; Yifei Zheng; Zhiyong Qiu; Lei Gong {Lei Gong Orcidaaaayaaacyidjbyffcg}; Wenqi Lou; Xuehai Zhou
+Learning-Based Slack-Aware Timing-Driven Global Placement for Large-scale Heterogeneous FPGAs | Yi Guo; Shikai Guo; Huijiang Liu; Ning Wang {Ning Wang Orcidaaajyaaaeydfdfyjhfi}; Zhixiong Di; Xiaochen Li; He Jiang
+COmPOSER: Circuit Optimization of mm-wave/RF circuits with Performance-Oriented Synthesis for Efficient Realizations | Subhadip Ghosh; Surya Srikar Peri; Ramprasath S; Sosina A Berhan; Endalk Y Gebru; Ramesh Harjani; Sachin S. Sapatnekar
+CODA: A Computation-Data Decoupled Dataflow Paradigm for DNN Computing on NPUs | Xiuping Cui; Chengrui Zhang; Zihao Zheng; Xiang Chen; Yun Liang
+Reconfigurable 3D-VRRAM LUT-CiM with Greedy G-shuffle Quantization for End-to-End 4-bit ViTs in Edge Dense Prediction | Yi Li {Yi Li Orcidaaaayaaabyiagbygajj}; Zijian Ye; Zhaori Cong; Shengzhe Yan; Songqi Wang; Ning Lin; Jinshan Yue; Xiaojuan Qi; Zhongrui Wang; Han Wang {Han Wang Orcidaaaayaaabyfbcbyddgc}
+EXPCheck: Dynamic Expert-Aware Checkpointing for Mixture-of-Experts based Models | Guorui Xu; Xiang Liu {Xiang Liu Orcidaaaayaaabygghcyfiha}; Keni Qiu; Qiang Su; Weiwei Wu; Guang Kou; Chenchen Fu
+Scalable Reliability Assessment of DNNs through Simultaneous Fault Injection | Rafael Billig Tonetto; Marcello Traiola; Fernando Fernandes dos Santos; Angeliki Kritikakou
+Duet: Exploiting High-Order Lossless Sparsity for Bit-Serial Transformer Acceleration via Distribution-Aware Pruning | Heng Liao; Runzhou Zhang; Faxian Sun; Yifan Zhang {Yifan Zhang Orcidaaajyaaahyhfhbybjbe}; Kejia Shi; Haodong Lu; Kun Wang {Kun Wang Orcidaaaayaaacyhciiybhij}
+IGNITE: An Inquisitive and Graph-Aware Neural Circuit Simulator with Two-Stage Enhanced In-Context Learning | Jing Kou; Jiayi Sun; Yifei Lyu; Liang Zhang; Yinpan Wang; Yuxin Xie; Yinbo Sun; Wei W Xing; Wang Kang
+Spike-PTSD: A Bio-Plausible Adversarial Example Attack on Spiking Neural Networks via PTSD-Inspired Spike Scaling | Lingxin Jin; Wei Jiang; Maregu Assefa; Letian Chen; Jinyu Zhan; Xingzhi Zhou; Lin Zuo; Naoufel Werghi
+G-Power: Architecture-level GPU Power Modeling with Aggregated Knowledge Foundations from Known GPUs | Qijun Zhang; Yao Lu; Shang Liu; Mengming Li; Chen Zhang {Chen Zhang Orcidaaaayaaadychgcychcg}; Dongbo Wang; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacyeeecyfjcx}
+G-Matcher: GPU-Accelerated Multi-Level, Multi-Stage Framework for Large-Scale Layout Pattern Matching | Nan Wang; Hanbin Dong; Chengxuan Lv; Jiaqi Liu; Tao Wu; Jingyi Yu; Hao Geng
+PiHG: A Redundancy-Free Heterogeneous Graph Neural Network Accelerator via a Pivot-Centric Approach | Qiyuan Niu; Yu Zhang {Yu Zhang Orcidaaaayaaadyahbiyiaef}; Lin Gu; Zhongtian Long; Ruida Xin; Yutao Fu; Jin Zhao {Jin Zhao Orcidaaaayaaadyecbhyhiig}; Hai Jin
+TACo: Training-Free, Hardware-Aware ViT Architecture Search with a Hypervolume-Based Unified Zero-Cost Score | Eunji Kwon
+An Adaptive Prediction of Tokens Fluctuation for Decoupled Prefetching to Accelerate Long-Context LLM Decoding | Yuanhua Xiao; Jihe Wang; Zhiyu Sun; Linying Wu; Danghui Wang
+Janus: Compiler-Based Defense Against Transient Execution Attacks Using ARM Hardware Primitives | Ciyan Ouyang; Peinan Li; Yubiao Huang; Dan Meng; Rui Hou
+STCG: Sparse Tensor Code Generation via Adaptive Tile Scheduling on GPUs with Tensor Cores | Haotian Wang; Yan Ding; Huilong Pi; Keqin Li; Kenli Li; Wangdong Yang
+Maple: Efficient Data-Transfer-Aware Mapping Exploration for NDP-enabled Edge LLM Inference | Xuefeng Hua; Cong Li {Cong Li Orcidaaaayaaabyhhgaydcfe}; Xin Si; Qiang Wu; Guangyu Sun
+Thrend: Mitigating Counting Thread-based Fine-grained Timing on Arm and Apple CPUs | Chang Liu; Feng Shuaihu; Jiaqi Cui; Hongpei Zheng; Aodong Cui; Jian Dong; Yuan Li {Yuan Li Orcidaaaayaaabyhjjayighg}; Trevor E. Carlson; Dongsheng Wang
+InferWeave: Efficient LLM Inference on the MT-3000 Processor | Xinxin Qi; Jianbin Fang; Peng Zhang; Yonggang Che
+AdaHuff-GNN: A Convergency-aware Adaptive Huffman Compression for Communication Reduction in Distributed GNN Training | Zhiyu Sun; Jihe Wang; Zhaohui Jia; Yuanhua Xiao; Linying Wu; Danghui Wang
+GRACE: A Ground Plane Generation and Re-routing Aware Co-design Engine | Tongkai Wu; Beichen Li; Yapeng Li; Zuxun Duan; Yanshi Liang; Yihe Wang; Baohui Xie; Qunsong Ye; Tinghuan Chen
+Compilation Tells Energy: Rethinking Power Modeling for DNN Accelerator Agile Design | Donger Luo; Yihong Yi; Xinheng Li; Tianyi Li; Jianwang Zhai; Qi Sun {Qi Sun Orcidaaaayaaacybgjiyiheb}; Cheng Zhuo; Hao Geng
+ADAPT: An Algorithm-Hardware Co-Design for Spiking Transformer with Training-Free Adaptive Token Pruning and Hierarchical Sparsity | Pinfeng Jiang; Yilong Fang; Letian Wang; Yi Wang {Yi Wang Orcidaaajyaaaeyefabyjdje}; Mingde Zhu; Xiangshui Miao; Xingsheng Wang
+When Cloud TEEs Encounter Availability: A Lightweight Framework for Verifiable CPU Availability | Shangjie Pan; Haochuan Lei; Yinghao Yang; Dongrong Zhang; Dong Du; Hang Lu; Xiaowei Li
+PMU-Faker: The Apparently Harmless Performance Monitoring Unit Events are Actually Harmful | Zeru Lan; Pengfei Qiu; Yaxuan Zhao; Ziyan Huang; Zhihao Zhang; Jiayi Guo; Chunlu Wang; Dongsheng Wang; Gang Qu
+KCD-CAM: A K-Nearest-Neighbor Accelerator Based on Charge-Domain Content-Addressable-Memory for Point Cloud Processing | Tong Hu; Jiancong Li; Yingjie Yu; Zhiwei Zhou; Jia Chen; Yi Li {Yi Li Orcidaaaayaaadybjdayiffa}; Xiangshui Miao
+AgenticDSE: A Multi-Agent Design Space Exploration Framework with Multi-Phase Bayesian Optimization for Chiplet Accelerators | Zhantong Zhu; Zhuolin Li; Kangbo Bai; Hongou Li; Tianyu Jia {Tianyu Jia Orcidaaaayaaacyefhayegbd}
+Exploiting Dependency and Parallelism: Real-Time Scheduling and Analysis for GPU Tasks | Yuanhai Zhang; Songyang He; Ruizhe Gou; Mingyue Cui; Boyang Li; Shuai Zhao; Kai Huang
+DRΛMA: Detailed Routing by a Versatile Maze Routing Algorithm | Jinwei Liu; Xingyu Cui; Liang Xiao; Bangqi Fu; Evangeline Young
+Beyond Exact: Tight WCET Analysis of GPU Kernels with Branch Divergence | Shuai Zhao; Chen Jie; Yaowei Liang; Mingyue Cui; Xiaotian Dai; Nan Chen
+LOHA: A Latency-Optimized CPU-Storage Hybrid Architecture for Billion-Scale Graph-based Vector Similarity Search | Seongjoon Cho; Junyoung Park; Donghyun Kang; Moohyeon Nam; Hongchan Roh; Se-Hyun Yang; Moo-Kyoung Chung; Seungkyu Choi
+PG-GNN: Physics-Guided Graph Neural Network for Cell Timing Library Characterization | Jason W.-Y. Cheng; Jeffery Y.-C. Chen; Aaron C.-W. Liang; Charles H.-P. Wen
+FILCO: Flexible Composing Architecture with Real-Time Reconfigurability for DNN Acceleration | Xingzhen Chen; Jinming Zhuang; Zhuoping Yang; Shixin Ji; Sarah Schultz; Zheng Dong; Weisong Shi; Peipei Zhou
+NVLLM: A 3D NAND-Centric Architecture Enabling Edge on-Device LLM Inference | Mingbo Hao; Changwei Yan; Haoyu Cui; Zhihao Yan; Yizhi Ding; Zhangrui Qian; Weiwei Shan
+SliceMoE: Bit-Sliced Expert Caching under Miss-Rate Constraints for Efficient MoE Inference | Yuseon Choi; Sangjin Kim; Jungjun Oh; Gwangtae Park; Byeongcheol Kim; Hoi-Jun Yoo
+DFA-DRIVE: A Cross-layer Delay Fault Analysis and Optimization Framework for Robust Multi-Task Driving Perception | Nrusinga Charan Gantayat; Philip Jacobson; Matthew Marinella; Ben Feinberg; Jeff Zhang
+CelestialEye: A Synergistic CPU-FPGA Engine for Accurate Frequency Measurement in High-speed Data Streams | Zhongxian Liang; Ying Li {Ying Li Orcidaaajyaaaiyajddydcij}; Zimo Dong; Han Wang {Han Wang Orcidaaaayaaacycgfeycidb}; Wenjun Li; Qun Huang; Zhuo Li; Weizhe Zhang
+PIMGRAG: A Heterogeneous PIM Architecture for Graph-based Retrieval-Augmented Generation | Zhaoyu Zhong; Yunhao Dong; Yaodong Zhang; Jiaxian Chen; Tianyu Wang; Chenlin Ma; Rui Mao; Kecheng Huang; Yi Wang {Yi Wang Orcidaaaayaaacyfhhdydibh}
+Foundry-SRAM-Compatible Compute-Near-Memory Macro for Microscaled Block-FP in 12-nm CMOS | Samir Rahman; Arun M. George; Shehab Bahaa Naga; Thomas Summe; Yipin Guo; Siddharth Joshi
+Compiler Framework for Directional Transport in Zoned Neutral-Atom Systems with AOD Assistance: A Hybrid Remote CZ Approach | Lingyi Kong; Chen Huang; Zhemin Zhang; Yidong Zhou; Xiangyu Ren; Shaochen Li; Zhiding Liang
+Algorithm and Hardware Co-Design for Efficient Complex-Valued Uncertainty Estimation | Zehuan Zhang; Hao Chen; He Li; Wayne Luk
+EARL: Entropy-Aware RL Alignment of LLMs for Reliable RTL Code Generation | Jiahe Caroline Shi; Zhengqi Gao; Ching-Yun Ko; Duane Boning
+STRAP-ViT: Segregated Tokens with Randomized - Transformations for Defense against Adversarial Patches in ViTs | Nandish Chattopadhyay; Anadi Goyal; Chandan Karfa; Anupam Chattopadhyay
+HDDB: Efficient In-Storage SQL Database Search Using Hyperdimensional Computing on Ferroelectric NAND Flash | Quanling Zhao; Yanru Chen; Runyang Tian; Sumukh Pinge; Weihong Xu; Augusto Vega; Steven Holmes; Saransh Gupta; Tajana Rosing
+N3Litho: A GPU-Native Numerical-Neural Framework for 3D Mask Modeling, 3D Propagation, and 3D Aerial Image Simulation | Yuyang Chen; Zhen Wang; Yinuo Zhu; Yiwen Wu; Wenxuan Dong; Jiaqi Liu; Jingyi Yu; Hao Geng
+AttackonCTF: Defending Hardware Security Competition Benchmarks in the Age of LLMs | Mohamadreza Rostami; Nikhilesh Singh; Stephen Muttathil; Lichao Wu; Chen Chen {Chen Chen Orcidaaaayaaabygacgyihhj}; Huimin Li; Jeyavijayan Rajendran; Ahmad-Reza Sadeghi
+AQR-HNSW: Accelerating Approximate Nearest Neighbor Search via Density-aware Quantization and Multi-stage Re-ranking | Ganap Ashit Tewary; Nrusinga Charan Gantayat; Jeff Zhang
+ECPrefix: Erasure-Coded Prefix KV Cache for Optimizing Load Balancing in Large Language Model Serving | Feifan Liu; Yuchong Hu; Mingqi Li; Lin Wang; Chenxuan Yao; Zhenghao Yu; Dan Feng
+Hierarchical Boundary Recovery: Overcoming Synthesis Obscurity via SAT Sweeping | Kuo-Wei Ho; Jie-Hong R. Jiang; Alan Mishchenko; Sean A. Weaver; Yu-Wei Fan
+UniSpike: Accelerating Spiking Neural Networks on Neuromorphic Systems via Eliminating Address Redundancy | Qinghui Xing; Zhuo Chen; Xin Du; Ouwen Jin; Ming Zhang; Pan Lv; Ying Li {Ying Li Orcidaaaayaaadybfadyihcf}; Shuiguang Deng; Gang Pan
+Breaking the Tuning Barrier: Zero-Hyperparameters Yield Multi-Corner Analysis Via Learned Priors | Wei W Xing; Kaiqi Huang; Jiazhan Liu; Hong Qiu; Shan Shen
+Probabilistic Memory Design for Efficient Trustworthy Edge Intelligence | Likai Pei; Jiahao Zheng; Xueji Zhao; Emilie Ye; Jianbo Liu; Hanqing Tao; Ming-Yen Lee; Ruiyang Qin; Yiyu Shi; Shimeng Yu; X. Sharon Hu; Ningyuan Cao
+CARAMEL: Boosting Device Utilization in Control Flow Auditing | Alexandra Lengert; Adam Ilyas Caulfield; Ivan De Oliveira Nunes
+Towards Always-on Interaction: A Sub-mW Visual Wakeup Acceleration Subsystem for Smart Glasses | Arpan Suravi Prasad; Sergio Mazzola; Cyrill Durrer; Davide Rossi; Francesco Conti; Luca Benini
+CORE: Compact, Optimized, and Resource-Efficient Compute Engine for FP-INT GEMM Acceleration with Binary Coding Quantization | Chaewon Park; Inseong Hwang; Beom Jin Kang; Hyun Kim
+Compilation Pipeline for Predicting Algorithmic Break-Even in an Early-Fault-Tolerant Surface Code Architecture | Tianyi Hao; Joseph Sullivan; Sivaprasad Omanakuttan; Michael A Perlin; Ruslan Shaydulin
+RAM-CGRA: Reachability-Aware Mapping for CGRAs | Anh Hoang Ngoc Nguyen; Linyi Li; Jason H. Anderson
+Semi-Virtual Addressing to Enhance Memory Safety on Microcontrollers | Unjang Yeo; Kyeongwoo Park; Yeongpil Cho
+RISC-Q: A Generator for Real-Time Quantum Control System-on-Chips Compatible with RISC-V | Junyi Liu; Yi Lee; Haowei Deng; Connor Clayton; Gengzhi Yang; Xiaodi Wu
+Drop-In Masked Modular Reduction for ML-DSA: Cutting Side-Channel Cost in the Root-of-Trust | Merve Karabulut; Reza Azarderakhsh
+Two Teachers Better Than One: Hardware-Physics Co-Guided Distributed Scientific Machine Learning | Yuchen Yuan; Junhuan Yang; Hao Wan; Yipei Liu; Hanhan Wu; Youzuo Lin; Lei Yang
+StepPRM-RTL: Stepwise Process-Reward Guided LLM Fine-Tuning for Enhanced RTL Synthesis | Prashanth Vijayaraghavan; Apoorva Nitsure; Luyao Shi; David Beymer; Ehsan Degan; Vandana Mukherjee
+CipherShield: Safeguarding DNN Inputs from Ciphertext Side-Channels in TEE | Hui Feng; Yuntao Liu; Qian Wang
+L2L: Logic to Layout Exploration of Standard Cell Library Design | Byeonggon Kang; Alan Mishchenko; Masahiro Fujita; Bill Lin; Chung-Kuan Cheng
+Autonomous Evolution of EDA Tools: Multi-Agent Self-Evolved ABC | Cunxi Yu; Haoxing Ren
+Stone-Skimming: Attacking Big-Data Analytics Applications with Page Table Walk | Jiajun Luo; Yu Jin; Yufeng Gu; Jinyi Deng; Yang Hu; Shuwen Deng
+PeRIFi:Physics-Infused RF Inverse Design with Parametric Data-Efficient Feasible-Region Sampling | Siwen Wang; Keren Zhu; Hyunsu Chae; Zhaori Bi; Zhiang Wang; Changhao Yan; Xuan Zeng {Xuan Zeng Orcidaaaayaaabyfaehydeii}
+RL4HDL: Code Diversity Guided FPGA Logic Synthesis Compiler Testing Via Reinforcement Learning | Zhihao Xu; Hui Zeng; Hui Li; Qian Ma; Furui Zhan; Shikai Guo
+Leveraging AI-Inspired Hardware Architecture to Enhance LPN Acceleration in Post-Quantum Cryptography | Yingxue Gao; Jiliang Zhang {Jiliang Zhang Orcidaaaayaaabyihbcycjge}
+Factored Floating-Point MAC: Eliminating Redundant Normalization for Energy-Efficient Systolic Arrays | Hao Xiong; Zhichao Rui; Zhijie Yang; Rui Gong; Lei Wang
+Accelerating GPU Inference of Large Language Models with Moderately Unstructured Sparse Weight Matrices | Tao Lu; Haoyu Wang; Zonghui Wang; Keshen Xiang; Jiaheng Zhang; Wenzhi Chen
+SchemaCoder: Automatic Log Schema Extraction Coder with Residual Q-Tree Boosting | Jiaxin Wan; Chia-tung Ho; Rongjian Liang; Cunxi Yu; Deming Chen; Haoxing Ren
+COOL: A Cooling-Aware Point Transformer Framework for Thermal Prediction in Advanced 3D/3.5D IC Packaging | Yao Lu; Zhicheng Guo; Qijun Zhang; Shang Liu; Wenji Fang; Wenkai Li; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacyeeecyfjcx}
+Signing Crossbar Columns Instead of Neural Network Weights in Compute-in-Memory Accelerators | Jun Pei; Shaocong Wang; Yian Yang; Jiukai Fang; Jiuxian Zhang; Yuliang Shen; Yujian Du; Yan Wang; Yuchao Yang
+ReflectBench: An Agentic Framework for Generating System-Level Design Testbench via Consensus and Reflection | Junzhe Liu; Chao Li; Puyuan Zhang; Jinheng Wang; Xiaowei Chen; Zhuorui Zhao; Zhaoyan Shen {Zhaoyan Shen Orcidaaaayaaadybddgyiije}; Mengying Zhao; Zheyu Yan; Zhenge Jia
+iPCL-M: Pre-training of Chip Layout for Metrics Evaluation and Optimization | Xinhua Lai; He Liu; Weiguo Li; Yihang Qiu; Miao Liu; Simin Tao; Xingquan Li; Jungang Xu
+Thermal Stability Strategy for a 12nm/28nm Hybrid-Bonding Wafer-on-Wafer 3D-Integrated eFlash In-Memory Computing SoC | Guangyao Wang; Saiya Wang; Yuexi Lv; Jenny Ma; Jing Kou; Yizhe Chen; Jinhao Guo {Jinhao Guo Orcidaaajyaaafyjfiiyifhj}; Yichen Song; Yingming Lu; Wang Kang
+SSD Reforge: Dynamic Parity Management to Extend SSD Lifetime under Aging | Ziyu Zeng; Yingdi Shan; Jinlei Jiang; Mingxing Zhang; Yongwei Wu
+Hardware-Aware Neural Architecture Search for Real-Time BEV-Based 3D Object Detection | Jisup Lee; Soonhoi Ha; Jeongwon Her
+PEACE: Algorithm-Hardware Co-Design for PE-Granular Energy-Aware Compressed GEMM Acceleration | Yueting Li; Terry Tao Ye; He Xiao; Zheng Wu Liu; Ngai Wong; Weisheng Zhao {Weisheng Zhao Orcidaaaayaaabyiaiiyaeae}
+ACE-NAS: A Zero-Cost NAS Framework for Co-Design of Architecture and Encoding in Spiking Neural Networks | Mingyu Qin; Liangming Fang; Wei Liu; Jinghai Wang; Shanlin Xiao
+KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models | Zihao Zheng; Zhihao Mao; Maoliang Li; Jiayu Chen; Xinhao Sun; Zhaobo Zhang; Donggang Cao; Hong Mei; Xiang Chen
+Seeing Through Silicon: Multimodal Thermal Reconstruction via Physics-Informed Diffusion | Jing Li {Jing Li Orcidaaajyaaacyffbiygceh}; Yuquan Sun; Wei W Xing; Yuanqing Cheng
+PIMony: A DRAM-PIM Design for Harmonizing PIM and Memory Accesses with Minimal Interference | Gyeonghwan Park; Inseong Choi; Byungkuk Yoon; Sanghyeok Han; Jae-Joon Kim
+Graph-Based Attack-Chain Traceback across Multiple In-Vehicle Network Domains | Abla Smahi; Xiaohang Wang; Yu Xin; Chang Zhu; Amit Kumar Singh; Kaiwei Wu; Yingtao Jiang; Kui Ren
+Pegasus: Personalized and Communication-Efficient Mixture-of-Experts System for Distributed Edge LLM Inference | Zhixuan Liao; Kongyange Zhao; Tao Ouyang; Liekang Zeng; Siqi Luo; Xu Chen
+RTFL: Energy-Aware Federated Learning for AIoT Design Via Adaptive Quantization-based Multi-Agent Scheduling | Jun Xia; Junqi Zhang; Zhaorong Zhu; Wenjie Chen; Mingsong Chen
+Phantom Walk: Reducing the Post-Migration Translation Path via Proactive Translation Dissemination in Multi-GPU Systems | Jihun Choi; Jaesang Moh; Tae Hee Han
+PD-Swap: Prefill-Decode Logic Swapping for End-to-End LLM Inference on Edge FPGAs via Dynamic Partial Reconfiguration | Yifan Zhang {Yifan Zhang Orcidaaajyaaacyhdbfyibfb}; Zhiheng Chen; Ye Qiao; Zhenyu Tang; Sitao Huang
+SafeGen: LLM-Driven Assertion Generation and Fault Criticality Evaluation for Functional Safety | Xuanyi Tan; Arjun Chaudhuri; Rubin Parekhji; Krishnendu Chakrabarty
+Athena: Analytical Timing-Aware Pre-Silicon Estimation of Side-Channel Leakage | C. Rohin Menon; Annapurna Valiveti; Janakiraman Viraraghavan; Chester Rebeiro
+HyperLiDAR: Adaptive Post-Deployment LiDAR Segmentation via Hyperdimensional Computing | Ivannia Gomez Moreno; Yi Yao; Ye Tian; Xiaofan Yu; Flavio Ponzina; Michael Sullivan; Jingyi Zhang; Mingyu Yang; Hun Seok Kim; Tajana Rosing
+Optimized Time-dependent Hamiltonian Evolution Quantum Solver for Power System Transient Computations | Jiyuan Liu; Yongming Tang; Baoping Wang; Mengdi Sun; He Li
+A Hamiltonian-Guided Pre-Trainer for Variational Quantum Algorithms | Taotao Zhao; He Li
+Test Point Insertion with ATPG-Free Self-Supervised Learning | Tae-Min Park; Sung-Hyuk Cho; Jeongyeol Lee; Jiwhan Kim; Nur A Touba; Joon-Sung Yang
+CacheParallel: Comprehensively Exploring Multi-level Acceleration for Diffusion Models | Qianru Lyu; Di Niu; Jinwei Xu; Jingfei Jiang; Xiangrui Yang; Sheng Ma; Dongsheng Li
+REFLEX: Rewrite-Free Row-Aligned Sparse Attention for Efficient LLM Execution on PIM | Juhong Park; Yintao He; Sangheum Yeon; Yiran Chen; Jong Hwan Ko
+PCBgen3D: A Self-Correcting Graph-based MLLM Framework for Automated PCB 3D Models Generation | Zhaohai Di; Jindong Tu; Zhiyuan He; Yuan Pu; Tinghuan Chen
+HAP: Efficient Quantization Harnessing Adaptive Precision for DNN Hardware Acceleration | Erjing Luo; Xinkuang Geng; Honglan Jiang; Leibo Liu; Jie Han
+TransSyn: Scalable, Area-Oriented Transistor Network Synthesis via Cut-Based Mapper with SAT-Based Refinement | Jiun-Cheng Tsai; Wei-Min Hsu; Hsuan-Ming Huang; Jen-Hang Yang; Heng-Liang Huang; Yen-Ju Su; Hung-Pin Wen
+Dart: Towards Redundancy-Free RTL Simulation via DAG-Driven Execution | Jingyi Zhou {Jingyi Zhou Orcidaaajyaaaayjfidybjix}; Yi Zhang; Yu Huang {Yu Huang Orcidaaaayaaacydjchybbac}; Yang Wu; Chunyan Xu; Shaofei Li; Xueqi Li; Long Zheng {Long Zheng Orcidaaajyaaaiyhiehybjaj}; Xiaofei Liao; Hai Jin
+OpenACMv2: An Accuracy-Constrained Co-Optimization Framework for Approximate DCiM | Yiqi Zhou; Yue Yuan; Yikai Wang; Bohao Liu; Qinxin Mei; Zhuohua Liu; Shan Shen; Wei Xing; Daying Sun; Li Li; Guozhu Liu
+Rectilinear Soft Module Floorplanning via Differentiable Polygon Shaping Model and Flow-based Legalization | Fuxing Huang; Qiyuan Chen; Hao Wu {Hao Wu Orcidaaajyaaafyhdiaycicg}; Hao Gu; Wenxing Zhu; Xinning Liu; Ziran Zhu
+Relay-GS: Reusing Temporal Sort Information for 4D Gaussian Splatting Acceleration | Yeonggeon Kim; Seongmin Ki; Sangkyu Jeon; Sungju Ryu
+On-Demand Multi-Task Sparsity for Efficient Large-Model Deployment on Edge Devices | Lianming Huang; Haibo Hu; Qiao Li; Nan Guan; Chun Jason Xue
+PipeGS: Unlocking 3DGS Pipeline Parallelism via Hierarchical Reuse and Dynamic Partitioning | Xueling Wang; Yuzhou Chen; Zhican Wang; Pan Zhao; Renda Jian; Yitian Chen; Chen Zhang {Chen Zhang Orcidaaaayaaadychgcychcg}; Yang Hu; Guanghui He
+LRTA: Routability-Driven 3D-aware Track Assignment with Layer Reassignment | Pengcheng Huang; Zepeng Li; Zhenkun Lin; Guangyong Chen; Genggeng Liu; Wen-Hao Liu; Xing Huang
+Efficient HLS Accelerator Floorplan on Multi-Die FPGA Aided by Graph Neural Networks | Haoran Xue; Teng Wang; Qianyu Cheng; Zhendong Zheng; Wenqi Lou; Lei Gong {Lei Gong Orcidaaaayaaacyidjbyffcg}; Xi Li; Xuehai Zhou
+GPU-Fuzz: Finding Memory Errors in Deep Learning Frameworks | Zihao Li; Hongyi Lu; Yanan Guo; Zhenkai Zhang; Shuai Wang; Fengwei Zhang
+AccShield: Operator-Aware Robust Scheduling for Fault-Tolerant AI Accelerators | Chenyang Wang; Hengshan Yue; Qianhao Wang; Tianle Li; Yongzhe Ma; Zeyu Guan; Jingweijia Tan; Xiaohui Wei
+SharedKD: Gradient-Guided Dynamic Student Discovery inside a Single 3D Object Detector | Hyunjoon Cho; Sangho An; Hyunsung Park; Jangho Kim
+SpRDA: An Efficient Sparse Accelerator for Robotics Diffusion Model | Renda Jian; Yuzhou Chen; Pan Zhao; Yitian Chen; Zhican Wang; Xueling Wang; Chen Zhang {Chen Zhang Orcidaaaayaaadychgcychcg}; Guanghui He
+Z-ParaSwap: Co-Optimizing ZNS Parallelism and Swapping for Heterogeneous Graph Neural Network | Shun-Ying Hsieh; Tseng-Yi Chen; Yuan-Hao Chang {Yuan-Hao Chang Orcidaaaayaaadycigeyhfdi}
+Towards Practical Live Migration for Heterogeneous Confidential Virtual Machines | Jianquan Cai; Xiaoxi Ren; Shuang Liu; Shoumeng Yan; Kehuan Zhang; Yinqian Zhang
+CHiRM-DSE: CodeLLM-based Hierarchical and Rule-Mining Guided DSE for FPGA accelerators | Shi Chao; Teng Wang; Zhu Qinggang; Qianyu Cheng; Jing Wu; Wenqi Lou; Lei Gong {Lei Gong Orcidaaaayaaacyidjbyffcg}; Zhou Xuehai
+Prelude: Priming-Guided State Reconstruction for Efficient FPGA Processor Debugging | Jialin Sun; Yuchen Hu; Dean You; Hui Wang {Hui Wang Orcidaaajyaaaayeahiygggh}; Yushu Du; Xinwei Fang; Zhe Jiang
+DAPA: Distribution Aware Piecewise Activation Functions for On-Device Transformer Inference and Training | Maoyang Xiang; Bo Wang
+PiMM-NoC: Process-in-Memristor-Memory NoC with RL Mapping Framework for Versatile AI Models | Ziang Xie; Yaoyu Tao; Zelun Pan; Haojun Chen; Zhiyuan Li; Qinghao Wang; Zhiming Pan; Yihang Zhu; Zixiang Luo; Yian Yang; Guang Mo; Kaiwen Long; Yaodong Yang; Yuchao Yang
+Acc-SpMV: Accelerating General-purpose Sparse Matrix-Vector Multiplication with GPU CUDA Cores | Tang Lei; Xin Zhikuang; Wang Zijian; Zhou Chunbao; Wang Jue; Wang Yangang
+ODBP: Obfuscation Design Approach for Biochemical Protocols in Continuous-Flow Microfluidic Biochips | Bowen Liu; Yuhan Zhu; Youlin Pan; Ruping Zhou; Zhisheng Chen; Genggeng Liu; Xing Huang
+DyPamear: Efficient and Scalable Dynamic Graph Pattern Mining on Practical Processing-in-Memory Architecture | Yi Zhang; Yu Huang {Yu Huang Orcidaaaayaaacydjchybbac}; Deting Chen; Chaoqiang Liu; Haifeng Liu; Xueqi Li; Xiaofei Liao; Hai Jin
+Overmind NSA: A Unified Neuro-Symbolic Computing Architecture with Approximate Nonlinear Activations and Preemptive Memory Bypass | Weilun Wang; Zirui Wang; Wantong Li
+Enabling Robust On-Device Personalization via Pulse-Based Mapping and Noise Suppression for Non-Ideal CIM Architecture | Yiyang Shi; Xinyu Liu; Zhenge Jia; Shaocong Wang
+EastPCG: An Efficient and Self-Tuning Graph Sparsification Based PCG Solver for Circuit Simulation | Baiyu Chen; Wenjian Yu
+HyperWafer: Communication-Aware Sparse Matrix Multiplication on Wafer-Scale Chips | Zhongcheng Du; Yu Huang {Yu Huang Orcidaaaayaaacydjchybbac}; Yi Zhang; Qihang Qiu; Chencheng Ye; Huanyu Wu; Qie Wang; Xueqi Li; Long Zheng {Long Zheng Orcidaaajyaaaiyhiehybjaj}; Xiaofei Liao; Hai Jin
+Toward True-3D Timing-Driven Analytical Global Placement for Mixed-Size Face-to-Face 3D ICs | Qiyuan Chen; Fuxing Huang; Lixin Chen; Hao Wu {Hao Wu Orcidaaajyaaafyhdiaycicg}; Hao Gu; Xiqiong Bai; Xi Wang; Ziran Zhu
+Flip-FET-Based VLSI Design Framework with Congestion-Aware Dual-Side Routing | Sojung Park; Junghyun Yoon; Jooyeon Jeong; Heechun Park
+drcAgent: A Design Rule Aware LLM Agent for DRC Auto-Fix with Adversarial Reinforcement Learning | Zihang Ma; Zhuoheng Wan; Haodong Lu; Kun Wang {Kun Wang Orcidaaaayaaacyhciiybhij}
+RFIPSA: A Reconfigurable FIP-based Systolic Array for Various Matrix-Intensive Workloads | Zongfan Wu; Dong Jiang; Weijie Chen; Junyi Mai; Longyuan Kang; Enyi Yao
+PMTPA: An Ising Model-Based Parallel-Momentum Tempering Processing Architecture for Combinatorial Optimization | Jinsa Hu; Xiangrui Wang; Dong Jiang; Junyi Mai; Zhanhong Huang; Enyi Yao
+Orchestrating Dual-Boundaries: An Arithmetic Intensity Inspired Acceleration Framework for Diffusion Language Models | Linye Wei; Wenjue Chen; Pingzhi Tang; Xiaotian Guo; Le Ye; Runsheng Wang; Meng Li
+GTX: Graph Transformer for Parasitic EXtraction on Analog Circuits | Youngchang Choi; Myungjun Kook; Seokhyeong Kang
+DeTrojan: Detecting Trojan Circuits Using a Purpose-Built Graph Neural Network with Community-Enhanced Classification | Chien-Tung Kuo; Chen-Ching Nieh; Jie-Hong Roland Jiang; Chung-Yang Huang
+Adana: Accelerating Large Language Models via Adaptive Nonuniform Asymmetric Quantization | Xinkuang Geng; Siting Liu; Hui Wang {Hui Wang Orcidaaaayaaacyegiiybefb}; Leibo Liu; Jie Han; Honglan Jiang
+ExpertFlow: Efficient Mixture-of-Experts Inference via Predictive Expert Caching and Token Scheduling | Xin He; Shunkang Zhang; Kaijie Tang; Shaohuai Shi; Yuxin Wang; Zihao Zeng {Zihao Zeng Orcidaaaayaaacyehefyfddb}; Zhenheng Tang; Xiaowen Chu; Haiyan Yin; Ivor W Tsang; Yew Soon Ong
+PRISM: Priority Aware Shared Scale Microscaling Format for 4-bit Quantization | Dongyoung Lee; Seokjin Kim; Yiran Chen; Ik Joon Chang
+Safe-IoT : A Memory-Efficient HW/SW Co-Designed ML-DSA Accelerator for IoT Edge Devices | Yan Xu; Jingqi Zhang; Mengquan Li; Xinghua Wang; An Wang; Liehuang Zhu
+WSC-Cost: An Accurate Cost Modeling Framework for Wafer-Scale Chips | Dingcheng Jiang; Guanghong Wu; Jingyao Liu; Xinru Tang; Jiamu Fu; Taiquan Wei; Jinyi Deng; Yang Hu; Shouyi Yin
+CoX-MoE: Coalesced Expert Execution for High-Throughput MoE Inference with AMX-Enabled CPU-GPU Co-Execution | Mu-Young Son; Yi Chen; Seungjae Yoo; Soongyu Choi; Joo-Young Kim
+MIRAGE: Runtime Scheduling for Multi-Vector Image Retrieval with Hierarchical Decomposition | Maoliang Li; Ke Li; Yaoyang Liu; Jiayu Chen; Zihao Zheng; Chenchen Liu; Guojie Luo; Yinjun Wu; Xiang Chen
+TRAM: Training Approximate Multiplier Structures for Low-Power AI Accelerators | Chang Meng; Hanyu Wang; Yuyang Ye; Mingfei Yu; Wayne Burleson; Giovanni De Micheli
+Instruction-Level Side-Channel Disassembly on Modern Complex CPUs via Voltage Waveform Analysis | Yucheng Ji; Ruibin Xia; Hanyuan Zou; Yingqi Zhang; Weidong Liu; Jiaxing Song; Dongsheng Wang
+ALOHA: Area-efficient and Low-power StOchastic Computing with HAmmersley Sequences | Zhaojun Ni; Yutao Gong; Honglan Jiang; Siting Liu
+SparseE: Unlocking Sparsities in Encrypted Sparse Matrix Multiplication via Hardware-Software Co-Design | Yuntao Wei; Xueyan Wang; Song Bian; Yier Jin; Weisheng Zhao {Weisheng Zhao Orcidaaaayaaabyiaiiyaeae}
+TierANNS: Scalable Graph-based ANNS with CXL-enabled Tiered Data Placement | Ying Zhang; Chao Li; Xiaowei Chen; Tianyu Wang; Chenlin Ma; Zhaoyan Shen {Zhaoyan Shen Orcidaaaayaaabyjfcgyggde}; Jiaxian Chen; Kecheng Huang
+PeFoo-L: A General Framework for Preconditioned Forward-Only Optimizer Enabling LLM Fine-tuning on the Edge | Yuanfang Wang; Yu Li; Zhinan Qin
+In-Memory ADC-Based Nonlinear Activation Quantization for Efficient In-Memory Computing | Shuai Dong; Junyi Yang; Biyan Zhou; Hongyang Shang; Gourav Datta; Arindam Basu
+Design Technology Co-optimization for Network on Chip in High Performance CPUs at 3nm node using Monolithic 3D and Backside Interconnect Technologies | Tianchi Liu; Hu Zhou; Zexu Leng; Zhiyong Zhang; Lianmao Peng; Rongmei Chen
+PhotoMT : Accelerating Zero-Knowledge Proofs with a Photonic-Electronic Merkle Tree Engine | Yan Xu; Mengquan Li; Shu Li; Zhaoyuan Zhang; Kenli Li
+PIMA-SecDB: Processing-in-memory Acceleration for Fully Homomorphic Encryption Databases | Lin Ding; Penggao He; Jiliang Zhang {Jiliang Zhang Orcidaaaayaaacyabejyeaab}
+IR-Drop Aware Global Placement with PDN Optimization and GPU-Accelerated Analysis for Mitigating Global and Local IR-Drop | Jai-Ming Lin; Pin-Yu Chen {Pin-Yu Chen Orcidaaajyaaahyghfbybaja}; Zhao-Xian Huang; Chen-Fa Tsai; De-Shiun Fu; Shih-Cheng Huang
+VeRA+: Vector-Based Lightweight Compensation for Drift-Resilient RRAM In-Memory Computing | Weirong Dong; Kai Zhou {Kai Zhou Orcidaaajyaaagyceijyehaj}; Zhen Kong; Zhengke Yang; Quan Cheng; Haoyuan Li; Junkai Huang; Jun Lan; Yida Li; Masanori Hashimoto; Longyang Lin
+HeRo: Adaptive Orchestration of Retrieval-Augmented Generation on Heterogeneous Mobile SoC | Maoliang Li; Jiayu Chen; Zihao Zheng; Ziqian Li; Xinhao Sun; Guojie Luo; Chenchen Liu; Xiang Chen
+Are They All Safe? Practical Fault Injection Attacks on FPGA Logic Synthesis Tools | Jiaxin Li; Shikai Guo; Zhihao Xu; Qian Ma; Xiaochen Li; He Jiang
+Weaver: Stratified Expert Scheduling for Memory-Constrained MoE Inference | Han Li; Jingwei Sun; Junqing Lin; Guangzhong Sun
+UltraSketchLLM: Sub-1-Bit LLM Compression via Sketch and Hardware-Friendly Operators | Sunan Zou; Xueting Sun; Ziyun Zhang; Guojie Luo
+ChipModeler: LLM-Aided Reference Model Design for Agile Hardware Verification | Jianmin Ye; Yifan Zhang {Yifan Zhang Orcidaaajyaaahyfjcjyjcac}; Tianyang Liu; Qi Tian; Shengchu Su; Lik Tung Fu; Nan Guan; Zhe Jiang; Xi Wang
+ShortCircuit: AlphaZero-Driven Generative Circuit Design | Dimitrios Tsaras; Antoine Frederic Grosnit; Lei Chen {Lei Chen Orcidaaaayaaacyeeecyfjcx}; Zhiyao Xie {Zhiyao Xie Orcidaaaayaaacybafeyffab}; Haitham Bou Ammar; Mingxuan Yuan
+HP-CIM: A Computing-in-Memory Transformer Accelerator with ReRAM-based Hash Predictor for Attention Sparsity Exploitation | Tong Li {Tong Li Orcidaaajyaaaeybdegydijg}; Zhiwei Zhou; Jiancong Li; Yuyang Fu; Yingjie Yu; Tong Hu; Jia Chen; Yi Li {Yi Li Orcidaaaayaaadybjdayiffa}; Xiangshui Miao
+A Physics-Prior Intelligent Compact Modeling Framework for BEOL-Compatible DTCO: EKAN-Based Distillation from Neural to Symbolic Models | Xufan Li; Yi Li {Yi Li Orcidaaajyaaajydebjyaghi}; Ning Lin; Xiaoyi Zhang; Yue Zhao; Jiaye Shen; Xiaojuan Qi; Zhongrui Wang; Han Wang {Han Wang Orcidaaaayaaadybfgbyhfdc}; Zhenjie Yao; Lingfei Wang; Ling Li; Ming Liu
+ScoutAttention: Efficient KV Cache Offloading via Layer-Ahead CPU Pre-computation for LLM Inference | Qiuyang Zhang; Kai Zhou {Kai Zhou Orcidaaajyaaadyegibybdch}; Ding Tang; Kai Lu; Cheng Li {Cheng Li Orcidaaaayaaacyajcfyceba}; Zhenyu Yang; Peng Xu {Peng Xu Orcidaaaayaaabyifehyfdee}; Jiguang Wan
+METRIC: An MDS-Analog ECC with Minimum Two-Column Redundancy for Fault-Tolerant, Layer-Aware IMC Architecture | Jiajun Gao; Chengping He; Haozheng Wan; Zhanzhi Liu; Mingrui Jiang; Can Li
+vTen: Tensor-Centric Verification Framework for Domain-Specific Accelerators | Chanmin Baek; Keehyuk Lee; Mincheol Cha; Somi Hong; Xuan Truong Nguyen; Hyuk-Jae Lee
+LightningFNO: Ultra-Fast Modeling and Inverse Design for Photonic Matrix-Vector Multiplication Computing Units | Mingyuan Li; Qisheng Yang; Yichi Zhang; Xiaoxuan Wu; Guochang Lin; Tian-ling Ren
+Hierarchical Pareto-Prompted Optimization for Probabilistic DAG Scheduling on Real-Time Systems | Yili Guo; Weijie Wang; Xingchen Liu; Zuoyan Qin; Liangliang He; Weichen Liu; Wanli Chang
+SVACoder: Training Specialized LLMs for Hardware Assertion Generation via RTL-Grounded Bidirectional Data Synthesis | Yutong Wu; Chenrui Cao; Pengwei Jin; Di Huang; Rui Zhang {Rui Zhang Orcidaaaayaaabyigjbyifej}; Xishan Zhang; Zidong Du; Qi Guo; Xing Hu
+Adaptive Multiply-Accumulate Unit with Scalable Critical Path for Aggressive Voltage Underscaling DNN Accelerators | Tongjing Wu; Siting Liu; Tong Li {Tong Li Orcidaaaayaaadycbgiyhici}; Hui Wang {Hui Wang Orcidaaaayaaacyegiiybefb}; Zhigang Mao; Jie Han; Honglan Jiang
+ReConnaissance: Correctly Tracking Multiple Secrets using Reveal/Conceal Paradigms | Amund Bergland Kvalsvik; Magnus Själander
+TsetlinWiSARD: On-Chip Training of Weightless Neural Networks using Tsetlin Automata on FPGAs | Shengyu Duan; Marcos Luiggi Lemos Sartori; Rishad Shafik; Alex Yakovlev
+MXP: A Posit-Inspired Microscaling Format for Vision-Language Tasks | Dohyun Kim; Byungkuk Yoon; Jehun Lee; Juheun Lee; Jae-Joon Kim
+UBFP-IMC: Ultralarge Bit-Width Digital Floating-Point In-Memory Computing Accelerator for Scientific Computing | Yongjian Xu; Biwei Liu; Tianbo Ming; Zhenyu Wu; Yuanxi Peng
+UNCHARTED: A Universal Circuit Design Hierarchical Model based on Auto-Regressive Spatio-Temporal Graph Neural Network with Exogenous Driving Inputs | Xinyu Chen; Wanyeong Jung
+B-Flex: Exploration of Broader Flip-Flop Design Space Based on FSM Exhaustive Search | Hyunsung Jeong; Kyounghun Kang; Wanyeong Jung; Jongeun Lee
+Hestia: Hyperthread-Level Scheduling for Cloud Microservices with Interference-Aware Attention | Dingyu Yang; Fanyong Kong; Jie Dai; Shiyou Qian; Shuangwei Li; Jian Cao; Guangtao Xue; Gang Chen
+CAPA: Convertibility-Aware Mixed-Precision Accelerator for Asymmetric GEMM in Weight-Only Quantized LLMs | Jihyun Moon; Insu Choi; Seungchan Lee; Joon-Sung Yang
+Area-Optimal and Routability-Driven Layout Synthesis for Multi-Row Complementary-FET Standard Cells | Hao Wu {Hao Wu Orcidaaajyaaafyhdiaycicg}; Keyu Peng; Fuxing Huang; Qiyuan Chen; Zhengzhe Zheng; Jianli Chen {Jianli Chen Orcidaaaayaaacybdjbycgjg}; Ziran Zhu
+HBSpec: A Hybrid-Bonding-based Heterogeneous Accelerator for Efficient Tree-Structured Speculative Decoding | Runze Wang; Qinggang Wang; Haifeng Liu; Xinyu Zhu; Chenggang Duan; Long Zheng {Long Zheng Orcidaaaayaaabyhjadycagb}; Xiaofei Liao; Hai Jin; Jingling Xue
+XRel-Graph: Graph Learning-Driven Cross-Layer Reliability Management in Embedded Mixed-Criticality Systems | Behnaz Ranjbar; Siva Satyendra Sahoo; Rohit Yalavarthy; Akash Kumar
+COM-BNN: A Configurable Low Power MRAM-based Computing-in-Memory Accelerator for Binary Convolutional Computations | Keni Qiu; Can Gao; Xuejin Li; Chuting Xu; Li Su; Kaiwei Zou; Yongpan Liu
+Hybrid PIM-oriented Architecture-Dataflow Co-Design for Heterogeneous LLM Inference | Hai Huang; Chenchen Liu; Feng Qiu; Xiang Chen; Weisheng Zhao {Weisheng Zhao Orcidaaaayaaabyiaiiyaeae}
+Stitch: Assertion-Guided Patching of On-Chip Protocol Implementations using LLMs | Melisande Zonta-Roudes; Nora Hinderling; Shweta Shinde
+PillarSparse: Rethinking Unstructured Sparse Formats for Tensor Cores | Junyu Gu; Jue Wang; Zhikuang Xin; Zhiqiang Liang; Zongguo Wang; Hongyu Gao; Peng Di; Yangang Wang
+FlowPlace: Flow Matching for Chip Placement | Peng Xie; Ke Xue; Yunqi Shi; Ruo-Tong Chen; Chengrui Gao; Siyuan Xu; Chenjian Ding; Mingxuan Yuan; Chao Qian
+SCOUT: Thermal-Aware SRAM Allocation for Real-Time DNN Tasks on Edge TPU | Changhun Han; Chihun Choi; Namseok Lee; Kilho Lee; Hoon Sung Chwa; Sangeun Oh
+Nash: A Neighbor-Aware Shared Memory Design on GPU for Accelerating AI Workloads | Hanqing Li; Tiejun Li; Sheng Ma; Jianmin Zhang; Hanzhi Xun; Lizhou Wu
+ORBIS: Output-Guided Token Reduction with Distribution-Aware Matching for Video Diffusion Acceleration | Hangyeol Lee; Joo-Young Kim
+EASY-ZKP: An End-to-end FPGA-accelerated System for Zero Knowledge Proofs | Yuanming Song; Shiyao Li; Lianghao Chu; Shiqing Li; Wei Zhang {Wei Zhang Orcidaaaayaaadycgbfycgad}; Lei Ju
+Dropping Multiple Literals per SAT call in IC3 Model Checking | Tianjun Bu; Zhichao Lyu; Qiusong Yang
+Coordinated Clip-Wise Gradient Scheduling for Full-Chip ILT via Policy Learning | Ziyang Yu; Shuo Yin; Su Zheng; Xiaoxiao Liang; Yuzhe Ma; Bei Yu
+PRISM: Dynamic Primitive-Based Forecasting for Large-Scale GPU Cluster Workloads | Xin Wu; Fei Teng; XingWang Li; Bin Zheng; Qiang Duan
+Beyond Fuzzer Islands: CPU Fuzzing via Smart Coordination | Yuchen Hu; Jialin Sun; Yushu Du; Renshuang Jiang; Ning Wang {Ning Wang Orcidaaaayaaacydiieybica}; Weiwei Shan; Xinwei Fang; Xi Wang; Nan Guan; Zhe Jiang
+NetDeTox: Adversarial and Efficient Evasion of Hardware-Security GNNs via RL-LLM Orchestration | Zeng Wang; Minghao Shao; Akashdeep Saha; Ramesh Karri; Johann Knechtel; Muhammad Shafique; Ozgur Sinanoglu
+Crosstalk Timing Prediction via Graph Prompt Learning in Aggressor-Victim RC Networks | Yuren Zhou; Fan Yang {Fan Yang Orcidaaajyaaaaydggbyddjc}; Zihao Zeng {Zihao Zeng Orcidaaajyaaajyjcedyhdgi}; Yifan Wang; Yuyang Ye; Qing He
+Highly-Parallel Atom-Detection Accelerator for Tweezer-Based Neutral Atom Quantum Computers | Jonas Winklmann; Yian Yu; Xiaorang Guo; Korbinian Staudacher; Martin Schulz
+Integrating LLMs into a Two-Tier Traditional Methodology for Automated Verilog Code Generation | Pei-Lin Lu; Bilal El Jamal; Alex Doboli
+MemFlow: Characterizing Memory Traffic Contention in Disaggregated Architectures | Fujun He; Tuo Fang; Huaxiang Cai; Baolong Cui; Zhihe Zhang; Yishan Yao; Xiabing Li; Linyi Du; Chuyue Ye; Pingyi Huo; Bin Gao; Yiming Zhang {Yiming Zhang Orcidaaaayaaabygefayieif}; Pengfei Zheng; Yunfei Du
+How Can Reinforcement Learning Achieve Expert-level Placement? | Ruo-Tong Chen; Ke Xue; Chengrui Gao; Yunqi Shi; Tian Xu; Peng Xie; Siyuan Xu; Mingxuan Yuan; Chao Qian; Zhi-Hua Zhou
+Path-Based Timing Analysis Acceleration via Segment-Level Timing Arc Reuse | Yuyang Ye; Xiangfei Hu; Leyun Tian; Chang Meng; Qing He; Longxing Shi
+Exploiting Movable Logical Qubits for Lattice Surgery Compilation | Laura S. Herzog; Lucas Berent; Aleksander Kubica; Robert Wille
+DeInfer: Efficient Parallel Inferencing for Decomposed Large Language Models | You-Liang Huang; Xinhao Huang; Chengxi Liao; Zeyi Wen
+Minimizing the Number of Code Switching Operations in Fault-Tolerant Quantum Circuits | Erik Weilandt; Tom Peham; Robert Wille
+ARC-SRAM: A Memory Subarray with Local Addressing and Reduced Access Energy | Ismail Bourhaeil; Geerten Verweij; Mahmood Naderan-Tahan; Dawit Abdi; Prashant Dubey; Dwaipayan Biswas; Georgi Gaydadjiev; Francky Catthoor; Said Hamdioui
+From Block to Range: Rethinking the Fundamental Unit of Log-Structured File Systems for ZNS SSDs | Zhenhua Tan; Kan Zhong; Zhiwang Yu; Haorui He; Linbo Long; Duo Liu; Jingcheng Shen
+LLM4SDC: Leveraging Multi-Agent System for Automated SDC Generation and Benchmarking | Peiyi Han; Yuntao Lu; Haiyang Liu; Fangzhou Liu; Xufeng Yao; Yuyang Ye
+TOPCELL: Topology Optimization of Standard Cell via LLMs | Zhan Song; Yu-Tung Liu; Chen Chen {Chen Chen Orcidaaajyaaahyiicfygcga}; Guoheng Sun; Jiaqi Yin; Chia-tung Ho; Ang Li; Haoxing Ren; Cunxi Yu
+PD-Net: Learning Device-Invariant Representations for Heterogeneous Cross-Device Side-Channel Attacks | Dalin He; Wei Cheng; Yuejun Liu; Jingdian Ming; Yongbin Zhou
+Think Before You Prune: Self-Reflective Structured Pruning for Reasoning Language Models | Ziyan Wang; Enmao Diao; Qi Le; Pu Wang; Guanchu Wang; Minwoo Lee; Shu-ping Yeh; Li Yang
+HIP-MaN: Hippocampus-Inspired Periodic Mapping and Navigation for Autonomous Mobile Robot | Daeyoung Kim; Seonghan Kwon; Seongsik Park; Hyunjae Jang {Hyunjae Jang Orcidaaaayaaacydcefyggib}; Jaewook Kim; YeonJoo Jeong; Inho Kim; Jong-Kook Kim; Jongkil Park
+Adaptive Read Retry Table Extension for Enhanced Data Reliability in 3D NAND Flash Memory | Han-Yu Liao; Chen-Xing Chang; Jen-Wei Hsieh; Hung-Pin Chen; Yuan-Hao Chang {Yuan-Hao Chang Orcidaaaayaaacybcicycbbb}
+HySpecPro: Scalable Hypergraph Partitioning via Spectral Projection Optimization | Rongjian Liang; Zhuo Feng; Haoxing Ren
+BiBNN: 88.6% Computation Reduction in Bayesian Neural Networks via Post-Training Bernoullization | Xiaotao Jia; Bohan Wang; Xueyan Wang; Jianlei Yang; Weisheng Zhao {Weisheng Zhao Orcidaaaayaaabyiaiiyaeae}
+M²CAM: A Multi-level Memristor-based Self-adaptive CAM Architecture for Genome Processing Acceleration | Yang Han; Lianfeng Yu; Teng Zhang; Bowen Wang; Yihang Zhu; Lei Cai; Yaoyu Tao; Yuchao Yang
+Raise the Shields: A Modular RISC-V Extension for Post Quantum Cryptography | Alessandra Dolmeta; Valeria Piscopo; Maurizio Martina; Guido Masera; Michael Hutter
+Operator-Level Acceleration for Sparse 3D Object Detection | Hongjin Zhong; Jingyu Guo; Mingyue Cui; Shuai Liu; Yuanhai Zhang; Kai Huang
+DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation | Zebin Yang; Yijiahao Qi; Tong Xie; Bo Yu; Shaoshan Liu; Meng Li
+Insights from Verification: Training a Verilog Generation LLM using Reinforcement Learning with Testbench Feedback | Ning Wang {Ning Wang Orcidaaaayaaacydiieybica}; Bingkun Yao; Jie Zhou; Yuchen Hu; Xi Wang; Zhe Jiang; Nan Guan
+An Energy-Efficient Dataflow Architecture for Efficient MoE Model Inference | Kexin Li; Qinggang Wang; Chuanhui Qi; Shaoxian Xu; Wenkan Huang; Xiangzheng Yang; Ruoshi Li; Bo Liu {Bo Liu Orcidaaaayaaacyijaiyahhh}; Long Zheng {Long Zheng Orcidaaaayaaabyhjadycagb}; Xiaofei Liao; Hai Jin
+Lin-search: Scaling Exact Synthesis of CNOT Circuits via Hybrid Iterative Deepening Search | Chenjian Li; Xiangzhen Zhou; Ji Guan; Fanxu Meng; Pengcheng Zhu; Yu Luo
+NotSoTiny: A Large, Living Benchmark for RTL Code Generation | Razine Moundir Ghorab; Emanuele Parisi; Cristian. Gutierrez; Miquel Alberti-Binimelis; Miquel Moreto; Dario Garcia-Gasulla; Gokcen Kestor
+PanGaea: A Unified Memory-Efficient Accelerator for Pangenome Chaining and Alignment | Shilin Tian; Fangzhou Ye; Amir Ghazizadeh Ahsaei; Wei Zhang {Wei Zhang Orcidaaaayaaadydgafyjdhd}; Hao Zheng
+PLONK-Hammer:Breaking Input Privacy of PLONK Proving Systems via Rowhammer | Zhiwen Zhang; Junkai Liang; Xin Zhang {Xin Zhang Orcidaaaayaaadyebifyhcbe}; Qingni Shen; Cong Li {Cong Li Orcidaaaayaaabyggaeyahai}; Yuejian Fang
+FlashHD: A Flash-Based In-Storage Hyperdimensional Computing Framework for Hierarchical Sequence Matching | Wen-Hsin Liu; Chieh-Lin Tsai; Wen Sheng Lim; Ray-Ting Huang; Han-Wen Hu; Tei-Wei Kuo; Yuan-Hao Chang {Yuan-Hao Chang Orcidaaaayaaacybcicycbbb}
+Excavating Consistency Across Editing Steps for Effective Multi-Step Image Editing | Chunyu Qi; Zhuoran Song; Cheng Gu; Zhihui Fu; Jianglong Chang; Jun Wang; Xiaoyao Liang; Haibing Guan
+Real-time, Lightweight, High Coverage Error Detection and Correction for CRYSTALS with Small-Modulus Paths | Ziying Ni; Ayesha Khalid; Yijun Cui; Weiqiang Liu; Maire O'Neill
+CircuitDiff: Bridging Netlist Knowledge with RTL based on Graph Denoising Diffusion | Ning Wang {Ning Wang Orcidaaaayaaacydiieybica}; Zichong Deng; Bingkun Yao; Jie Zhou; Yuchen Hu; Xi Wang; Zhe Jiang; Nan Guan
+Scalable Multi-Task Learning through Spiking Neural Networks with Adaptive Task-Switching Policy for Intelligent Autonomous Agents | Rachmad Vidya Wicaksana Putra; Avaneesh Devkota; Muhammad Shafique
+Automated Discovery, Classification, and Systematic Security Verification Methodology for Undocumented Instructions | Yooseok Lee; Junho Jo; Hanjoon Kim; Wonjun Song
+Time-Aware Active Calibration and Scheduling for N-Qubit Systems via Bayesian Optimization and Reinforcement Learning | Ziming Zhao; Tingting Li; Xiaofei Yue; Zhaoxuan Li; Jianwei Yin
+LHGstore: An In-Memory Learned Graph Storage for Fast Updates and Analytics | Pengpeng Qiao; Zhiwei Zhang; Xinzhou Wang; Zhetao Li; Xiaochun Cao; Yang Cao
+EHPC: Efficient Heterogeneous Probabilistic Computing Architecture for Combinatorial Optimization Acceleration | Weican Chen; Chenhao Xia; Haoxuan Wang; Guanwen Yao; Yuxiang Zhang; Yunyi Fu; Fei Liu
+ISA-PM: A Unified ISA Extension and Microarchitecture Enabling Efficient ECPM in IoT Devices | Zhaoyuan Li; Kun Yang; Kui Ren
+LLM-Enhanced Two-Stage Signal Temporal Logic Automatic Transformation with Structured Intermediate Representation | Hongjing Qing; Jie An; Fanjiang Xu
+Nothing Left to Learn: Isomorphic Graph Transformations for Hardware IP Protection | Shaza Elsharief; Lilas Alrahis; Johann Knechtel; Ozgur Sinanoglu
+Floquet-Based Subspace Projection Method for Time-Domain PPV Computation | Yehao Zhang; Yuncheng Xu; Chenyi Tan; Jiamei Mi; Wenjie Yan; Yangfeng Su
+AdaGScale: Viewpoint-Adaptive Gaussian Scaling in 3D Gaussian Splatting to Reduce Gaussian-Tile Pairs | Joongho Jo; Hyerin Lim; Hanjun Choi; Jongsun Park
+An Agile and Accurate Energy Estimation Methodology for CGRA-Mapped Algorithms: The Synchoros Approach | Ritika Ratnu; Dimitrios Stathis; Ahmed Hemani
+AkiraRust: Re-thinking LLM-aided Rust Repair Using a Feedback-guided Thinking Switch | Renshuang Jiang; Yichong Wang; Pan Dong; Xiaoxiang Fang; Zhenling Duan; Tinglue Wang; Yuchen Hu; Jie Yu; Zhe Jiang
+Voyager: An End-to-End Framework for Design-Space Exploration and Generation of DNN Accelerators | Kartik Prabhu; Jeffrey Yu; Xinyuan Allen Pan; Zhouhua Xie; Abigail Aleshire; Zihan Chen; Ammar Ali Ratnani; Priyanka Raina
+ATLAS: AI-Assisted Threat-to-Assertion Learning for System-on-Chip Security Verification | Ishraq Tashdid; Kimia Tasnia; Alexander Garcia; Jonathan Valamehr; Sazadur Rahman
+HyperEFs: Adaptive Clique Sampling for Scalable Effective Resistance Estimation in Large Hypergraphs | Hamed Sajadinia; Yihang Yuan; Zhuo Feng
+Enabling AI ASICs for Zero Knowledge Proof | Jianming Tong; Jingtian Dang; Simon Langowski; Tianhao Huang; Asra Ali; Jeremy Kun; Jevin Jiang; Srinivas Devadas; Tushar Krishna
+EXRA: Efficient Execution of Data-Dominated Applications via ISA Extensions for Expandable Register Files | Heshan Dissanayake; Darshana Jayasinghe; Sri Parameswaran
+LUNA: LUT-Based Neural Architecture for Fast and Low-Cost Qubit Readout | Muhammad Ali Farooq; Giuseppe Di Guglielmo; Abhi Rajagopala; Nhan Tran; Vidya A. Chhabria; Aman Arora
+ReMemTier: Rethinking Memory Tiering for CXL-based SSD via Large Granularity Memory Access | Yi-Sia Gao; Wen Sheng Lim; Tei-Wei Kuo; Yuan-Hao Chang {Yuan-Hao Chang Orcidaaaayaaadycigeyhfdi}
+REACT: Rapid Error-Tolerant Activation Compressor for Efficient Transformer Training | Seungyong Lee; Geonu Yun; Xuan Truong Nguyen; Hyuk-Jae Lee
+ENACT: Ensemble Neural Fields for Reactive Robot Control | Hammad Omar; Ismail Mohamed; Mohamed Ibrahim
+GREEN: Towards Scalable Energy-Efficient Workload Scheduling and Placement in the Cloud | Jinghua Wang; Asser Tantawi; Olivier Tardieu; Alaa S. Youssef; Tamar Eilam; Chen Wang {Chen Wang Orcidaaaayaaadyacaeycdgc}; Pradip Bose; Jiaxin Wan; Klara Nahrstedt; Deming Chen
+iADS: In-situ Adaptive Diffusion Sampling Architecture based on Voltage-Tunable P-bits | Chenhao Xia; Haoxuan Wang; Weican Chen; Hongjie Zeng; Guanwen Yao; Yuxiang Zhang; Yunyi Fu; Fei Liu
+REPAIR: Reliability Enhancement of NVM FPGAs through Lifetime-Aware Differential Partial Reconfiguration | Miran Tobar; Hassan Nassar; Joerg Henkel
+HoloCode: Hybrid Optical-Electronic Edge Encoding for Privacy-Preserving Cloud Training | Ruofan Xing; Arman Akbari; Weikai Lin; Adith Boloor; Alexander Montes McNeil; Michael Moebius; Yongmin Liu; Yuhao Zhu; Xuan Zhang
+WINNER: A Wireless In-Vivo/Ex-Vivo Runtime Analyzer for Intermittent Computing | Justin Feng; Arman Roohi; Nader Sehatbakhsh
+Decoding the Past: Recovering Sensitive Data from SRAM Aging Imprints | Zakia Tamanna Tisha; Gaines Odom; Biswajit Ray; Ujjwal Guin
+Whitespace-Free Rectilinear 3D Floorplanning with Pressure-Driven Orthogonal Laguerre-Voronoi Tessellation (POLT) | Tse-Han Pan; Paul D Franzon
+CO-MAC: A Center-Out Ordered Stochastic MAC for Low-Latency Inference | Hwangyu Cho; Tong Chen; Younghyun Kim
+BREW-RC: Bit-exact Recovery of ECCs from Write Timing in ReRAM Crossbars | Tyler Sheaves; Alric Althoff; Dustin Richmond
+Scalable and Adaptive Parallel Training of Graph Transformer on Large Graphs | Jun-Liang Lin; Kamesh Madduri; Mahmut Taylan Kandemir
+EPAR: Electromagnetic Pathways to Architectural Reliability in Quantum Processors | Navnil Choudhury; Yizhuo Tan; Jiaqi Yu; Jakub Szefer; Kanad Basu
+Scale-Gest: Scalable Model-Space Synthesis and Runtime Selection for On-Device Gesture Detection | Abdul Basit; Saim Rehman; Muhammad Shafique
+UGLMS-uSMILE: Live Measurement Sequencing for Segmented Linearity Identification in ADCs | Thorben Schey; Khaled Karoonlatifi; Michael Weyrich; Andrey Morozov
+Train Once, Calibrate Always: Machine-Learning-Assisted Blind Calibration for Analog-to-Digital Converters | Shamma Nasrin; Matt Kinsinger; Anoop Bengaluru; Jia-Ching Chuang; Sumukh Bhanushali; Arindam Sanyal
+Shared Logic Unleashed: Multiple-Node Boolean Optimization for Next-Gen Synthesis | Alessandro Tempia Calvino; Anubhaw Xess; Anika Prasad; Jacob Minz; Eleonora Testa {Eleonora Testa Orcidaaaayaaadybbbeyiehg}; Walter Lau Neto; Alan Mishchenko; Giovanni De Micheli; Patrick Vuillod; Luca Amaru
+SecureRouter: Encrypted Routing for Efficient Secure Inference | Yukuan Zhang; Mengxin Zheng; Qian Lou
+Escaping Flatland: A Placement Flow for Enabling 3D FPGAs | Cong Hao; Andrew Kahng; Bodhisatta Pramanik; Ismael Youssef
+DUET: Disaggregated Hybrid Mamba-Transformer LLMs with Prefill and Decode-Specific Packages | Alish Kanani; Sangwan Lee; Han Lyu; Jiahao Lin; Jaehyun Park; Umit Ogras
+LEXI: Lossless Exponent Coding for Efficient Inter-Chiplet Communication in Hybrid LLMs | Miao Sun; Alish Kanani; Kaushik Shroff; Umit Ogras
+HW-Router: Hardware-Aware Routing for Scalable Multi-LLM Serving | Ahasan Kabir; Jiaqi Xue; Mengxin Zheng; Qian Lou
+STAMP: Semiconductor Tool-chain Attestation through Wafer-Level Machine Learning-based Process Monitoring | Suraag Sunil Tellakula; Ching-Yi Chang; Matthew Nigh; John Carulli; Yiorgos Makris
+A Boolean Processor-Based Hardware Emulation System with Reconfigurable Interconnects | Ruiyao Pu; Muhan Li; Li Shang; Fan Yang {Fan Yang Orcidaaaayaaadycbgeyibhf}
+Unlocking Automated Datapath Gating via Machine Learning Power Prediction | Felipe Marranghello; Giulia Meuli; Barkha Gupta; Alessandro Tempia Calvino; Eleonora Testa {Eleonora Testa Orcidaaaayaaacygiagybdja}; Walter Lau Neto; Patrick Vuillod; Luca Amaru
+STELLAR: Structure-guided LLM Assertion Retrieval and Generation for Formal Verification | Saeid Rajabi; Chengmo Yang; Satwik Patnaik
+Making Sense of Job Preemption for Distributed Deep Learning Acceleration | Younghun Go; Changyong Shin; Minchul Kang; Jaehyun Hwang; Chuck Yoo; Gyeongsik Yang
+TopGQ: Fast GNN Post-Training Quantization Leveraging Topology Information | Dain Kwon; Kanghyun Choi; Hyeyoon Lee; Sunjong Park; Seoyong Lee; Sukjin Kim; Jinho Lee
+Unveiling the Security Risks Driven by the Hardware Interrupts | Zhihao Zhang; Pengfei Qiu; Zhouyang Li; Yaxuan Zhao; Zeru Lan; Jiliang Zhang {Jiliang Zhang Orcidaaaayaaacyabejyeaab}; Chunlu Wang; Gang Qu; Dongsheng Wang
+Cell-Structure-Independent Transistor-Level Placement and MOL-Aware Routing Framework Beyond the Standard-Cell Paradigm | Keyu Peng; Hao Wu {Hao Wu Orcidaaajyaaafyhdiaycicg}; Yinuo Wu; Qingsheng Qiu; Hao Gu; Ziran Zhu; Chao Wang {Chao Wang Orcidaaajyaaaiybiegyhdde}; Jun Yang
+DSPE: An Energy-Efficient Edge Processor for DeepSeek Inference with MerkleTree-based Incremental Pruning, Multi-Stage Boothing Lookup and Dynamic Adaptive Posit Processing | Yuhan Zhang; Zhou Wang; Zhou Shu; Jiuren Zhou; Yanqing Xu; Xiaonan Tang; Shushan Qiao; Tianchun Ye; Yang Liu {Yang Liu Orcidaaaayaaabyhdaayjcbf}; Anil A. Bharath; Emm Mic Drakakis
+DAP: A Software/Hardware Co-design for Accelerating Multi-chip-based distributed Sparse-Dense Matrix Multiplication | Xiuhua Yang; Hao Jia; Chen Ding; Haoming Chu; Yufan He; Lirong Zheng; Ning Ma; Yuxiang Huan
+Weak-Form Physics-Informed Neural Network for Self-supervised Learning in Semiconductor Device Simulation | Hanshi Yang; Tianrun Yang; Quan Zhao; Yadong Wei; Ying Ma
+Scheduling Cause-Effect Chains without Timing Anomalies in End to End Latency | Yixuan Zhu; Bo Zhang; Yinkang Gao; Haoyuan Ren; Cheng Tang; Caixu Zhao; Lei Gong {Lei Gong Orcidaaaayaaadybegfyadej}; Teng Wang; Wenqi Lou; Xi Li
+UniNL: Unifying Fragmented Non-Linear Operators for Efficient Edge LLM Inference | Zhengxuan Hu; Zhihua Fan; Shantian Qin; Yudong Mu; Wenming Li; Xiaochun Ye
+AccelCIM: Systematic Dataflow Exploration for SRAM Compute-in-Memory Accelerator | Chenhao Xue; Yukun Wang; An Guo; Yuhui Shi; Jinwei Zhou; Xiping Dong; Yihan Yin; Yuanpeng Zhang; Tianyu Jia {Tianyu Jia Orcidaaaayaaabyggefyfajx}; Wei Gao; Qiang Wu; Xin Si; Jun Yang; Guangyu Sun
+STAC: Spatial-Temporal Activation Contextualization for Resilient LLM Inference | Rengang Zhang; Leyan Wang; Zizhen Liu {Zizhen Liu Orcidaaaayaaacyiijgyigaa}; Bin Sun; Naixing Wang; Cheng Liu; Jing Ye {Jing Ye Orcidaaajyaaaeyhjaaybddg}; Huawei Li
+UNICON: A Unified Reconfigurable Nonlinear Architecture for Efficient Neural Network Inference | Xiaofeng Zou; Cen Chen; Qinyu Wang; Zhao Liu; Huiping Zhuang; Jingcai Guo
+Late Breaking Results: Structured Expert Routing for Efficient MoE Inference under GPU-CPU Orchestration | Yixiao Chen; Arman Akbari; Arash Akbari; Zhendong Mi; Enfu Nan; Xiaowei Lin; Weiwei Chen; Shaoyi Huang; Hao Wang; Pu Zhao; Yanzhi Wang
+Late Breaking Results: A High-Performance TFHE Bootstrapping Accelerator with Heterogeneous Processing Engines | Haopeng Zhang; Yukui Luo; Jiafeng Xie; Wenfeng Zhao
+Late-Breaking Results: Ultra Energy Efficient Personalized Glucose Prediction with RLS Implementation on a Tiny FPGA | Georgios Mentzos; Theodora Panagiota Podimata; Georgios Zervakis; Emmanouil Z Psarakis; Joerg Henkel
+Late Breaking Results: Toward a Foundation Model for 3DIC Thermal Analysis and Beyond | Akhilesh Kumar; Zelin Lu; Norman Chang; Igor L. Markov; Lang Lin; Jessica Yen; Haoliang Jiang; Wenbo Xia; Yujing Luo; Gang Qu
+Late Breaking Results: "Describing" Your Way to a Functional Microfluidic Chip | Yushen Zhang; Louis Dickgießer; Siyuan Liang; Tsun-Ming Tseng; Shigeru Yamashita; Tsung-Yi Ho; Ulf Schlichtmann
+Hierarchical ML-Framework for Rapid RDL and Bump Optimisation in GPIO-Encroached Flip-Chip SoCs | Prateek Pendyala; Vishant Gotra
+Late Breaking Results: Power Mesh Construction for 3D-IC with Backside Power Delivery | Chien-Pang Lu; Chun-Hao Lai; Iris Hui-Ru Jiang; Chih-Hsiang Yang; Chung-Ching Peng
+Late Breaking Results: A Fully Differentiable Rectilinear Minimum Spanning Tree Wirelength Model for Global Placement | Fuxing Huang; Hao Wu {Hao Wu Orcidaaajyaaafyhdiaycicg}; Junhong Li; Qiyuan Chen; Wenxing Zhu; Xinning Liu; Ziran Zhu
+Late Breaking Results: EIV-Aware Backside PDN Synthesis Under Strict nTSV Spacing Constraints | Yin-Qi Xu; Shao-Yun Fang
+Late Breaking Results: Efficient MoE-ViT Gating on Edge Accelerator via Dynamic Expert Routing and Quantized Router | Zheqi He; Zhendong Zheng; Teng Wang; Nanhao Zhou; Lei Gong {Lei Gong Orcidaaaayaaacyidjbyffcg}; Wenqi Lou; Chao Wang {Chao Wang Orcidaaaayaaabyiefdyaejf}; Xuehai Zhou
+Late Breaking Results: Novel Qubit Mapping for Two-Dimensional Trapped-Ion Quantum Computing Systems | Wei-Hsiang Tseng; Yao-Wen Chang; Jie-Hong Roland Jiang
+Late Breaking Results: Merge-Aware Placement and DP-Based Wave Propagation Routing for Scalable Flip-FET Cell Layout Synthesis | Hao Wu {Hao Wu Orcidaaajyaaafyhdiaycicg}; Fuxing Huang; Qiyuan Chen; Junhong Li; Keyu Peng; Ziran Zhu
+Late Breaking Results: Hardware-Aware Compilation Reshapes Trainability in Variational Quantum Circuits | Muhammad Kashif; Muhammad Shafique
+Late Breaking Results: 3D Analytical Placement with Smoothed Multi-die Wirelength Model | Xingyu Tong; Chih-Jung Hsu; Guohao Chen; Yin-Hsuan Hung; Jianli Chen {Jianli Chen Orcidaaaayaaabyghhdygcei}; Yao-Wen Chang
+Late Breaking Results: Recoverability-guided Layer-wise N:M Sparsity under Latency Constraints | Yiming Liu; Wenqi Lou; Zhiwei Ke; Fengrui Zuo; Chao Wang {Chao Wang Orcidaaaayaaacyjeadyffhf}; Xuehai Zhou
+Late Breaking Results: ASTFusion -- Two-Stage Structural Enhancement Learning for Robust HLS Code Generation | Ke Zhiwei; Wenqi Lou; Liu Yiming; Fengrui Zuo; Chao Wang {Chao Wang Orcidaaaayaaacyjeadyffhf}; Xuehai Zhou
+Late Breaking Results: A Unified Analytical Framework for MBFF Clustering and Placement for Timing, Power, and Area Co-Optimization | Chuan-Chi Su; Yu-Sheng Yang; Cheng-Yen Li; Shao-Hsiang Chen; Yao-Wen Chang
+Late Breaking Results: Nano-TSV Assignment for Backside Power Delivery Network Designs Considering Stress and IR-Drop Effects | Maoze Liu; Yao-Wen Chang; Kai-Yuan Chao
+Late Breaking Results: Unified PCB Routing Considering Pair-Spacing and Width-Range Constraints | Wei-Chen Hung; Jhih-Jie Lee; Sheng-Hua Wang; Yao-Wen Chang
+Late Breaking Results: ROAST: Reverse-training Offset Attack on Spatial Sampling Topologies | Shayan Gerami; Sepehr Tabrizchi; Shaahin Angizi; Arman Roohi
+Late Breaking Results: Training-Free CCS Library Generation via Voltage Domain Transformation and PCHIP Interpolation | Meng-Hsuan Ho; Hung-Ming Chen; Hsuan-Ming Huang; Jiun-Cheng Tsai
+Late Breaking Results: Fisher-Guided Selective Error Reconstruction for Quantized LLMs | Seonha Ryu; Il Hong Suh; Yeseong Kim
+Late Breaking Results: QUBO Approaches to Logic Equivalence Checking and Testing | Tao-Chun Huang; Hao-Yu Tsai; You-Cheng Lin; Yi-Ting Li; Wuqian Tang; Yung-Chih Chen; Jian-Meng Yang; Chun-Yao Wang
+Late Breaking Results: Scalable OARSMT Generation via Predictive Topological Reduction in VLSI Routing | Xiqiong Bai; Daiwei Zhang; Xiutao Yan; Zhifeng Lin; Kun Wang {Kun Wang Orcidaaajyaaadyajdbycebe}; Ziran Zhu; Jianli Chen {Jianli Chen Orcidaaaayaaacybdjbycgjg}; Zhikuang Cai
+Late Breaking Results: Towards Low-Latency TinyML via Regularized Activation Packing | Georgios Mentzos; Konstantinos Balaskas; Georgios Zervakis; Joerg Henkel
+Late Breaking Results: A Coarse-to-Fine PCB Placement Framework via LLM-Guided Component Grouping and Group-Aware Placement | Junhong Li; Keyu Peng; Fuxing Huang; Hao Wu {Hao Wu Orcidaaajyaaafyhdiaycicg}; Ziran Zhu
+Late Breaking Results: LLM-Driven Constraint Generation and Deferred Shape Exploration for Analog IC Floorplanning | Yu Chen; Fuxing Huang; Chengjie Liu; Xi Wang; Ziran Zhu
+Late Breaking Results: A Multi-Agent System for Adaptive Optimization of Large-Scale Conjunctive Normal Form | Zhiyuan He; Rongliang Fu; Pin-Yu Chen {Pin-Yu Chen Orcidaaaayaaadybadjyidgj}; Tsung-Yi Ho
+DScNMP: A Dataflow Scheduling for the Precision-Scalable Near-memory Processing Microarchitecture | Yueting Li
+Late Breaking Results: Hardware-Efficient Quantum Reservoir Computing via Quantized Readout | Param Pathak; Mansi Od; Nouhaila Innan; Muhammad Shafique
+Late Breaking Results: HUSH: Silencing Inter-Core Interference in Real-Time Cache Analysis | Haoyuan Ren; Yinkang Gao; Yixuan Zhu; Bo Zhang; Teng Wang; Wenqi Lou; Xi Li
+Late Breaking Results: Audio-Language-Action Models with Direct Speech Conditioning for Robotic Manipulation | Enfu Nan; Pu Zhao; Yixiao Chen; Lin Zhao; Juyi Lin; Chen Wang {Chen Wang Orcidaaaayaaadyeifcyhifj}; Weiwei Chen; Yanzhi Wang
+Polaris: Enabling PIM-Optimized Low-Energy SpGEMM using a Remote-Access-Aware Mapping Solution | Helya Hosseini; Christina Giannoula; Bahar Asgari
+Neural Subgraph Matching for Hardware Decompilation in Gate-Level Netlists | Yunzhen Liu; Yingjie Li; Nan Wu
+Automated Design of Device Fingerprinting Circuits for FPGAs | James Moore; Maire O'Neill; Chongyan Gu
+Late Breaking Results: Hybrid-Bonding Architecture with Stage-Aware Mapping for Masked Autoregressive Model Inference | Wenxi Gao; Zhenhua Zhu; Hongyi Wang; Yuan Xie; Yu Wang
+Late Breaking Results: Physics-Aware Diffusion Framework for Transistor-Level Placement Beyond Standard-Cell Boundary | Keyu Peng; Junhong Li; Hao Wu {Hao Wu Orcidaaajyaaafyhdiaycicg}; Chao Wang {Chao Wang Orcidaaajyaaaiybiegyhdde}; Jun Yang; Ziran Zhu
+Special Research Session: RBF-Driven Analog Neural Networks for Flexible Wearable Near-Sensor at the Extreme Edge | Maha Shatta; Tara Gheshlaghi; Priyanjana Pal; Georgios Panagopoulos; Georgios Zervakis; Mehdi Tahoori
+Special Research Session: A Quantitative Approach to Exploring Novel Image Sensor Architecture Towards Autonomous Edge Vision | Han Yan; Yifei Zou; Weikai Lin; Yuhao Zhu; Xuan Zhang
+End-to-End Physical Design Automation Flow for Yield-Optimized Inverse-Designed Large-Scale Electronic-Photonic Integrated Circuits | Hongjian Zhou; Haoyu Yang; Haoxing Ren; Joaquin Matres; Jiaqi Gu
+Special Research Session: Co-designed compute memories for ultra-efficient DNN inference | Gregoire Axel Eggermann; Riselda Kodra; Amirhossein Shahbazinia; Giovanni Ansaloni; David Atienza
+Special Research Session: PANDA: An LLM-Enhanced Performance-Driven Analog Design Framework Bridging Design Intent and Layout Generation | Haoyi Zhang; Weijian Fan; Xiaohan Gao; Bingyang Liu; Runsheng Wang; Yibo Lin
+Special Research Session: AnAutomate — Towards Full Spec-to-Layout Agentic LLM-aided Analog/Mixed-Signal Design Automation | Jiaqi Wang; Kaichang Chen; Mohsen Ahmadzadeh; Georges G. E. Gielen
+Special Research Session: SatReg: Regression-based Neural Architecture Search for Lightweight Satellite Image Segmentation | Edward Steven Humes; Tinoosh Mohsenin
+Special Research Session: OrbitBrain: Secure and Reliable Chiplet Architecture for Space Edge AI and Orbital Data Centers | Farshad Firouzi; Abhishek Moitra; Soheil Salehi; Matthew Marinella; Nader Sehatbakhsh; Krishnendu Chakrabarty
+Special Research Session: Algorithm-Based Fault Tolerance for High-Order Wavefront Sensing and Control | Barry Lyu; Nathaniel L Bleier
+Special Research Session: HRL-Topo: Hierarchical Reinforcement Learning with Large Language Models for Analog Circuit Topology Synthesis | Prashanth Vijayaraghavan; Luyao Shi; Ehsan Degan; Vandana Mukherjee; Xin Zhang {Xin Zhang Orcidaaaayaaacyafhjyccgi}
+Special Research Session: The Quest for the Optimal Use of AI in AMS/RF Design | Sachin S. Sapatnekar; Sosina A Berhan; Endalk Y Gebru; Subhadip Ghosh; Surya Srikar Peri; Ramesh Harjani
+NIAQ: Adaptive Non-Ideality-Aware Qubit Readout for Long-Term Accuracy | Yuyang Du; Yi Sheng Chong; Wang Ling Goh; Benjamin Lienhard; Anh Tuan Do
+EPiCell: Electro-Physical Co-Modeling for Standard Cell PPA Prediction | Wenbo An; Kairong Guo; Haoyi Zhang; Yibo Lin
+PBA-rGAT-Edge: Arc-Level Path-based Timing Prediction with Scalable Residual Edge-Aware Graph Attention | Fangjian Liu; Chenyang Lv; Chunyang Feng
+UVMarvel: an Automated LLM-aided UVM Machine for Subsystem-level RTL Verification | Junhao Ye; Dingrong Pan; Hanyuan Liu; Yuchen Hu; Jie Zhou; Ke Xu; Xinwei Fang; Xi Wang; Nan Guan; Zhe Jiang
+Special Research Session: LLM for EDA in Front-End Design: Challenges and Opportunities | Kangwei Xu; Ulf Schlichtmann; Bing Li
+Light-Bound Transformers: Hardware-Anchored Robustness for Silicon-Photonic Computer Vision Systems | Xuming Chen; Deniz Najafi; Chengwei Zhou; Pietro Mercati; Arman Roohi; Mohsen Imani; Mahdi Nikdast; Shaahin Angizi; Gourav Datta
+DIA-CIM: A Dynamic Iterative Aggregation Graph Neural Network and Its Hardware Co-Design for Energy-Efficient Graph Processing | Zhaoyang Zhang; Tianhao Zhao; Defa Wu; Yingxuan Zhou; Xiaodong Li; Yan Yan; Yang Jun; Xin Si
+ATLAS: Asynchronous Topological Learning for Accurate FIT Prediction via Decoupled Graph Neural Networks | Yicheng Liu; Mingjun Wang; Songwei Pei; Yuntao Lu; Zizhen Liu {Zizhen Liu Orcidaaaayaaacyiijgyigaa}; Boyu Han; Huawei Li; Shangguang Wang
+HYPER-CIM: Hierarchical Predictive Exploration and Realizable Design Flow for High-Efficient Digital CIM | An Guo; Yuhui Shi; Yuhuai Zhang; Tianhui Jiao; Xiaoxue Zhong; Defa Wu; Arindam Basu; Xin Si; Jun Yang
+Special Research Session: Progress and Roadmap Toward an Automated EDA R&D Engineer | Amur Ghose; Andrew B Kahng; Bodhisatta Pramanik
+Special Research Session: Toward Agentic Solution for DRC Challenges in Digital VLSI Design | Bing-Yue Wu; Chia-Tung Ho; Haoyu Yang; Chen-Chia Chang; Abhishek B Akkur; Brucek Khailany; Vidya A. Chhabria

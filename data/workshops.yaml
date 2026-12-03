@@ -1,0 +1,77 @@
+# All DAC conferences (ACM/IEEE Design Automation Conference), held every year since 1964
+# (DAC 1964 = 1st, DAC 2026 = 63rd); since 2025 also called "the Chips to Systems Conference".
+#
+# n        number of the conference
+# year     year it took place
+# dates    dates of the conference ("" = not found yet)
+# place    city and country ("" = not found yet)
+# web      where dates and place were read: the DAC conference archive (https://dac.com/conference-archive)
+#          for 2001-2026; the Wikipedia page of DAC for the places of 1983-2000
+# program  the file in data/programs/ with its papers ("" = not added yet)
+# checked  true when dates and place were read on the conference's own pages (dac.com)
+#
+# So far only the papers of DAC 2025 and 2026 are added; the older conferences will follow.
+
+- {n: 1, year: 1964, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 2, year: 1965, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 3, year: 1966, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 4, year: 1967, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 5, year: 1968, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 6, year: 1969, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 7, year: 1970, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 8, year: 1971, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 9, year: 1972, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 10, year: 1973, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 11, year: 1974, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 12, year: 1975, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 13, year: 1976, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 14, year: 1977, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 15, year: 1978, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 16, year: 1979, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 17, year: 1980, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 18, year: 1981, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 19, year: 1982, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 20, year: 1983, dates: "", place: "Miami Beach, FL, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 21, year: 1984, dates: "", place: "Albuquerque, NM, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 22, year: 1985, dates: "", place: "Las Vegas, NV, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 23, year: 1986, dates: "", place: "Las Vegas, NV, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 24, year: 1987, dates: "", place: "Miami Beach, FL, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 25, year: 1988, dates: "", place: "Anaheim, CA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 26, year: 1989, dates: "", place: "Las Vegas, NV, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 27, year: 1990, dates: "", place: "Orlando, FL, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 28, year: 1991, dates: "", place: "San Francisco, CA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 29, year: 1992, dates: "", place: "Anaheim, CA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 30, year: 1993, dates: "", place: "Dallas, TX, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 31, year: 1994, dates: "", place: "San Diego, CA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 32, year: 1995, dates: "", place: "San Francisco, CA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 33, year: 1996, dates: "", place: "Las Vegas, NV, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 34, year: 1997, dates: "", place: "Anaheim, CA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 35, year: 1998, dates: "", place: "San Francisco, CA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 36, year: 1999, dates: "", place: "New Orleans, LA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 37, year: 2000, dates: "", place: "Los Angeles, CA, USA", web: "https://en.wikipedia.org/wiki/Design_Automation_Conference", program: "", checked: false}
+- {n: 38, year: 2001, dates: "June 18-22, 2001", place: "Las Vegas, NV, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 39, year: 2002, dates: "June 10-14, 2002", place: "New Orleans, LA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 40, year: 2003, dates: "June 2-6, 2003", place: "Anaheim, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 41, year: 2004, dates: "June 7-11, 2004", place: "San Diego, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 42, year: 2005, dates: "June 13-17, 2005", place: "Anaheim, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 43, year: 2006, dates: "July 24-28, 2006", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 44, year: 2007, dates: "June 4-8, 2007", place: "San Diego, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 45, year: 2008, dates: "June 8-13, 2008", place: "Anaheim, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 46, year: 2009, dates: "July 26-31, 2009", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 47, year: 2010, dates: "June 13-18, 2010", place: "Anaheim, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 48, year: 2011, dates: "June 5-9, 2011", place: "San Diego, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 49, year: 2012, dates: "June 3-7, 2012", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 50, year: 2013, dates: "June 2-6, 2013", place: "Austin, TX, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 51, year: 2014, dates: "June 1-5, 2014", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 52, year: 2015, dates: "June 7-11, 2015", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 53, year: 2016, dates: "June 5-9, 2016", place: "Austin, TX, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 54, year: 2017, dates: "June 18-22, 2017", place: "Austin, TX, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 55, year: 2018, dates: "June 24-28, 2018", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 56, year: 2019, dates: "June 2-6, 2019", place: "Las Vegas, NV, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 57, year: 2020, dates: "June 20-24, 2020", place: "online (virtual)", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 58, year: 2021, dates: "December 5-9, 2021", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 59, year: 2022, dates: "July 10-14, 2022", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 60, year: 2023, dates: "July 9-13, 2023", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 61, year: 2024, dates: "June 23-27, 2024", place: "San Francisco, CA, USA", web: "https://dac.com/conference-archive", program: "", checked: true}
+- {n: 62, year: 2025, dates: "June 22-25, 2025", place: "San Francisco, CA, USA", web: "https://www.dac.com/2025", program: "dac2025.txt", checked: true}
+- {n: 63, year: 2026, dates: "July 26-29, 2026", place: "Long Beach, CA, USA", web: "https://dac.com/2026", program: "dac2026.txt", checked: true}
