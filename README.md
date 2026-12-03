@@ -16,16 +16,16 @@ Type a name or a word of a title in the search box.
 
 ## What is inside
 
-The atlas starts with the two latest conferences, DAC 2025 (62nd) and DAC 2026 (63rd).
+The atlas has the papers of DAC 2020 (57th) to DAC 2026 (63rd).
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
 ## Where the data come from
 
 - **Papers and authors**: from **Crossref** (https://www.crossref.org), the registry of DOIs. The
-  publishers of the proceedings (IEEE for DAC 2025, ACM for DAC 2026) list there every paper with its
+  publishers of the proceedings (IEEE or ACM, depending on the year) list there every paper with its
   authors, and often the author's ORCID. `tools/import_crossref.py` turns it into one text file per
   year in [`data/programs/`](data/programs/). Records with no authors (committees, the chairs'
-  message, the awards page) are left out.
+  message, awards, table of contents) are left out.
 - **Dates and places** of the conferences: the DAC conference archive (https://dac.com/conference-archive)
   for 2001-2026, and the Wikipedia page of DAC for the places of 1983-2000.
   They are in [`data/workshops.yaml`](data/workshops.yaml).
@@ -40,7 +40,7 @@ in two, or two people joined) is a line in the same file.
 
 ## Not in yet
 
-- DAC 1964-2024.
+- DAC 1964-2019.
 - Keynotes, panels, special sessions and session chairs (Crossref lists the papers only).
 - Affiliations.
 
@@ -71,7 +71,7 @@ across conferences.
 
 ```
 pip install -r requirements.txt
-python3 tools/import_crossref.py crossref-dac.tsv 2025 2026   # the papers, from a Crossref export
+python3 tools/import_crossref.py crossref-dac.tsv 2020 2021 2022 2023 2024 2025 2026   # the papers, from a Crossref export
 python3 tools/check_atlas.py           # are the data files correct?
 python3 tools/build_atlas.py           # build docs/atlas.js, docs/exchange.json, data/*.csv, data/stats.json
 python3 tools/build_atlas.py --layout  # the same, with new positions for everyone

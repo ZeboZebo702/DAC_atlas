@@ -2,7 +2,7 @@
 # source: https://api.crossref.org/works?filter=container-title:2025+62nd+ACM/IEEE+Design+Automation+Conference+(DAC) (Crossref, fetched 2026-12-03)
 # All papers of the proceedings as the publisher lists them in Crossref, in the order of their DOIs.
 # GAP: no sessions, session chairs, keynotes or panels yet (Crossref lists the papers only).
-# Left out: 3 records with no authors (committees, chairs' message, awards page).
+# Left out: 3 records with no authors (committees, chairs' message, awards, table of contents).
 MiniWear: Minimizing Flash Wear via Hybrid Persistent Cache for Extended EF-SMR Lifetime | Chenlin Ma; Kaoyi Sun; Yuxuan Qi; Jiaxian Chen; Xiaochuan Zheng; Tianyu Wang; Yi Wang
 Sphinx: A High-Performance Hybrid Index for Disaggregated Memory With Succinct Filter Cache | Jingxiang Li; Shengan Zheng; Bowen Zhang; Hankun Dong; Linpeng Huang
 RAP-Track: Efficient Control Flow Attestation via Parallel Tracking in Commodity MCUs | Antonio Joia Neto; Adam Caulfield; Ivan De Oliveira Nunes

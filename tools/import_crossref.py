@@ -1,8 +1,8 @@
 """Write the DAC programme files from Crossref (only this atlas has this tool).
 
 DAC has hundreds of papers a year, so the papers are not copied by hand: they come from Crossref
-(https://www.crossref.org), the registry of DOIs, where the publishers (IEEE for DAC 2025, ACM for
-DAC 2026) list every paper of the proceedings with its authors, and often the author's ORCID
+(https://www.crossref.org), the registry of DOIs, where the publishers (IEEE or ACM,
+depending on the year) list every paper of the proceedings with its authors, and often the author's ORCID
 (an id that a researcher registers for themselves at https://orcid.org).
 
 Input: a text file with one line per Crossref record, fields separated by a TAB:
@@ -10,7 +10,7 @@ Input: a text file with one line per Crossref record, fields separated by a TAB:
 where authors are "Name#ORCID" joined by ";" (ORCID may be empty). It is made with the Crossref API:
     https://api.crossref.org/works?filter=container-title:<title of the proceedings>&rows=1000
 
-Run:  python3 tools/import_crossref.py crossref-dac.tsv 2025 2026
+Run:  python3 tools/import_crossref.py crossref-dac.tsv 2020 2021 2022 2023 2024 2025 2026
 It writes data/programs/dac<year>.txt for the years named, and the ORCIDs at the end of
 data/people.yaml (after the line "# ORCIDs, written by tools/import_crossref.py").
 
@@ -20,7 +20,7 @@ How a person is written:
   ORCID writes the person with it: "Wei Zhang {Wei Zhang Orcid<letters>}" (digits 0-9 -> a-j,
   "X" -> x, "-" -> y), so these namesakes stay different circles. Papers without an ORCID keep the
   plain name, and the build joins spellings as in every conference atlas.
-Not papers, and left out: records with no authors (committees, chairs' message, awards page).
+Not papers, and left out: records with no authors (committees, chairs' message, awards, table of contents).
 """
 import collections
 import html
@@ -31,7 +31,12 @@ import sys
 from atlas_lib import DATA, PROGRAMS, fold, name_key, title_key
 
 MARK = "# ORCIDs, written by tools/import_crossref.py (do not edit by hand below this line)"
-SOURCE = {2025: "2025 62nd ACM/IEEE Design Automation Conference (DAC)",
+SOURCE = {2020: "2020 57th ACM/IEEE Design Automation Conference (DAC)",
+          2021: "2021 58th ACM/IEEE Design Automation Conference (DAC)",
+          2022: "Proceedings of the 59th ACM/IEEE Design Automation Conference",
+          2023: "2023 60th ACM/IEEE Design Automation Conference (DAC)",
+          2024: "Proceedings of the 61st ACM/IEEE Design Automation Conference",
+          2025: "2025 62nd ACM/IEEE Design Automation Conference (DAC)",
           2026: "Proceedings of the 63rd ACM/IEEE Design Automation Conference"}
 
 
@@ -118,7 +123,7 @@ def main():
                  f" (Crossref, fetched 2026-12-03)",
                  "# All papers of the proceedings as the publisher lists them in Crossref, in the order of their DOIs.",
                  "# GAP: no sessions, session chairs, keynotes or panels yet (Crossref lists the papers only).",
-                 f"# Left out: {skipped[year]} records with no authors (committees, chairs' message, awards page)."]
+                 f"# Left out: {skipped[year]} records with no authors (committees, chairs' message, awards, table of contents)."]
         seen, body = set(), []
         for art, page, title, people in sorted(rows[year]):
             tk = title_key(title)
