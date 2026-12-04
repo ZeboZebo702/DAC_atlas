@@ -1,0 +1,33 @@
+# DAC 1968
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+ACCLAIM - a computer aided design system | Miles D. Aakhus {Miles D. Aakhus Dblphdxbajic}; D. Michael Seeman {D. Michael Seeman Dblpjjxbajic}; Donna C. Mazzola {Donna C. Mazzola Dblphgxbajia}; Eugene J. Ptak {Eugene J. Ptak Dblpcdxbajic}
+A syntax-directed logic simulator | Charles M. Allen {Charles M. Allen Dblpbixbajib}; Donald D. Givone {Donald D. Givone Dblpggxdafg}; William M. Horner {William M. Horner Dblpefxbajic}; Robert W. Snelsire {Robert W. Snelsire Dblpjexbajia}
+MDELTA - a digital program for control system analysis | B. H. Anstiss {B. H. Anstiss Dblpifxbajic}
+Printed circuit artwork checker | Joseph D. Baum {Joseph D. Baum Dblpadxdih}
+A general examination of engineering design | Bernard J. Bennington {Bernard J. Bennington Dblpfgxfbgc}; C. M. I. Rattray {C. M. I. Rattray Dblpaexbajic}
+Electronic circuit analysis with on-line graphs via a time-sharing terminal | Sergio Bernstein {Sergio Bernstein Dblpffxbajhe}
+Design automation and the WRAP System | J. A. Brown {J. A. Brown Dblpjexfegc}; L. J. Cesa {L. J. Cesa Dblpacxbajic}; J. J. Sawicki {J. J. Sawicki Dblpfjxbajic}
+Efficient partitioning of components | Howard R. Charney {Howard R. Charney Dblpjaxbajib}; Donald L. Plato {Donald L. Plato Dblpcexbajic}
+The use of engineering documentation in support of a high density logic test system | Manuel Correia {Manuel Correia Dblpdaxbajia}; Richard L. Daubenmire {Richard L. Daubenmire Dblpgjxbajib}
+A language for the description of digital computer processors | John A. Darringer {John A. Darringer Dblpfaxfbhh}
+Graphic applications subroutine packages | William L. Dunne {William L. Dunne Dblpdjxbajib}
+GENDA - a generalized design automation system for modular hardware | Murray F. Freeman {Murray F. Freeman Dblpfgxbajib}; Mark Resnick {Mark Resnick Dblpigxbajia}
+Circuit frequency response analysis program with worst-case capabilities (FRWC) | S. J. Garrett {S. J. Garrett Dblpaixbajic}; T. H. Vind {T. H. Vind Dblpagxbajic}
+A pattern generator system - hardward/software | F. E. Grace {F. E. Grace Dblpjhxbajic}
+A path connection algorithm for multi-layer boards | Sam Heiss {Sam Heiss Dblpiixbajia}
+Building block programs for the layout of printed circuit boards utilizing integrated circuit packs (DAPSYS V.2) | Robert W. Kadis {Robert W. Kadis Dblpacxbajib}; Kenneth L. Thompson {Kenneth L. Thompson Dblphgxbajic}; William J. Volkman Jr. {William J. Volkman Jr. Dblphaxbajia}; W. Lawrence Hill {W. Lawrence Hill Dblpfbxbajic}; Charlotte E. Gillette {Charlotte E. Gillette Dblpcgxbajib}
+Graphic display techniques in the automated interconnection process | R. R. Klemetsmo {R. R. Klemetsmo Dblpgcxbajib}; G. A. Minturn {G. A. Minturn Dblpicxbajib}; A. I. Wright {A. I. Wright Dblpgexbajic}
+Backtrack programming in welded girder design | Albert D. M. Lewis {Albert D. M. Lewis Dblpgixbajhh}
+Dames an integrated systems approach to computer-aided design of electronic systems | Robert Lewis {Robert Lewis Dblphixdidj}; Ronald Segal {Ronald Segal Dblpjhxbajia}
+On a general synthesis algorithm of logical circuits using a restricted inventory of integrated circuits | Miguel A. Marin {Miguel A. Marin Dblpbbxebg}
+Computer-aided circuit layout and design | Leroy C. Martin {Leroy C. Martin Dblpjixbajia}
+On-line circuit analysis and optimization with commercially available time-shared computer systems | M. A. Murray-Lasso {M. A. Murray-Lasso Dblpbgxbajhi}; F. J. Kasper {F. J. Kasper Dblpebxbajib}
+Application of a syntax driver to logic equation processing and data-control card scanning | Jock A. Rader {Jock A. Rader Dblpebxbicb}
+GLEAM/1130-a production system base for computer-aided design | William H. Sass {William H. Sass Dblphixbajhi}
+CLIC - computer layout of integrated circuits | M. Silverberg {M. Silverberg Dblpajxfidg}
+A facility for rapid computer-aided generation of precision graphics | Harry M. Taxin {Harry M. Taxin Dblpfexccfb}
+Graphic update of automated logic diagrams | Richard J. Uhlik {Richard J. Uhlik Dblpcjxbajib}
+Microelectronics and printed circuits: Problems and their solutions | Louis Weinberg {Louis Weinberg Dblpadxebeb}

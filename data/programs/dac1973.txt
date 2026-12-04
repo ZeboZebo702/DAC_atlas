@@ -1,0 +1,41 @@
+# DAC 1973
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+The interconnection problem - a tutorial | David W. Hightower {David W. Hightower Dblpghxcefg}
+Assigning wires to layers of a printed circuit board | Frank Rubin {Frank Rubin Dblpcaxgheh}
+Pin assignment of circuit cards and the routability of multilayer printed wiring backplanes | Hing C. So {Hing C. So Dblpdbfxajjcyc}
+A router for multilayer printed wiring backplanes | John C. Foster {John C. Foster Dblpjcxfigf}
+An optimum channel-routing algorithm for polycell layouts of integrated circuits | Brian W. Kernighan {Brian W. Kernighan Dblpkxbwkernighan}; Daniel G. Schweikert {Daniel G. Schweikert Dblpdgxbafdi}; G. Persky {G. Persky Dblpcjxfcgh}
+"An interactive system for semi-automatic artwork generation of printed circuit boards" | Anna Mura {Anna Mura Dblpdjxhejb}; Marco Tomljanovich {Marco Tomljanovich Dblpibxgjgh}
+"Some things that did not happen in software DA" | Harlow Freitag {Harlow Freitag Dblpfhxbajhh}
+Automating software design | Peter Freeman {Peter Freeman Dblpfxpeterfreeman}
+Programming for FORTRAN compatibility and machine independence | Sergio Bernstein {Sergio Bernstein Dblpffxbajhe}
+A Partitioned Ring Structure Processor | Larry Jack French {Larry Jack French Dblpfdxbajhi}
+A standard test language - GOAL (Ground Operations Aerospace Language) | Terry R. Mitchell {Terry R. Mitchell Dblpgexbajia}
+Towards a user based automated architectural design system: Theory, system operation and future development | Jerry Finrow {Jerry Finrow Dblpbjxbajia}; Robert Heilman {Robert Heilman Dblpcaxdgdb}
+Computer Graphics Building Definition System | Jeffrey Z. Gingerich {Jeffrey Z. Gingerich Dblpjixbajhb}
+"Implementation of a space planning system in a small scale architecture office" | D. R. Fullenwider {D. R. Fullenwider Dblpajxbajia}; C. E. Reeder {C. E. Reeder Dblpbcxbajhi}
+Space plan: A user oriented package for the evaluation and the generation of spatial inter-relationships | Robert J. Krawczyk {Robert J. Krawczyk Dblpdhxfide}; Elliott E. Dudnik {Elliott E. Dudnik Dblpdhxbajhg}
+T. A. G. traffic study in building layouts | Franz S. Veit {Franz S. Veit Dblpfhxbajia}
+The concurrent simulation of nearly identical digital networks | Ernst G. Ulrich {Ernst G. Ulrich Dblpjbxecgf}; Thomas E. Baker {Thomas E. Baker Dblpdexbajhb}
+Functional testing A user looks at logic simulation | William L. Keiner {William L. Keiner Dblpdbxbajhi}
+Integrated techniques for functional and gate-level digital logic simulation | Stephen A. Szygenda {Stephen A. Szygenda Dblpjhxbdcc}; Anthony A. Lekkos {Anthony A. Lekkos Dblpjhxbajhe}
+GRAFOS - A symbolic routing language | G. Persky {G. Persky Dblpcjxfcgh}; Herman K. Gummel {Herman K. Gummel Dblpgbxbajhg}
+Computer-aided prediction of delays in LSI logic systems | David J. Pilling {David J. Pilling Dblpigxbajfc}; Henry B. Sun {Henry B. Sun Dblpfbxbajhh}
+DEX-Design Automation system cooperative development | Kazuhiro Kusunoki {Kazuhiro Kusunoki Dblpeexgeij}
+Design Automation System for ESS in FUJITSU | Makoto Okui {Makoto Okui Dblpcjxdgfd}; Akira Kuroda {Akira Kuroda Dblpjfxhbci}; K. Wada {K. Wada Dblpcgxbgaf}
+WIDAS - Wiring Diagram Assembly System | Michio Tokunaga {Michio Tokunaga Dblpadxbajia}; Tooru Kurosaki {Tooru Kurosaki Dblpdbxbajhh}; Mitsuyuki Masui {Mitsuyuki Masui Dblpdcxbajia}; Chikai Li {Chikai Li Dblpahxbajhi}; Fujio Otake {Fujio Otake Dblpbcxbajhh}
+Computer aided design system for logic equipment applied to design of electronic switching equipment | Tatsuro Hirano {Tatsuro Hirano Dblpdbxbfbe}; Kazuyuki Hirakawa {Kazuyuki Hirakawa Dblpcfxfafd}
+Automatic generation of diagnostic programs for TOSBAC - 5400/150 | Akira Miyoshi {Akira Miyoshi Dblpcaxbfhj}
+Present and future in design automation systems | Takuo Kitamura {Takuo Kitamura Dblpegxbajhi}; Tadashi Watanabe {Tadashi Watanabe Dblpjbxbcjg}
+Computerized design of large capital equipment | Frederic L. Blum {Frederic L. Blum Dblpgaxbajhi}
+The CAMS preliminary missile design automation program | Richard J. Taylor {Richard J. Taylor Dblpfcxbajhi}; Edgar R. Cobb {Edgar R. Cobb Dblpfhxbajhj}
+Parameter sensitivity studies for internal combustion engine control and design purposes | Carl F. Boehm Jr. {Carl F. Boehm Jr. Dblpgbxbajhi}; John J. Allan III {John J. Allan III Dblphhxfchc}
+An interactive graphic and process controlled system for composing and sampling loom constrained designs | Nitta P. Dooner {Nitta P. Dooner Dblpggxbajhg}; Pat Velderman {Pat Velderman Dblpbcxbajhe}; Janice R. Lourie {Janice R. Lourie Dblpaexebeb}
+An interactive design automation system | Stephen Y. H. Su {Stephen Y. H. Su Dblpaixcgjg}
+Electrical considerations in the computer aided design of logic circuit interconnections | Albert E. Ruehli {Albert E. Ruehli Dblpjhxcdcd}
+Circuit diagram generation via functional logic | S. M. Shenkman {S. M. Shenkman Dblpafxbajhh}
+Design data base configuration control | Herbert M. Emich {Herbert M. Emich Dblpdexbajhj}
+Evolution of the philosophy and capability for the CAD of digital modules | Jock A. Rader {Jock A. Rader Dblpebxbicb}

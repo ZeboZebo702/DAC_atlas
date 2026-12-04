@@ -1,0 +1,22 @@
+# DAC 1964
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+Economic and social aspects of automation | August C. Bolino {August C. Bolino Dblpbcxbajie}
+D-C and transient analysis of networks using a digital computer | Franklin H. Branin Jr. {Franklin H. Branin Jr. Dblpgbxcdhf}
+New approaches | F. Glenn Fielding {F. Glenn Fielding Dblpgdxbajid}
+Printer graphics: New horizons in graphic output on the IBM 1403 printer | Michael Gordon {Michael Gordon Dblpifxehgi}; Arthur Oratorio {Arthur Oratorio Dblpcixbajie}
+AUTO CARD automated printed circuit board design | F. B. Lavering {F. B. Lavering Dblpggxbajif}
+Additional papers not available within the printed proceedings | Dan Loyd {Dan Loyd Dblpdaxcfif}; Colon W. Farlow {Colon W. Farlow Dblpejxbajhi}; E. L. Lacoss {E. L. Lacoss Dblpiaxbajie}
+AUTOLOFT: The AUTOLOFT geometric processor | Robert A. Maier {Robert A. Maier Dblpcgdxgehe}
+Three dimensional graphical display system | Charles B. Morrill {Charles B. Morrill Dblpdhxbajif}
+Design automation effects on the organization | F. G. Paul {F. G. Paul Dblpbcxbajif}
+Introduction | Pat O. Pistilli {Pat O. Pistilli Dblpbfxggjg}
+Verbal and graphical language for the AED system: A progress report | Douglas T. Ross {Douglas T. Ross Dblpdbxceii}; Clarence G. Feldmann {Clarence G. Feldmann Dblpjexbajie}
+Space frame analysis and applications to other types of structures | H. Simpson {H. Simpson Dblpibxbajif}; J. Antebi {J. Antebi Dblphcxbajie}
+Graphic Data Processing | Christopher F. Smith {Christopher F. Smith Dblpbfxbajie}
+Share-design automation workshop | J. W. Smith {J. W. Smith Dblpihxcdch}
+Sketch pad a man-machine graphical communication system | Ivan E. Sutherland {Ivan E. Sutherland Dblpdfxfhbd}
+Automatic test equipment "production test in the design automation system" | C. M. Weems {C. M. Weems Dblpfjxbajif}
+A method for the best geometric placement of units on a plane | Morton N. Weindling {Morton N. Weindling Dblphaxbajie}

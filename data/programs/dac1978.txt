@@ -1,0 +1,80 @@
+# DAC 1978
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+An integrated system for interactive editing of schematics, logic simulation and PCB layout design | Hedayat Markus Bayegan {Hedayat Markus Bayegan Dblpjcxbajhe}; Einar J. Aas {Einar J. Aas Dblpfhxdhgd}
+Maintaining integrity in complex shape definitions | Adrian Baer {Adrian Baer Dblpdfxeigd}
+"A user's experience in Computer Aided Manufacturing" or "CAM" at GTE - Automatic Electric | H. T. Olson {H. T. Olson Dblpehxbajhg}
+Distributed processing in manufacturing at GTE Automatic Electric | Ralph J. Moses {Ralph J. Moses Dblpbexbajhe}
+Computer aids systems map-based record systems | A. V. Bennettson {A. V. Bennettson Dblpccxbajhd}
+Data preparation and entry for computer-aided mapping | Bernard Schechter {Bernard Schechter Dblpjaxbajhe}
+CAMRAS: Computer Assisted Mapping & Records Activity Systems | William L. Bathke {William L. Bathke Dblpfexbajhc}
+File format for data exchange between graphic data bases | Arthur G. Gross {Arthur G. Gross Dblpeixbajhg}
+An approach to gate assignment and module placement for printed wiring boards | Ikuo Nishioka {Ikuo Nishioka Dblpiixdhcg}; Takuji Kurimoto {Takuji Kurimoto Dblpbixcdjd}; Seiji Yamamoto {Seiji Yamamoto Dblpfcxgdde}; Isao Shirakawa {Isao Shirakawa Dblpfixhaad}; Hiroshi Ozaki {Hiroshi Ozaki Dblpccxccaj}
+Pin assignment on a printed circuit board | Leah Mory-Rauch {Leah Mory-Rauch Dblphexbajhf}
+Implementation of an interactive printed circuit design system | Kim R. Stevens {Kim R. Stevens Dblphixbajhe}; William M. van Cleemput {William M. van Cleemput Dblpcbxfbfh}; Tom C. Bennett {Tom C. Bennett Dblpjbxbajhe}; Jon A. Hupp {Jon A. Hupp Dblpcdxdff}
+A multi-pass, multi-algorithm approach to PCB routing | Robert S. Fisher {Robert S. Fisher Dblpajxbajhd}
+A topologically based non-minimum distance routing algorithm | Michel T. Doreau {Michel T. Doreau Dblpcjxbajha}; Luther C. Abel {Luther C. Abel Dblphixbajhd}
+Fast maze router | Jirí Soukup {Jirí Soukup Dblpigxefbc}
+A test methodology for large logic networks | Gary H. Stange {Gary H. Stange Dblpedxbajhf}
+Selective controllability: A proposal for testing and diagnosis | Frank C. Hsu {Frank C. Hsu Dblpgcxfdah}; Peter Solecky {Peter Solecky Dblpdcxdhia}; Lubomyr M. Zobniw {Lubomyr M. Zobniw Dblpeaxeefa}
+A unified approach to test data analysis | Michael A. Gianfagna {Michael A. Gianfagna Dblpccxbajhf}
+A notation and system for 3-D constructions | Chris I. Yessios {Chris I. Yessios Dblpfjxbajhc}
+The three-dimensional graphical input method for architecture | Harvey C. Allison {Harvey C. Allison Dblpggxbajhd}; Donald P. Greenberg {Donald P. Greenberg Dblpgxdonaldpgreenberg}
+Representation and generation of rectangular dissections | Ulrich Flemming {Ulrich Flemming Dblpaexdaef}
+BUBBLE: Relationship diagrams using iterative vector approximation | Gilles Fortin {Gilles Fortin Dblpcfxbajhe}
+Interactive space layout: A graph theoretical approach | Julia Ruch {Julia Ruch Dblpigxbajhf}
+Multisource illumination & shadowing | K. S. Andonian {K. S. Andonian Dblpdbxbajhd}; S. Toida {S. Toida Dblpjdxbeje}
+An experiment in architectural instruction | Robert W. Dvorak {Robert W. Dvorak Dblpgdxbajhc}
+The design of a data base organization for an electronic equipment DA system | Ietoshi Kawano {Ietoshi Kawano Dblpdaxbajhg}; Hiroshi Fukushima {Hiroshi Fukushima Dblpehxbajhd}; Takeshi Numata {Takeshi Numata Dblpcbxbajhd}
+Generalized translation in a data base system | Claude Frasson {Claude Frasson Dblpjgxffcb}
+An Interactive Graphics System for the design of integrated circuits | Beatriz Infante {Beatriz Infante Dblpgixbajhf}; Diane Bracken {Diane Bracken Dblpibxbajhc}; Bill McCalla {Bill McCalla Dblpebxbajhd}; Sam Yamakoshi {Sam Yamakoshi Dblpehxbajhc}; Ellis Cohen {Ellis Cohen Dblpcfxfdha}
+ICARUS: An interactive integrated circuit layout program | Douglas G. Fairbairn {Douglas G. Fairbairn Dblpcjxffh}; James A. Rowson {James A. Rowson Dblpgaxbbbg}
+Versatile mask generation techniques for custom microelectronic devices | Robert P. Larsen {Robert P. Larsen Dblpbhxccfe}
+A color graphics system for I.C. mask design and analysis | Neil Weste {Neil Weste Dblpcaxgead}
+Methods for hierarchical automatic layout of custom LSI circuit masks | Bryan Preas {Bryan Preas Dblpjaxfafc}; Charles W. Gwyn {Charles W. Gwyn Dblpgaxchjb}
+Register-transfer level digital design automation: The allocation process | Louis J. Hafer {Louis J. Hafer Dblphxlouisjhafer}; Alice C. Parker {Alice C. Parker Dblpffxedea}
+A technology-relative computer-aided design system: Abstract representations, transformations, and design tradeoffs | Edward A. Snow {Edward A. Snow Dblpdixegbf}; Daniel P. Siewiorek {Daniel P. Siewiorek Dblpfaxiec}; Donald E. Thomas {Donald E. Thomas Dblptxdonaldethomas}
+Computer aided design of microprocessor-based systems | Alan A. Ross {Alan A. Ross Dblpjhxhjfg}; Herschel H. Loomis Jr. {Herschel H. Loomis Jr. Dblpadxcebd}
+Phoenix system overview | A. Frederick Rosene {A. Frederick Rosene Dblphfxbajhd}
+Phoenix architecture | John Roder {John Roder Dblpidxbajhd}
+Programmers workbench, unix and documentation | Dale Smith {Dale Smith Dblpdgxcjhc}
+Circuit design aids on unix | Alexander G. Fraser {Alexander G. Fraser Dblpiexbhcyb}
+FORMPLOT - a forms design system | David V. Moffat {David V. Moffat Dblpiexbajhe}
+Logic design automation of MOS combinational networks with fan-in, fan-out constraints | Yacoub M. El-Ziq {Yacoub M. El-Ziq Dblpdgxbfce}
+LORES - Logic Reorganization System | Shunichiro Nakamura {Shunichiro Nakamura Dblpefxehaf}; Shinichi Murai {Shinichi Murai Dblpbfxigi}; Chiyoji Tanaka {Chiyoji Tanaka Dblpiaxbajhb}; Masayuki Terai {Masayuki Terai Dblpbexehac}; Hideo Fujiwara {Hideo Fujiwara Dblpgexbbeg}; Kozo Kinoshita {Kozo Kinoshita Dblpgaxdddd}
+Interactive specification of structured designs | Andreas von Bechtolsheim {Andreas von Bechtolsheim Dblpfdxjcg}
+Design verification and performance analysis | Marvin A. Wold {Marvin A. Wold Dblpjcxbajhd}
+SCALD: Structured Computer-Aided Logic Design | Thomas M. McWilliams {Thomas M. McWilliams Dblpifxbid}; Lawrence C. Widdoes Jr. {Lawrence C. Widdoes Jr. Dblphcxejej}
+The SCALD physical design subsystem | Thomas M. McWilliams {Thomas M. McWilliams Dblpifxbid}; Lawrence C. Widdoes Jr. {Lawrence C. Widdoes Jr. Dblphcxejej}
+Design rule verification based on one dimensional scans | Philip S. Wilcox {Philip S. Wilcox Dblpijxbajha}; H. Rombeek {H. Rombeek Dblphdxbajhc}; D. M. Caughey {D. M. Caughey Dblpjfxbajhf}
+Automated techniques for product-grading systems design | Belur V. Dasarathy {Belur V. Dasarathy Dblpefxcb}
+A computer graphic human figure system applicable to kineseology | William Fetter {William Fetter Dblpdbxbajhe}
+On the optimum two-dimensional allocation problem | Murray J. Haims {Murray J. Haims Dblphhxbaigf}
+A synthesis rule for concurrent systems | Tilak Agerwala {Tilak Agerwala Dblpaxtilakagerwala}; Yong-Chai Choed-Amphai {Yong-Chai Choed-Amphai Dblpiixbajhd}
+Guiding sensitization searches using problem reduction graphs | Ben Huey {Ben Huey Dblpeixbdae}
+SIGMA-CAD: Some new concepts in design of general purpose CAD systems | Bertrand T. David {Bertrand T. David Dblpchxcfdb}; G. Vitry {G. Vitry Dblpecxbajhe}
+A testing strategy for PLAs | Charles W. Cha {Charles W. Cha Dblpjgxdceb}
+EBT: A comprehensive test generation technique for highly sequential circuits | Ralph Marlett {Ralph Marlett Dblphbxfdeh}
+Functional simulation and fault diagnosis | Miroslaw Malek {Miroslaw Malek Dblpmxmiroslawmalek}; Ajoy K. Bose {Ajoy K. Bose Dblpdixghh}
+Automatic System Level Test Generation and Fault Location for Large Digital Systems | Akihiko Yamada {Akihiko Yamada Dblpiaxdbbg}; Nobuo Wakatsuki {Nobuo Wakatsuki Dblpejxbajhc}; T. Fukui {T. Fukui Dblpcixgaeg}; Shigehiro Funatsu {Shigehiro Funatsu Dblpfjxbdgg}
+CADMON: Improving the CAD system human interface | H. Eisenberg {H. Eisenberg Dblpjgxbajhe}
+DAS: An automated system to support design analysis | Ronald R. Willis {Ronald R. Willis Dblpjcxejae}
+How to develop module logic using pseudo-code and stepwise refinement | Anthony A. Lekkos {Anthony A. Lekkos Dblpjhxbajhe}; Carl M. Peters {Carl M. Peters Dblphfxbajhc}
+Automating the software design process by means of software design and documentation language | Henry Kleine {Henry Kleine Dblpigxbajhc}
+ASCE Avionic System Configuration Evaluation | Joe Clema {Joe Clema Dblpecxbajhf}; Stephen Zissos {Stephen Zissos Dblpabxbajhd}
+Multi-sim, a dynamic multi-level simulator | Robert C. Chen {Robert C. Chen Dblpaaxbafcc}; James E. Coffman {James E. Coffman Dblpbaxfajc}
+SALOGS-IV-A program to perform logic simulation and fault diagnosis | Glenn R. Case {Glenn R. Case Dblpejxbajhd}; Jerry D. Stauffer {Jerry D. Stauffer Dblpchxbajhe}
+Accurate simulation of flip-flop timing characteristics | David J. Evans {David J. Evans Dblpacxiacyb}
+A high performance delay calculation software system for MOSFET digital logic chips | Ants Koppel {Ants Koppel Dblpebxbajhe}; Siddharth Shah {Siddharth Shah Dblpbcxbafcb}; Prem Puri {Prem Puri Dblpbexbajhd}
+A module level simulation technique for systems composed of LSI's and MSI's | Mario Tokoro {Mario Tokoro Dblptxmariotokoro}; Masayuki Sato {Masayuki Sato Dblpchxgbh}; Masayuki Ishigami {Masayuki Ishigami Dblpfaxbajhg}; Euji Tamura {Euji Tamura Dblpccxggdb}; Terunobu Ishimitsu {Terunobu Ishimitsu Dblpffxbajhd}; Hisashi Ohara {Hisashi Ohara Dblpibxefhe}
+LSI components modelling in a three-valued functional simulation | Giuseppe Alia {Giuseppe Alia Dblpggxghh}; P. Ciompi {P. Ciompi Dblpfixdfgj}; Enrico Martinelli {Enrico Martinelli Dblpchxcfgj}; F. Bernardini {F. Bernardini Dblpaexbajhf}
+Dynamic and deductive fault simulation | A. Miara {A. Miara Dblpfgxbajgi}; Norbert Giambiasi {Norbert Giambiasi Dblpafxibb}
+Classification of PCB types for cost effective solutions | Jerry T. Harvel {Jerry T. Harvel Dblpdgxbajhe}
+A minicomputer based Interactive Graphics System as used for electronic design and automation | Philippe Villers {Philippe Villers Dblpbaxbajhd}
+The design of a dense PCB using an interactive DA system | David Raeger {David Raeger Dblpgcxbajhc}
+Software Manufacturing | Lawrence Bernstein {Lawrence Bernstein Dblpbcxceij}; Christine M. Yuhas {Christine M. Yuhas Dblphhxddha}
+Topics in design automation data bases | Dan C. Nash {Dan C. Nash Dblpgaxbajgi}
+Structured design methodologies | Glenn David Bergland {Glenn David Bergland Dblpbhjxejed}
+A practical technique for benefit-cost analysis of Computer-Aided Design and Drafting Systems | Ratilal R. Shah {Ratilal R. Shah Dblpeixfiea}; G. Y. Yan {G. Y. Yan Dblphcxgijd}

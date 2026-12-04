@@ -1,0 +1,133 @@
+# DAC 1987
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+SSIM: A Software Levelized Compiled-Code Simulator | L.-T. Wang {L.-T. Wang Dblpicxbgff}; Nathan E. Hoover {Nathan E. Hoover Dblpeixebah}; Edwin H. Porter {Edwin H. Porter Dblphaxcbdj}; John J. Zasio {John J. Zasio Dblphjxhjf}
+COSMOS: A Compiled Simulator for MOS Circuits | Randal E. Bryant {Randal E. Bryant Dblpbxrebryant}; Derek L. Beatty {Derek L. Beatty Dblpadxdhci}; Karl S. Brace {Karl S. Brace Dblpjexecc}; Kyeongsoon Cho {Kyeongsoon Cho Dblpebxcace}; Thomas J. Sheffler {Thomas J. Sheffler Dblpjhxefgf}
+A Fast Signature Simulation Tool for Built-In Self-Testing Circuits | S. B. Tan {S. B. Tan Dblpgixdfah}; K. Totton {K. Totton Dblpehxdgei}; Keith Baker {Keith Baker Dblpeaxcfad}; Prab Varma {Prab Varma Dblpfexbjjd}; R. Porter {R. Porter Dblpjfxdjbd}
+An Improved Systematic Method for Constructing Systolic Arrays from Algorithms | Nikrouz Faroughi {Nikrouz Faroughi Dblpghxfcee}; Michael A. Shanblatt {Michael A. Shanblatt Dblpadxejg}
+Predicting Area-Time Tradeoffs for Pipelined Design | Rajiv Jain {Rajiv Jain Dblpjfxbcd}; Alice C. Parker {Alice C. Parker Dblpffxedea}; Nohbyung Park {Nohbyung Park Dblpghxehdf}
+A Prototype Framework for Knowledge-Based Analog Circuit Synthesis | Ramesh Harjani {Ramesh Harjani Dblpccxchbc}; Rob A. Rutenbar {Rob A. Rutenbar Dblprxrobarutenbar}; L. Richard Carley {L. Richard Carley Dblpigxcfhc}
+An Automatic Rectilinear Partitioning Procedure for Standard Cells | Mely Chen Chi {Mely Chen Chi Dblpidxdghb}
+Standard Cell Placement Using Simulated Sintering | Lov K. Grover {Lov K. Grover Dblpgixbfeb}
+ESP: A New Standard Cell Placement Package Using Simulated Evolution | Ralph-Michael Kling {Ralph-Michael Kling Dblpiixggcb}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+Requirements for a Practical Software Engineering Environment | V. Masurkar {V. Masurkar Dblpijxccgi}
+The Making of VIVID: A Software Engineering Perspective | Jonathan B. Rosenberg {Jonathan B. Rosenberg Dblpfixgeff}
+A Case Study in Silicon Compilation Software Engineering, HVDEV High Voltage Device Layout Generator | Norman J. Elias {Norman J. Elias Dblpdefxjhib}
+A Vector Hardware Accelerator with Circuit Simulation Emphasis | Andrei Vladimirescu {Andrei Vladimirescu Dblpijxbiij}; David Weiss {David Weiss Dblpahxefaa}; Manolis Katevenis {Manolis Katevenis Dblpkxmanoliskatevenis}; Zvika Bronstein {Zvika Bronstein Dblpdixdajb}; Alon Kifir {Alon Kifir Dblpbaxgie}; Karja Danuwidjaja {Karja Danuwidjaja Dblpghxbah}; K. C. Ng {K. C. Ng Dblpigxbbjd}; Niraj Jain {Niraj Jain Dblpchxjcd}; Steven Lass {Steven Lass Dblpdexehcg}
+A Hardware Switch Level Simulator for Large MOS Circuits | M. T. Smith {M. T. Smith Dblpejxcbh}
+Architecture and Design of the MARS Hardware Accelerator | Prathima Agrawal {Prathima Agrawal Dblpgfxgabi}; William J. Dally {William J. Dally Dblpdxwjdally}; Ahmed K. Ezzat {Ahmed K. Ezzat Dblpihxbhai}; W. C. Fischer {W. C. Fischer Dblpcbxdhai}; H. V. Jagadish {H. V. Jagadish Dblpjxhvjagadish}; A. S. Krishnakumar {A. S. Krishnakumar Dblpbhxcefd}
+Circuit Simulation on the Connection Machine | Donald M. Webber {Donald M. Webber Dblpbixeheh}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
+Aesop: A Tool for Automated Transistor Sizing | Kye S. Hedlund {Kye S. Hedlund Dblpfixdbac}
+Transistor Sizing in CMOS Circuits | Mehmet A. Cirit {Mehmet A. Cirit Dblpdfxggce}
+Delay Optimization of Combinational Static CMOS Logic | Mark Hofmann {Mark Hofmann Dblpgexbajha}; Jae K. Kim {Jae K. Kim Dblpdbgxihbf}
+Reflections of High Speed Signals Analyzed as a Delay in Timing for Clocked Logic | Robert E. Canright {Robert E. Canright Dblpjfxcafd}; A. R. Helland {A. R. Helland Dblpfhxdiif}
+Geometrical Compaction in One Dimension for Channel Routing | J. Royle {J. Royle Dblpcjxehbj}; Mikael Palczewski {Mikael Palczewski Dblpeaxgbdd}; H. VerHeyen {H. VerHeyen Dblphaxbhib}; N. Naccache {N. Naccache Dblpjcxffdi}; Jiri Soukup {Jirí Soukup Dblpigxefbc}
+A Three-Layer Gridless Channel Router with Compaction | D. B. Polkl {D. B. Polkl Dblpbaxdcfh}
+Routing L-Shaped Channels in Nonslicing-Structure Placement | H. H. Chen {H. H. Chen Dblpdbxedbj}
+Via Minimization for Gridless Layouts | Nicholas J. Naclerio {Nicholas J. Naclerio Dblpgaxbecg}; Sumio Masuda {Sumio Masuda Dblpbcxgie}; Kazuo Nakajima {Kazuo Nakajima Dblpifxdehc}
+An Overview of Logic Synthesis Systems | Louise Trevillyan {Louise Trevillyan Dblpfhxgeee}
+Realistic Fault Modeling for VLSI Testing | Wojciech Maly {Wojciech Maly Dblpagxggc}
+Demand Driven Simulation: BACKSIM | Steven P. Smith {Steven P. Smith Dblpbjxcjfj}; M. Ray Mercer {M. Ray Mercer Dblpmxmraymercer}; B. Brodk {B. Brodk Dblphcxgfce}
+Faster Architectural Simulation Through Parallelism | J. W. Smith {J. W. Smith Dblpihxcdch}; K. S. Smith {K. S. Smith Dblpdixdffa}; Robert J. Smith {Robert J. Smith Dblpcdxjjd}
+Force-Directed Scheduling in Automatic Data Path Synthesis | Pierre G. Paulin {Pierre G. Paulin Dblpcfxgjdc}; John P. Knight {John P. Knight Dblpihxbecc}
+Knowledge Based Control in Micro-Architecture Design | Forrest Brewer {Forrest Brewer Dblpibxffeb}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
+REAL: a program for REgister ALlocation | Fadi J. Kurdahi {Fadi J. Kurdahi Dblpbjxfbbf}; Alice C. Parker {Alice C. Parker Dblpffxedea}
+A Practical Moat Router | R. K. McGehee {R. K. McGehee Dblpgfxdcbj}
+An Automated Design of Minimum-Area IC Power/Ground Nets | S. Chowdhury {S. Chowdhury Dblpggxbed}
+Abstract Routing of Logic Networks for Custom Module Generation | Steven T. Healey {Steven T. Healey Dblpjjxbhcb}; William J. Kubitz {William J. Kubitz Dblphfxeega}
+Accelerated Transition Fault Simulation | Michael H. Schultz {Michael H. Schultz Dblpgjxiic}; Franc Brglez {Franc Brglez Dblpfdxbdgg}
+On Accuracy of Switch-Level Modeling of Bridging Faults in Complex Gates | Rochit Rajsuman {Rochit Rajsuman Dblpebxecff}; Yashwant K. Malaiya {Yashwant K. Malaiya Dblpmxykmalaiya}; Anura P. Jayasumana {Anura P. Jayasumana Dblpcjxbgdi}
+Integrating Design Information for IC Diagnosis | S. E. Concina {S. E. Concina Dblpgdxgchf}; G. S. Liu {G. S. Liu Dblphjxgiag}
+Switch Directed Dynamic Causal Networks - a Paradigm for Electronic System Diagnosis | Robert M. McDermott {Robert M. McDermott Dblpfjxgbdf}; David Stern {David Stern Dblpcdxdij}
+Functional Verification of MOS Circuits | Daniel Weise {Daniel Weise Dblpwxdanielweise}
+On the Verification of Sequential Machines at Differing Levels of Abstraction | Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}; Hi-Keung Tony Ma {Hi-Keung Tony Ma Dblpaaxgaah}; A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}
+Application of Term Rewriting Techniques to Hardware Design Verification | Mandalagiri S. Chandrasekhar {Mandalagiri S. Chandrasekhar Dblpdixeiif}; J. P. Privitera {J. P. Privitera Dblpbfxdjeb}; K. W. Conradt {K. W. Conradt Dblpeixefc}
+Logic Verification Algorithms and Their Parallel Implementation | Hi-Keung Tony Ma {Hi-Keung Tony Ma Dblpaaxgaah}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}; Ruey-Sing Wei {Ruey-Sing Wei Dblpicxdgej}
+Generating Incremental VLSI Compaction Spacing Constraints | Clyde W. Carpenter {Clyde W. Carpenter Dblpdbcxabgf}; Mark Horowitz {Mark Horowitz Dblphxmarkhorowitz}
+Nutcracker: An Efficient and Intelligent Channel Spacer | Xiao-Ming Xiong {Xiao-Ming Xiong Dblpdfxfjaa}; Ernest S. Kuh {Ernest S. Kuh Dblpfbxfjah}
+Improving Virtual-Grid Compaction Through Grouping | Lars S. Nyland {Lars S. Nyland Dblpcbxdedd}; Stephen W. Daniel {Stephen W. Daniel Dblpfixcdhb}; C. Durward Rogers {C. Durward Rogers Dblpdexegjc}
+KAHLUA: A Hierarchical Circuit Disassembler | Bill Lin {Bill Lin Dblplxbilllin}; A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}
+Benchmarks for Cell-Based Layout Systems | Bryan Preas {Bryan Preas Dblpjaxfafc}
+VALKYRIE: A Validation Subsystem of a Version Server for Computer-Aided Design Data | Rajiv Bhateja {Rajiv Bhateja Dblpafxdbah}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}
+Querying Part Hierarchies: A Knowledge-Based Approach | Arnon Rosenthal {Arnon Rosenthal Dblprxarnonrosenthal}; Sandra Heiler {Sandra Heiler Dblpgbxiba}
+An Object-Oriented Approach to Data Management: Why Design Databases Need It | Sandra Heiler {Sandra Heiler Dblpgbxiba}; Umeshwar Dayal {Umeshwar Dayal Dblphgxcbji}; Jack A. Orenstein {Jack A. Orenstein Dblpebxeabg}; Susan Radke-Sproull {Susan Radke-Sproull Dblpibxffhb}
+DAGON: Technology Binding and Local Optimization by DAG Matching | Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}
+Mesh Arrays and LOGICIAN: A Tool for Their Efficient Generation | Jared A. Beekman {Jared A. Beekman Dblpbedxgcbc}; Robert Michael Owens {Robert Michael Owens Dblpfgxddeg}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}
+Finding the Optimal Variable Ordering for Binary Decision Diagrams | Steven J. Friedman {Steven J. Friedman Dblpbdxbfcf}; Kenneth J. Supowit {Kenneth J. Supowit Dblpadxedhe}
+Strip Layout: A New Layout Methodology for Standard Circuit Modules | J. Apte {J. Apte Dblpadxccfb}; Gershon Kedem {Gershon Kedem Dblpfdxgehb}
+The ALGIC Silicon Compiler System: Implementation, Design Experience and Results | Johannes Schuck {Johannes Schuck Dblpdaxdbac}; Norbert Wehn {Norbert Wehn Dblpeixgjia}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}; G. Kamp {G. Kamp Dblpfexgjbf}
+A Dynamic and Efficient Representation of Building-Block Layout | Wayne Wei-Ming Dai {Wayne Wei-Ming Dai Dblpdxwwmdai}; Masao Sato {Masao Sato Dblpafxdie}; Ernest S. Kuh {Ernest S. Kuh Dblpfbxfjah}
+BIST-PLA: A Built-in Self-Test Design of Large Programmable Logic Arrays | Chun-Yeh Liu {Chun-Yeh Liu Dblpfhxihc}; Kewal K. Saluja {Kewal K. Saluja Dblphexfbed}; Shambhu J. Upadhyaya {Shambhu J. Upadhyaya Dblpuxshambhujupadhyaya}
+On Computing Optimized Input Probabilities for Random Tests | Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}
+VLSI Circuit Testing Using an Adaptive Optimization Model | Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}; C. Mani Krishna {C. Mani Krishna Dblpkxcmanikrishna}; Yann-Hang Lee {Yann-Hang Lee Dblpihxchhi}
+Circular Self-Test Path: A Low-Cost BIST Technique | Andrzej Krasniewski {Andrzej Krasniewski Dblpjbxdbhc}; Slawomir Pilarski {Slawomir Pilarski Dblpddxbiba}
+PHRAN-SPAN: A Natural Language Interface for System Specifications | John J. Granacki Jr. {John J. Granacki Dblpgaxgbfj}; Alice C. Parker {Alice C. Parker Dblpffxedea}
+TED: A Graphical Technology Description Editor | William Lee {William Lee Dblpdixfijg}; Gerald Liu {Gerald Liu Dblpbcxfbfb}; Kevin Peterson {Kevin Peterson Dblpjixcfjj}
+"?": A Context-Sensitive Help System Based on Hypertext | William Lee {William Lee Dblpdixfijg}
+VISION: VHDL Induced Schematic Imaging on Net-Lists | Robert K. Chun {Robert K. Chun Dblpfexgfia}; Keh-Jeng Chang {Keh-Jeng Chang Dblpfcxbjjg}; Lawrence P. McNamee {Lawrence P. McNamee Dblpdjxcjgi}
+An Intelligent Compiler Subsystem for a Silicon Compiler | D. L. Johannsen {D. L. Johannsen Dblpfgxgjed}; S. K. Tsubota {S. K. Tsubota Dblpicxcgba}; Kenneth S. McElvain {Kenneth S. McElvain Dblpadxbajch}
+Fast, Small, and Static Combinatorial CMOS Circuits | Bertrand Serlet {Bertrand Serlet Dblpdfxejf}
+LCS - A Leaf Cell Synthesizer Employing Formal Deduction Techniques | P. A. Subrahmanyam {P. A. Subrahmanyam Dblpfixdhab}
+A Design Rule Independent Cell Compiler | John S. J. Chen {John S. J. Chen Dblpdfdxhggi}; David Y. Chen {David Y. Chen Dblpgdxbjcb}
+An Interface between VHDL and EDIF | Moe Shahdad {Moe Shahdad Dblpfjxeggj}
+Tutorial: Reading and Reviewing the Common Schema for Electrical Design and Analysis | Curtis H. Parks {Curtis H. Parks Dblpcaxfid}
+The IBM VHDL Design System | Larry F. Saunders {Larry F. Saunders Dblpcigxjbjb}
+Where VHDL Fits Within the CAD Environment | J. Hines {J. Hines Dblpigxehgd}
+A Hierarchical Approach Test Vector Generation | Susheel J. Chandra {Susheel J. Chandra Dblpeaxghcd}; Janak H. Patel {Janak H. Patel Dblpcbxbch}
+A Topological Search Algorithm for ATPG | Tom E. Kirkland {Tom E. Kirkland Dblpafxjhc}; M. Ray Mercer {M. Ray Mercer Dblpmxmraymercer}
+Benchmark Runs of the Subscripted D-Algorithm with Observation Path Mergers on the Brglez-Fujiwara Circuits | M. Ladjadj {M. Ladjadj Dblpfdxedif}; John F. McDonald {John F. McDonald Dblphhxebheyb}
+An Overview of the Penn State Design System | Robert Michael Owens {Robert Michael Owens Dblpfgxddeg}; Mary Jane Irwin {Mary Jane Irwin Dblpixmaryjaneirwin}
+TRIP: An Automated Technology Mapping System | Shigenobu Suzuki {Shigenobu Suzuki Dblpacxeaia}; Tatsushige Bitoh {Tatsushige Bitoh Dblpjhxhabj}; Masao Kakimoto {Masao Kakimoto Dblpggxdhhb}; Kazutoshi Takahashi {Kazutoshi Takahashi Dblpifxbfch}; Takao Sugimoto {Takao Sugimoto Dblpdbxbfdg}
+ASTA: LSI Design Management System | Takuji Ogihara {Takuji Ogihara Dblpaexdaaf}; Hiromi Toyoshima {Hiromi Toyoshima Dblpdjgxeada}; Shinichi Murai {Shinichi Murai Dblpbfxigi}
+Array Optimization for VLSI Synthesis | D. F. Wong {Martin D. F. Wong Dblpwxmartindfwong}; C. L. Liu {C. L. Liu Dblplxclliu}
+Layout Optimization of CMOS Functional Cells | R. L. Maiasz {R. L. Maiasz Dblpbhxddhf}; John P. Hayes {John P. Hayes Dblpjcxcgci}
+Automated Layout Generation Using Gate Matrix Approach | Y.-C. Chang {Y.-C. Chang Dblphdxbedj}; S. C. Chang {S. C. Chang Dblpibxeah}; L.-H. Hsu {L.-H. Hsu Dblpfcxdjja}
+The Design Automation Standards Environment | Ronald Waxman {Ronald Waxman Dblpdbxccid}
+Design Automation Standards Need Integration | L. O'Connell {L. O'Connell Dblpeaxedah}
+Design Automation Standards - Perspectives from a Down-the-Road End User | Roger J. Pachter {Roger J. Pachter Dblpcaxdded}
+Needed: A Meta-Language for Evaluating the Expressiveness of EDIF, IGES, VHDL and Other Representation Mechanisms | M. L. Brei {M. L. Brei Dblphdxhjb}
+HPEX: A Hierarchical Parasitic Circuit Extractor | Shun-Lin Su {Shun-Lin Su Dblpbcxffeg}; Vasant B. Rao {Vasant B. Rao Dblpbixghdc}; Timothy N. Trick {Timothy N. Trick Dblpaixfbce}
+RED: Resistance Extraction for Digital Simulation | Don Stark {Don Stark Dblpgfxgbgdyb}; Mark Horowitz {Mark Horowitz Dblphxmarkhorowitz}
+Function Search from Behavioral Description of a Digital System | Jung-Gen Wu {Jung-Gen Wu Dblpeexbhd}; William P.-C. Ho {William P.-C. Ho Dblpejxgidb}; Yu Hen Hu {Yu Hen Hu Dblpfexegef}; David Y. Y. Yun {David Y. Y. Yun Dblpcdxcbch}; H. J. Yu {H. J. Yu Dblpbdxeegj}
+The Implementation of a State Machine Compiler | Christopher Kingsley {Christopher Kingsley Dblpaixbgad}
+Boolean Comparison by Simulation | Edward P. Stabler {Edward P. Stabler Dblpsxedwardpstabler}; Haluk Bingol {Haluk Bingol Dblpgixgdej}
+Statistics for Parallelism and Abstraction Level in Digital Simulation | Larry Soulé {Larry Soulé Dblphexcbg}; R. Blank {R. Blank Dblpfjxbfde}
+A Conceptual Framework for Designing ASIC Hardware | Steven S. Leung {Steven S. Leung Dblpcdxbabc}; Michael A. Shanblatt {Michael A. Shanblatt Dblpadxejg}
+CASE: An Integrated Design Environment for Algorithm-Driven Architectures | Dick C. A. Bulterman {Dick C. A. Bulterman Dblpcixcbii}
+A Parallel PLA Minimization Program | R. Galivanche {R. Galivanche Dblpaaxcchf}; Sudhakar M. Reddy {Sudhakar M. Reddy Dblprxsudhakarmreddy}
+Improving a PLA Area by Pull-Up Transistor Folding | Chidchanok Lursinsap {Chidchanok Lursinsap Dblpbixgiig}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
+PALMINI - Fast Boolean Minimizer for Personal Computers | L. B. Nguyen {L. B. Nguyen Dblphaxcffg}; M. A. Perkowdki {M. A. Perkowdki Dblpjexcaif}; N. B. Goldstein {N. B. Goldstein Dblpddxecbe}
+On Yield Consideration for the Design of Redundant Programmable Logic Arrays | Chin-Long Wey {Chin-Long Wey Dblpehxfhj}
+Routing with a Scanning Window-8Ma Unified Approach | David Kaplan {David Kaplan Dblpcaxffei}
+A "gridless" Variable-Width Channel Router for Marco Cell Design | Charles H. Ng {Charles H. Ng Dblpfixedfh}
+General Purpose Router | Richard J. Enbody {Richard J. Enbody Dblpexrjenbody}; Hung-Chang Du {David Hung-Chang Du Dblpdxdhcdu}
+A Path Selection Global Router | Y. C. Hsu {Y. C. Hsu Dblpjaxcaaa}; Y. Pan {Y. Pan Dblphbxeeci}; William J. Kubitz {William J. Kubitz Dblphfxeega}
+A New Compaction Scheme Based on Compression Ridges | P. C. Shah {P. C. Shah Dblpeixfagc}; Hosaker N. Mahabala {Hosaker N. Mahabala Dblpcgxffbi}
+Hierarchical Design Based on a Calculus of Nets | Bernd Becker {Bernd Becker Dblpbxberndbecker}; Günter Hotz {Günter Hotz Dblphxgunterhotz}; Reiner Kolla {Reiner Kolla Dblpebxebbi}; Paul Molitor {Paul Molitor Dblpmxpmolitor}; Hans-Georg Osthof {Hans-Georg Osthof Dblpfexfjge}
+An Application of Exploratory Data Analysis Techniques to Floorplan Design | E. F. M. Kouka {E. F. M. Kouka Dblpcjxcccj}; Gabriele Saucier {Gabriele Saucier Dblphaxfjab}
+PLAY: Pattern-Based Symbolic Cell Layout: Part I: Transistor Placement | Wen-Jeng Lue {Wen-Jeng Lue Dblpdfbxbijd}; Lawrence P. McNamee {Lawrence P. McNamee Dblpdjxcjgi}
+PAMS: An Expert System for Parameterized Module Synthesis | T. Cesear {T. Cesear Dblpdixfhha}; E. Iodice {E. Iodice Dblpbaxbidd}; C. Tsareff {C. Tsareff Dblpjixbbjg}
+LES: A Layout Expert System | Youn-Long Lin {Youn-Long Lin Dblpgfxbach}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
+An Expert System Application in Semicustom VLSI Design | Robin L. Steele {Robin L. Steele Dblpbjxbddb}
+Design and Algorithms for Parallel Testing of Random Access and Content Addressable Memories | Pinaki Mazumder {Pinaki Mazumder Dblpmxpinakimazumder}; Janak H. Patel {Janak H. Patel Dblpcbxbch}; W. Kent Fuchs {W. Kent Fuchs Dblpfxwkentfuchs}
+A Dynamic Programming Approach to the Test Point Insertion Problem | Balakrishnan Krishnamurthy {Balakrishnan Krishnamurthy Dblpabxeac}
+A Parts Selection Expert System to Increase Manufacturability | D. Praizler {D. Praizler Dblpbjxedha}; G. Fritz {G. Fritz Dblpiexbefe}
+Knowledge Based Approach for the Verification of CAD Database Generated by an Automated Schematic Capture System | J. Y. Tou {J. Y. Tou Dblpjgxccdi}; W. H. Ki {W. H. Ki Dblpbjxgifh}; K. C. Fan {K. C. Fan Dblpgcxcgfd}; C. L. Huang {C. L. Huang Dblphhxghfb}
+A New Interactive Supply/Demand Router with Rip-Up Capability for Printed Circuit Boards | Eric Rosenberg {Eric Rosenberg Dblphaxdafh}
+Fast Printed Circuit Board Routing | Jeremy Dion {Jeremy Dion Dblpbexgjdb}
+Heuristic Acceleration of Force-Directed Placement | R. Forbes {R. Forbes Dblpeaxghja}
+EASE: A Design Support Environment for the HDDL ELLA | J. D. Morison {J. D. Morison Dblphcxgcih}; N. E. Peeling {N. E. Peeling Dblpfcxgdcb}; T. L. Thorp {T. L. Thorp Dblpdfxcihh}; E. V. Whiting {E. V. Whiting Dblpcdxbeeg}
+CHESHIRE: An Object-Oriented Integration of VLSI CAD Tools | Louis-Philippe Demers {Louis-Philippe Demers Dblpbfdxgdgb}; P. Jacques {P. Jacques Dblpahxcfbi}; S. Fauvel {S. Fauvel Dblpfixgicf}; Eduard Cerny {Eduard Cerny Dblpeexgde}
+STEM: An IC Design Environment Based on the Smalltalk Model-View-Controller Construct | Emil F. Girczyc {Emil F. Girczyc Dblpjbxbgcc}; Tai A. Ly {Tai A. Ly Dblpjixgbdg}
+Rational for and Organization of the Engineering Information System Program | Anthony J. Gadient {Anthony J. Gadient Dblpcixfeac}; J. L. Ebel {J. L. Ebel Dblpchxfjih}
+A Discrete Heuristics Approach to Predictive Evaluation of Semi-Custom IC Layouts | Ali A. Minai {Ali A. Minai Dblpaixdbee}; Ronald D. Williams {Ronald D. Williams Dblpgdxchgb}; F. W. Blake {F. W. Blake Dblphaxbigj}
+A Rule-Based Placement System for Printed Wiring Boards | Gotaro Odawara {Gotaro Odawara Dblphaxgad}; T. Hamuro {T. Hamuro Dblpddxbggj}; Kazuhiko Iijima {Kazuhiko Iijima Dblpaexfiag}; T. Yoshino {T. Yoshino Dblpddxfcfa}; Y. Dai {Y. Dai Dblpeexbhae}
+A Rule-Based Circuit Representation for Automated CMOS Design and Verification | Ching-Farn Eric Wu {Ching-Farn Eric Wu Dblpwxcfericwu}; Anthony S. Wojcik {Anthony S. Wojcik Dblpjixbcgd}; Lionel M. Ni {Lionel M. Ni Dblpnxlionelmni}
+A High Performance Routing Engine | T. D. Spiers {T. D. Spiers Dblpffxbdij}; D. A. Edwards {D. A. Edwards Dblpbaxgiaf}
+A Hardware Accelerator for Maze Routing | Youngju Won {Youngju Won Dblpaexehbh}; Sartaj Sahni {Sartaj Sahni Dblpsxsartajsahni}; Yacoub M. El-Ziq {Yacoub M. El-Ziq Dblpdgxbfce}
+Performance of a Parallel Algorithm for Standard Cell Placement on the Intel Hypercube | Mark Jones {Mark Jones Dblpdfxebig}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+A Preliminary Investigation into Parallel Routing on a Hypercube Computer | Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}
+Functional Abstraction from Structure in VLSI Simulation Models | Richard H. Lathrop {Richard H. Lathrop Dblplxrhlathrop}; Robert J. Hall {Robert J. Hall Dblphxrobertjhall}; Robert S. Kirk {Robert S. Kirk Dblpiexbjij}
+Optimal Layout to Avoid CMOS Stuck-Open Faults | S. Koeppe {S. Koeppe Dblphcxgdce}

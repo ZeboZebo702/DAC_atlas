@@ -1,0 +1,52 @@
+# DAC 1974
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+Philosophic comments on data base context and management in design automation | Edwin B. Hassler Jr. {Edwin B. Hassler Jr. Dblpiaxbajha}
+CRITIC - an integrated circuit design rule checking program | Lawrence M. Rosenberg {Lawrence M. Rosenberg Dblpicxbajgh}; Carole Benbassat {Carole Benbassat Dblpacxbajhg}
+Master slice LSI Computer Aided Design system | Yasuaki Ozawa {Yasuaki Ozawa Dblpbgjxecfj}; Michio Murakami {Michio Murakami Dblpgdxgaec}; K. Suzuki {K. Suzuki Dblpdjxgjjf}
+Advanced LILAC - an Automated Layout Generation system for MOS/LSIs | Tokinori Kozawa {Tokinori Kozawa Dblpcexeiig}; Hiroshi Horino {Hiroshi Horino Dblpbixecfa}; Tadakatu Ishiga {Tadakatu Ishiga Dblpcjxbajhe}; Jun'ya Sakemi {Jun'ya Sakemi Dblpjcxcihe}; Shoji Sato {Shoji Sato Dblpaixfiid}
+Computer-aided process design and simulation for forging of turbine blades | Nuri Akgerman {Nuri Akgerman Dblpacxbbja}; David J. Kasik {David J. Kasik Dblpdcxcbja}
+Metasystem: A hierarchically structured graphic tool | Nitta P. Dooner {Nitta P. Dooner Dblpggxbajhg}; Janice R. Lourie {Janice R. Lourie Dblpaexebeb}; Pat Velderman {Pat Velderman Dblpbcxbajhe}; Ann C. Gubiotti {Ann C. Gubiotti Dblpicxbajhc}; Allan Kaufman {Allan Kaufman Dblpdfxbajhc}
+An integer arithmetic path expansion algorithm | Thomas A. Weber {Thomas A. Weber Dblpgjxcjhyc}; Daniel G. Schweikert {Daniel G. Schweikert Dblpdgxbafdi}
+An interactive man-machine approach to the computer logic partitioning problem | Maurice Hanan {Maurice Hanan Dblpggxgjac}; Angelo Mennone {Angelo Mennone Dblpiixfbec}; Peter K. Wolff Sr. {Peter K. Wolff Sr. Dblpfixbjga}
+An improved graph-theoretic model for the circuit layout problem | William M. van Cleemput {William M. van Cleemput Dblpcbxfbfh}; James G. Linders {James G. Linders Dblpaaxedfd}
+"A partitioning technique for LSI chips including a bunching algorithm" | Pao Tsin Wang {Pao Tsin Wang Dblpbexbajhg}
+A simple computer-aided artwork system that works | David G. Ressler {David G. Ressler Dblpfhxbajhe}
+Automated inspection of electronic assemblies | Charles A. Harlow {Charles A. Harlow Dblpjbxcch}; Scott E. Henderson {Scott E. Henderson Dblpihxbajhd}; Dennis A. Rayfield {Dennis A. Rayfield Dblpbjxbajhd}; Ray J. Johnston {Ray J. Johnston Dblpegxbajhc}; Samuel J. Dwyer III {Samuel J. Dwyer III Dblphixfgfe}
+MAP: A user-controlled automated Mask Analysis Program | Cheryl L. Mitchell {Cheryl L. Mitchell Dblpiexbajhc}; John M. Gould {John M. Gould Dblpffxbajhb}
+Automated design and manufacture of printed circuit boards | Donald L. Peterson {Donald L. Peterson Dblpgfxbajhf}
+A simple, efficient design automation processor | Larry E. Druffel {Larry E. Druffel Dblpadxceci}; Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}; Robert A. Wagner {Robert A. Wagner Dblpwxrobertawagner}
+Microprogramming Design support System | Akihiko Yamada {Akihiko Yamada Dblpiaxdbbg}; Akihiro Kawaguchi {Akihiro Kawaguchi Dblpejxbajhe}; Kazutoshi Takahashi {Kazutoshi Takahashi Dblpifxbfch}; Shunichi Kato {Shunichi Kato Dblpajxdijh}
+Computer aided schematics | Gwendolyn G. Hays {Gwendolyn G. Hays Dblpdgxbajhf}
+Automatic test-generation and test-verification of digital systems | P. Verma {P. Verma Dblphaxbce}; D. M. Selove {D. M. Selove Dblpeaxhihh}; J. N. Tessier {J. N. Tessier Dblpcjxeig}
+MSI and LSI impact on digital systems testing | Hubert H. Huang {Hubert H. Huang Dblpcaxbajhg}
+A system of computer programs for efficient test generation for combinational switching circuits | Eskil Kjelkerud {Eskil Kjelkerud Dblphaxbajhf}
+A new heuristic test generation algorithm for sequential circuits | Toshihiro Arima {Toshihiro Arima Dblpegxbajhg}; Mitsukuni Tsuboya {Mitsukuni Tsuboya Dblpajxbajhg}; Goro Amamiya {Goro Amamiya Dblpibxbajhf}; Jiro Okuda {Jiro Okuda Dblpbfxbajhg}
+A programmable configurator | F. Beuger {F. Beuger Dblpdcxbajhd}; Thomas Sidle {Thomas Sidle Dblpecxegci}; L. W. Leyking {L. W. Leyking Dblpfcxbajhc}; A. G. Livitsanos {A. G. Livitsanos Dblphexbajhe}
+Speculation on the future of design automation | Stephen Y. H. Su {Stephen Y. H. Su Dblpaixcgjg}
+An experimental comparison of force directed placement techniques | David C. Wilson {David C. Wilson Dblpwxdavidcwilson}; Robert J. Smith {Robert J. Smith Dblpcdxjjd}
+A tool for computer design | Helmut Weber {Helmut Weber Dblpcjxfiji}
+Transmission line models for transient analysis | Samuel J. Garrett {Samuel J. Garrett Dblphdxbajhd}
+A combinatorial programming approach to the joint optimization of land use and transportation | Marc Los {Marc Los Dblpbixbajhd}
+A procedure for generating floor plans computer aided design | Hanna Ben-joshua Shapira {Hanna Ben-joshua Shapira Dblpibxbajhe}; Robert S. Frew {Robert S. Frew Dblpijxbajhc}
+A computer aided land use study technique | Elliott E. Dudnik {Elliott E. Dudnik Dblpdhxbajhg}; Wayne Schachtel {Wayne Schachtel Dblpajxbajhe}
+Interaction, interfaces and design | John S. Gero {John S. Gero Dblpchxbchf}; Warren G. Julain {Warren G. Julain Dblpiaxbajhd}; W. Neville Holmes {W. Neville Holmes Dblpiixdiej}
+"A minicomputer-based logic-fault simulator" | Mark J. Flomenhoft {Mark J. Flomenhoft Dblpeexbajhd}; Brenda M. Csencsits {Brenda M. Csencsits Dblpbaxbajhe}
+Functional testing of LSI gate arrays | Glen D. Vaughn {Glen D. Vaughn Dblpfdxbajhd}
+Timing analysis for digital fault simulation using assignable delays | Edward W. Thompson {Edward W. Thompson Dblpdjxbccc}; Stephen A. Szygenda {Stephen A. Szygenda Dblpjhxbdcc}; N. Billawala {N. Billawala Dblpjcxgeja}; R. Pierce {R. Pierce Dblpafxcjjc}
+A Computer Aided System (CAS) for the design, manufacture, test, and documentation of digital Printed Circuit Boards | R. J. Summers {R. J. Summers Dblpicxbajhd}
+Computer aided ship design at MarAd | Alan H. Woodyard {Alan H. Woodyard Dblpgjxbajhg}
+RTL - The firmware Design Automation system | Robert L. Hasterlik {Robert L. Hasterlik Dblpgjxbajhf}
+Automated sign design and stencil cutting system | W. M. Barnes {W. M. Barnes Dblpagxbajhd}
+An iterative technique for printed wire routing | Frank Rubin {Frank Rubin Dblpcaxgheh}
+A programmable printed-wiring router | C. S. Slemaker {C. S. Slemaker Dblpaaxbajhf}; Richard C. Mosteller {Richard C. Mosteller Dblpigxbajhd}; L. W. Leyking {L. W. Leyking Dblpfcxbajhc}; A. G. Livitsanos {A. G. Livitsanos Dblphexbajhe}
+A system for multilayer printed wiring layout | R. L. Calafiore {R. L. Calafiore Dblpfjxbajhd}; John C. Foster {John C. Foster Dblpjcxfigf}
+The IPAD System: A future management/engineering/design environment | Carlos A. Garrocq {Carlos A. Garrocq Dblpgjxbajhd}; Michael J. Hurley {Michael J. Hurley Dblpiexbajhd}
+Feasibility study of an integrated program for aerospace vehicle design (IPAD) | Ralph E. Miller Jr. {Ralph E. Miller Jr. Dblpaaxbajhd}; Sean Hansen {Sean Hansen Dblpfjxfjdi}; Akira Kawaguchi {Akira Kawaguchi Dblpjcxfifb}; D. Redhed {D. Redhed Dblpidxbajhe}; J. Southall {J. Southall Dblpbixbajhg}
+Design automation in preliminary design | Derrick E. Tipping {Derrick E. Tipping Dblpgaxbajhf}
+GERMINAL: Towards a general and integrated system for computer aided design | René Jacquart {René Jacquart Dblpfdxbcaa}; Philippe Régnier {Philippe Régnier Dblpjgxheba}; François-Régis Valette {François-Régis Valette Dblpjcxdhf}
+Using simulation to evaluate system performance | Edward K. Bowdon Sr. {Edward K. Bowdon Sr. Dblpafxbajhf}
+Initial design concepts for an advanced design automation system | Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}; Arthur D. Friedman {Arthur D. Friedman Dblpchxbbhh}
+Engineering Data Management System (EDMS) for computer aided design of digital computers | Masakazu Soga {Masakazu Soga Dblpiexchda}; Chiyozi Tanaka {Chiyozi Tanaka Dblpefxbajhf}; Kinya Tabuchi {Kinya Tabuchi Dblpegxeh}; Katsuhiko Seo {Katsuhiko Seo Dblpcaxgdbc}; Michiko Kunioka {Michiko Kunioka Dblpbdxbajhe}; Hiroo Tsuji {Hiroo Tsuji Dblpfixbajgi}

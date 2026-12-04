@@ -1,0 +1,24 @@
+# DAC 1965
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+Automated building design | L. L. Bathurst {L. L. Bathurst Dblpgdxbajie}
+The social implications of computers and automation | Edmund C. Berkeley {Edmund C. Berkeley Dblpcexccba}
+A computer-aided linkage analysis system | Frank Bitonti {Frank Bitonti Dblpffxecgc}; DeWitt W. Cooper {DeWitt W. Cooper Dblpfhxeigi}; David N. Frayne {David N. Frayne Dblpccxcefh}; Howard H. Hansen {Howard H. Hansen Dblpgexgcdf}
+Manpower training problems and programs | August Constantino Bolino {August Constantino Bolino Dblpadxbajif}
+Formal description of processes - the first step in design automation | Adin D. Falkoff {Adin D. Falkoff Dblpiaxedi}
+Cost value of design automation | F. Glenn Fielding {F. Glenn Fielding Dblpgdxbajid}
+"ACCEL" automated circuit card etching layout | Clifford J. Fisk {Clifford J. Fisk Dblpbixbajig}; D. D. Isett {D. D. Isett Dblpaexbajif}
+A general computer simulation technique for assessments and testing requirements | John H. Fountain {John H. Fountain Dblpfexbajid}
+Three levels of the wiring interconnection problem | D. K. Frayne {D. K. Frayne Dblpigxbajie}
+Geometric constraint satisfaction for a computer/display system | M. J. Jacobs {M. J. Jacobs Dblphcxbajif}
+A Computer Oriented Mechanical Design System | L. F. Knappe {L. F. Knappe Dblphjxbajid}
+Specifications for a design automation system | Richard L. Mandell {Richard L. Mandell Dblpddxbdha}; Gerald Estrin {Gerald Estrin Dblpecxgggi}
+Ternary logic in digital computers | Roy D. Merrill Jr. {Roy D. Merrill Jr. Dblpgexbajie}
+Conversion of engineering drawings to digital form | A. C. Moore {A. C. Moore Dblphjxbajif}
+System techniques for time-sharing | J. H. Morrissey {J. H. Morrissey Dblphexbajif}
+A laminate design system | W. E. Pickrell {W. E. Pickrell Dblpddxbajif}
+Current status of AED | Douglas T. Ross {Douglas T. Ross Dblpdbxceii}
+Autodraft: A language and processor for design and drafting | O. Dale Smith {O. Dale Smith Dblpdhxbajie}; Herbert R. Harris {Herbert R. Harris Dblpijxbajif}
+Computer aided design of integrated circuits | Arnold Spitalny {Arnold Spitalny Dblpbexbajia}; Wilbur S. Mann {Wilbur S. Mann Dblphcxbajid}; Gabriel Hartstein {Gabriel Hartstein Dblphixbajid}

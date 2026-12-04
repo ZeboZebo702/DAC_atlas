@@ -16,32 +16,30 @@ Type a name or a word of a title in the search box.
 
 ## What is inside
 
-The atlas has the papers of DAC 2020 (57th) to DAC 2026 (63rd).
+The atlas has the papers of all 63 DAC conferences, from DAC 1964 (1st) to DAC 2026 (63rd).
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
 ## Where the data come from
 
-- **Papers and authors**: from **Crossref** (https://www.crossref.org), the registry of DOIs. The
-  publishers of the proceedings (IEEE or ACM, depending on the year) list there every paper with its
-  authors, and often the author's ORCID. `tools/import_crossref.py` turns it into one text file per
-  year in [`data/programs/`](data/programs/). Records with no authors (committees, the chairs'
-  message, awards, table of contents) are left out.
-- **Dates and places** of the conferences: the DAC conference archive (https://dac.com/conference-archive)
-  for 2001-2026, and the Wikipedia page of DAC for the places of 1983-2000.
+- **Papers and authors**: from **dblp**, the computer science bibliography (https://dblp.org/db/conf/dac/):
+  every paper of the proceedings with its authors, read from the dblp XML dump (https://dblp.org/xml/).
+  `tools/import_dblp.py` turns it into one text file per year in [`data/programs/`](data/programs/).
+  Panels are marked as panels and counted apart from the papers; records with no authors are left out.
+- **Dates and places** of the conferences: the dblp records of the proceedings for 1964-2000, and the
+  DAC conference archive (https://dac.com/conference-archive) for 2001-2026.
   They are in [`data/workshops.yaml`](data/workshops.yaml).
 
 ## How a person is found
 
-A person is found by the name, as in every conference atlas: spellings of one name are joined only
-when there is exactly one way to do it. When one name belongs to two or more different ORCIDs
-(for example "Wei Zhang"), the papers that carry an ORCID keep these namesakes apart.
-The ORCIDs are listed at the end of [`data/people.yaml`](data/people.yaml); a fix (one person split
-in two, or two people joined) is a line in the same file.
+dblp gives every author an id of their own and keeps people with the same name apart
+("Gang Li 0001", "Gang Li 0015"). The atlas follows dblp exactly: one dblp person is one circle,
+and the circle links to the person's dblp page. If dblp is wrong (one person split in two, or two
+people joined), the fix is a line in [`data/people.yaml`](data/people.yaml). Even better, tell dblp,
+so that every user of dblp gets the fix.
 
 ## Not in yet
 
-- DAC 1964-2019.
-- Keynotes, panels, special sessions and session chairs (Crossref lists the papers only).
+- Keynotes and session chairs (dblp lists the papers only).
 - Affiliations.
 
 ## One of several conference atlases
@@ -59,7 +57,7 @@ across conferences.
 | `data/atlas.yaml` | settings of this atlas: name, links, texts of the page |
 | `data/programs/dac<year>.txt` | the papers of one conference ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | number, year, dates and place of every DAC |
-| `data/people.yaml` | fixes, and the ORCIDs of the people |
+| `data/people.yaml` | fixes to dblp, and the dblp id of every person |
 | `data/authors.csv` | one line per person: name, papers, co-authors, group |
 | `data/papers.csv` | one line per paper |
 | `data/layout.json` | positions of the circles (kept between builds) |
@@ -71,7 +69,7 @@ across conferences.
 
 ```
 pip install -r requirements.txt
-python3 tools/import_crossref.py crossref-dac.tsv 2020 2021 2022 2023 2024 2025 2026   # the papers, from a Crossref export
+python3 tools/import_dblp.py dblp-dac.tsv 1964 1965 ... 2026   # the papers, from a dblp export
 python3 tools/check_atlas.py           # are the data files correct?
 python3 tools/build_atlas.py           # build docs/atlas.js, docs/exchange.json, data/*.csv, data/stats.json
 python3 tools/build_atlas.py --layout  # the same, with new positions for everyone

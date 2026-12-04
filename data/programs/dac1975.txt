@@ -1,0 +1,60 @@
+# DAC 1975
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+On the status of design automation in canada | William M. van Cleemput {William M. van Cleemput Dblpcbxfbfh}; R. F. Allum {R. F. Allum Dblphaxbajhe}; James G. Linders {James G. Linders Dblpaaxedfd}
+An integrated system for computer design | Wilfried Rottmann {Wilfried Rottmann Dblphbxfaca}
+Design automation of electronics in Sweden | Ingmar Höglund {Ingmar Höglund Dblpcexbajhf}; L. Fransson {L. Fransson Dblpbaxbajhf}; A. A. Almen {A. A. Almen Dblpedxbajhe}; Bengt Magnhagen {Bengt Magnhagen Dblphgxbajhd}; Eskil Kjelkerud {Eskil Kjelkerud Dblphaxbajhf}; Owe Thessén {Owe Thessén Dblpjdxbajhe}
+State of the art and trends in Design Automation in Italy | P. Ciompi {P. Ciompi Dblpfixdfgj}; Luca Simoncini {Luca Simoncini Dblpsxlucasimoncini}; Marco Tomljanovich {Marco Tomljanovich Dblpibxgjgh}; Giorgio Valle {Giorgio Valle Dblpgfxdhaf}
+A new algebraic procedure for the simulation of large digital networks | Luigi Gilli {Luigi Gilli Dblpjixbajhc}; Francesco Olla {Francesco Olla Dblpeixbajhc}
+A module interface specification language | Edward W. Thompson {Edward W. Thompson Dblpdjxbccc}; Robert F. Bridge {Robert F. Bridge Dblpfaxbajhf}
+The application software engineering tool | Nitta P. Dooner {Nitta P. Dooner Dblpggxbajhg}; Janice R. Lourie {Janice R. Lourie Dblpaexebeb}
+John Hancock's experience with productivity techniques | Nancy F. Bern {Nancy F. Bern Dblpfgxbajhg}
+Application design within the system for business automation (SBA) | S. Peter de Jong {S. Peter de Jong Dblphdxfdef}; Moshé M. Zloof {Moshé M. Zloof Dblpgixdijj}
+The system bal: a technique for spreading the use of CAD techniques within an industrial environment | G. Blain {G. Blain Dblpedxdfei}; A. Labarthe {A. Labarthe Dblpccxdedi}; J.-C. Rault {J.-C. Rault Dblpegxgeih}
+Digital logic simulation models and evolving technology | Cliff W. Hemming Jr. {Cliff W. Hemming Jr. Dblpacxecgf}; John M. Hemphill {John M. Hemphill Dblpeixfdjd}
+Operational features of an MOS timing simulator | Paul Kozak {Paul Kozak Dblpaaxbajhe}; Herman K. Gummel {Herman K. Gummel Dblpgbxbajhg}; Basant R. Chawla {Basant R. Chawla Dblpgfxdjfb}
+Computer aided LSI circuit design: A relationship between topology and performance | Paul Losleben {Paul Losleben Dblpcexdbgc}
+Three levels of accuracy for the simulation of different fault types in digital systems | Edward W. Thompson {Edward W. Thompson Dblpdjxbccc}; Stephen A. Szygenda {Stephen A. Szygenda Dblpjhxbdcc}
+Test generation systems in Japan | Shigehiro Funatsu {Shigehiro Funatsu Dblpfjxbdgg}; Nobuo Wakatsuki {Nobuo Wakatsuki Dblpejxbajhc}; Toshihiro Arima {Toshihiro Arima Dblpegxbajhg}
+A simulation system for implementation and evaluation of diagnostic programs of a special-purpose telecommunication switching processor | I. Alleva {I. Alleva Dblpgaxbajhd}; M. G. Corti {M. G. Corti Dblpfaxbajhd}; R. Galimberti {R. Galimberti Dblpgaxccjj}; F. Pescarolo {F. Pescarolo Dblpfbxbajhd}
+Present and future on P.C.B. layout design automation system at SIT-Siemens | A. Giugliano {A. Giugliano Dblpghxbajhe}; F. Bosisio {F. Bosisio Dblpbfxbajhd}
+Integrated automation program (I.A.P.) for an electronic switching system | Francesca Albertini {Francesca Albertini Dblpecxibej}; Alberto Ascagni {Alberto Ascagni Dblpeaxbajhf}; P. Jabes {P. Jabes Dblpfhxbajhf}; Alberto Stefanini {Alberto Stefanini Dblpghxcicc}
+NOMAD: A printed wiring board layout system | Martin J. Welt {Martin J. Welt Dblpihxbajhf}
+Automatic component placement in the nomad system | Charles F. Shupe {Charles F. Shupe Dblpggxbajgh}
+The placement problem as viewed from the physics of classical mechanics | Neil R. Quinn Jr. {Neil R. Quinn Jr. Dblpbjxbajhg}
+Current trends in the development of integrated general purpose CAD systems | René Jacquart {René Jacquart Dblpfdxbcaa}; Philippe Régnier {Philippe Régnier Dblpjgxheba}; François-Régis Valette {François-Régis Valette Dblpjcxdhf}; Jack Foisseau {Jack Foisseau Dblpfhxgjbc}
+Program function test definition using a three-value simulator | W. Jean Sherman {W. Jean Sherman Dblpjcxbajhc}
+The software engineering technique of data hiding as applied to multi-level model implementation of logical devices in digital simulation | Edward W. Thompson {Edward W. Thompson Dblpdjxbccc}; N. Billawala {N. Billawala Dblpjcxgeja}
+A computer-aided minimum cost transfer machine layout design | Tze-Thong Chien {Tze-Thong Chien Dblphdxbajhe}; Saul Serben {Saul Serben Dblpjgxbajhf}; William A. Taylor {William A. Taylor Dblpihxbajhc}; Paolo Rolando {Paolo Rolando Dblpgaxbajhe}
+Computer aided design of industrial control systems | François Prunet {François Prunet Dblpjexfgbg}; Denis Floutier {Denis Floutier Dblpcjxbajhd}; J. M. Dumas {J. M. Dumas Dblpjfxbhef}
+Practical results with CADSYS | Daniel E. Whitney {Daniel E. Whitney Dblpigxchee}
+A CAD system for unified hardware-software design | Václav Rajlich {Václav Rajlich Dblprxvaclavrajlich}
+The CAD-system REGENT | Günter Enderle {Günter Enderle Dblpjaxegad}; Ernst G. Schlechtendahl {Ernst G. Schlechtendahl Dblpdgxfgif}
+Logic design system in Japan | Tohru Moto-Oka {Tohru Moto-Oka Dblphbxgceb}; Tadashi Kurachi {Tadashi Kurachi Dblpbgxbajhf}; Tsutomu Shiino {Tsutomu Shiino Dblpjixgffi}; Masakatsu Sugimoto {Masakatsu Sugimoto Dblpdaxdice}
+Design automation in norway | P. A. Arneberg {P. A. Arneberg Dblpegxbajhf}; Einar J. Aas {Einar J. Aas Dblpfhxdhgd}
+A statistical method for test sequence evaluation | Glenn R. Case {Glenn R. Case Dblpejxbajhd}
+Random test generation using concurrent logic simulation | Donald M. Schuler {Donald M. Schuler Dblpfgxbajhb}; Ernst G. Ulrich {Ernst G. Ulrich Dblpjbxecgf}; Thomas E. Baker {Thomas E. Baker Dblpdexbajhb}; Susan P. Bryant {Susan P. Bryant Dblpdjxbajhf}
+Real time diagnosis using single pin probe | Lubomyr M. Zobniw {Lubomyr M. Zobniw Dblpeaxeefa}
+An emulator for an automatic test system | Philip S. Wilcox {Philip S. Wilcox Dblpijxbajha}; W. J. L. McCready {W. J. L. McCready Dblpdcxbajhf}
+Predicting fault detectability in combinational circuits - a new design tool? | John L. Fike {John L. Fike Dblpadxbajhg}
+Computer aids for multilayer printed wiring board design | Judith G. Brinsfield {Judith G. Brinsfield Dblpfgxbajhe}; S. R. Tarrant {S. R. Tarrant Dblpcexbajhg}
+Prerouting analysis programs | John C. Foster {John C. Foster Dblpjcxfigf}
+The automatic printed wire routing system of BACKIS | G. J. Miron {G. J. Miron Dblphhxbajhf}; S. R. Tarrant {S. R. Tarrant Dblpcexbajhg}
+A system for solution of the placement problem | Peter L. Ciampi {Peter L. Ciampi Dblpebxbajhg}
+An algorithm for automatic line routing on Schematic Drawings | R. J. Brennan {R. J. Brennan Dblphcxbajhd}
+The computer in the space planning process | Eric Teicholz {Eric Teicholz Dblpdixbajhf}
+Integrated Designer's Activity Support System for Architecture | Hideo Matsuka {Hideo Matsuka Dblpjbxfgab}; Toshihiro Kawai {Toshihiro Kawai Dblpbgxbajhg}; Sakae Uno {Sakae Uno Dblpbcxeedb}
+Computer Aided Design in D. P. W | J. Kirk Robertson {J. Kirk Robertson Dblpcexbajhe}
+An iterative algorithm for placement and assignment of integrated circuits | Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}; Larry E. Druffel {Larry E. Druffel Dblpadxceci}
+A logic partitioning procedure by interchanging clusters | Tadakatsu Ishiga {Tadakatsu Ishiga Dblpgixbajhc}; Tokinori Kozawa {Tokinori Kozawa Dblpcexeiig}; Shoji Sato {Shoji Sato Dblpaixfiid}
+A new approach to structural partitioning of computer logic | Hans-Joachim Gröger {Hans-Joachim Gröger Dblpibxfhh}
+A heuristic procedure for ordering MOS arrays | Hitoshi Yoshizawa {Hitoshi Yoshizawa Dblphixbgeb}; Hiroshi Kawanishi {Hiroshi Kawanishi Dblpeaxccjf}; K. Kani {K. Kani Dblpehxbajhf}
+The evolution of an integrated data base | John C. Foster {John C. Foster Dblpjcxfigf}
+An integrated CAD data base system | A. J. Korenjak {A. J. Korenjak Dblpchxfcdb}; A. H. Teger {A. H. Teger Dblpiaxebef}
+Relational data handling techniques in integrated circuit mask layout procedures | Giorgio Valle {Giorgio Valle Dblpgfxdhaf}
+An artwork design verification system | Henry S. Baird {Henry S. Baird Dblpjaxdgf}; Y. Eric Cho {Y. Eric Cho Dblpabxejie}
+Modeling and design description of hierarchical hardware/software systems | Charles W. Rose {Charles W. Rose Dblpidxcigg}; M. Albarran {M. Albarran Dblpfgxbajhf}
+Design validation in hierarchical systems | Paul Losleben {Paul Losleben Dblpcexdbgc}
+Assembly drawings and bills of material creating system (ADMS) | Hiroyuki Mory {Hiroyuki Mory Dblpcixbajhe}

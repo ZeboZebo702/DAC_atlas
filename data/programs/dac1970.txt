@@ -1,0 +1,41 @@
+# DAC 1970
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+IC mask layout with a single conductor layer | Sheldon B. Akers Jr. {Sheldon B. Akers Jr. Dblpijxeda}; James M. Geyer {James M. Geyer Dblpdcxbajhi}; Donald L. Roberts {Donald L. Roberts Dblpdfxbajhh}
+An automated micro measurement system for integrated circuit masks | F. R. Ashley {F. R. Ashley Dblpjhxbajhi}; E. B. Murphy {E. B. Murphy Dblpeexbajhh}; H. J. Savard {H. J. Savard Dblpfjxbajhh}
+Computer-aided space planning | William R. Miller {William R. Miller Dblpbexeig}
+Real-time simulated earthquake motion of high rise structures | James Lord {James Lord Dblpfixbajhi}
+A simplification heuristic for large flow tables | Robert J. Smith {Robert J. Smith Dblpcdxjjd}; James H. Tracey {James H. Tracey Dblpdbxbebj}
+Partitioning of logic graphs: A theoretical analysis of pin reduction | Robert B. Hitchcock Sr. {Robert B. Hitchcock Sr. Dblpiexcjcc}
+An 1130-based logic, layout and evaluation system | William H. Sass {William H. Sass Dblphixbajhi}; Stephen P. Krosner {Stephen P. Krosner Dblpiaxbajhf}
+Quality of designs from an automatic logic generator (ALERT) | Theodore D. Friedman {Theodore D. Friedman Dblpjhxfbba}; Sih-Chin Yang {Sih-Chin Yang Dblpgdxbhcg}
+A view of a user-oriented production test data generation system | Peter S. Bottorff {Peter S. Bottorff Dblpjhxfbhi}; Robert A. Rasmussen {Robert A. Rasmussen Dblpcgxbfci}
+An automatic system approach to the problem of memory circuit testing & fault diagnosis | Peter S. Bottorff {Peter S. Bottorff Dblpjhxfbhi}; Mitchel E. Schwass {Mitchel E. Schwass Dblpdbxbajia}; Francis J. Villante {Francis J. Villante Dblpedxbajia}
+Minimizing the problem of logic testing by the interaction of a design group with user-oriented facilities | Manuel Correia {Manuel Correia Dblpdaxbajia}; Donald Cossman {Donald Cossman Dblpicxbajhh}; Franco Putzolu {Franco Putzolu Dblpddxbajhi}; Thomas J. Snethen {Thomas J. Snethen Dblpfhxgbhb}
+Real time diagnosis of logic assemblies | F. David Patch {F. David Patch Dblpabxbajhi}; Lubomyr M. Zobniw {Lubomyr M. Zobniw Dblpeaxeefa}
+Automatic generation of functional logic test programs through simulation | Frank B. Cole {Frank B. Cole Dblpcixbijg}
+A system of computer aids for designing logic circuit tests | Mark J. Flomenhoft {Mark J. Flomenhoft Dblpeexbajhd}
+An automated method for producing diagnostic programs | E. Quiet {E. Quiet Dblpcgxbajhh}
+Computer aided centrifugal pump design | Mordechai Meles {Mordechai Meles Dblpiexbajhh}
+Computer-assisted template layout | Kenneth E. Smith {Kenneth E. Smith Dblpbfxbajia}
+DAMN - a prototype program for the Dynamic Analysis of Mechanical Networks | Milton A. Chace {Milton A. Chace Dblpdcxbajhh}
+A checking method of wiring | Yoshiaki Koga {Yoshiaki Koga Dblpdcxffga}
+Computer aided diagnostic design for electronic switching systems | Frank M. Goetz {Frank M. Goetz Dblpbexbajhi}
+Automation of test specifications for N/C printed circuit boards | Thomas B. Yeager {Thomas B. Yeager Dblpdgxbajhi}
+Optimal design of welded girders | Albert D. M. Lewis {Albert D. M. Lewis Dblpgixbajhh}; Natarajan Annamalai {Natarajan Annamalai Dblpgexbajhh}; John E. Goldberg {John E. Goldberg Dblpjexbajhh}
+Interactive on-line computing in structural design | William H. Rowan {William H. Rowan Dblpjjxjhdd}; Stanley D. Lindsey {Stanley D. Lindsey Dblpcixbajhh}
+Digital network design aids - an integrated approach | Edward K. Bowdon Sr. {Edward K. Bowdon Sr. Dblpafxbajhf}
+FACOM 230-series computer design automation system | Takao Hayashi {Takao Hayashi Dblpgaxfdge}
+Effective use of a computer aided design system | Stephen J. Urban {Stephen J. Urban Dblpcexidaa}
+A man-machine approach toward solving the traveling salesman problem | Patrick D. Krolak {Patrick D. Krolak Dblpijxceib}; Wayne Felts {Wayne Felts Dblpbcxecee}; George Marble {George Marble Dblpjdxfbac}
+A simulation program for monte carlo analysis and design | E. E. L. Mitchell {E. E. L. Mitchell Dblpffxbajia}; D. Girard {D. Girard Dblpchxdceg}
+An interactive graphical debugging system | Larry J. French {Larry J. French Dblpagxbajhj}
+Machine aids to the design of ceramic substrates containing integrated circuit chips | Colon W. Farlow {Colon W. Farlow Dblpejxbajhi}
+An algorithm for modeling saturating magnetic devices | George A. O'Sullivan {George A. O'Sullivan Dblpfbxbajia}
+Computer-aided design of nonlinear dynamic systems | M. A. Murray-Lasso {M. A. Murray-Lasso Dblpbgxbajhi}; Steiner Espestøyl {Steiner Espestøyl Dblpddxbajhj}
+A mathematical mockup - engine envelope described by computer | C. H. Borgmeyer {C. H. Borgmeyer Dblpfixbajia}
+Computer aided input/output for use with the finite element method of structural analysis | Robert D. Rockwell {Robert D. Rockwell Dblpafxbajhj}; Daniel S. Pincus {Daniel S. Pincus Dblpeexbajhj}
+Computer aided design of high density printed circuit boards | R. Campagna {R. Campagna Dblphdxbajhj}; P. R. Fryer {P. R. Fryer Dblpdixbiac}
+Designing a system on a chip | Arnold Spitalny {Arnold Spitalny Dblpbexbajia}
