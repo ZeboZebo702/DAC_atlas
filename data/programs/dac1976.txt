@@ -1,0 +1,69 @@
+# DAC 1976
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+Finite element mesh generation employing satellite graphics | Sze-Keung Lee {Sze-Keung Lee Dblpeexbajhe}; Walter S. Reed {Walter S. Reed Dblpdixbajhc}
+KINSYN: A minicomputer-based interactive mechanism design system | Andrew J. Rubel {Andrew J. Rubel Dblpbgxbajhe}; Roger E. Kaufman {Roger E. Kaufman Dblpcexgeaa}
+A preprocessor for structural analysis programs | Peter K. Ho {Peter K. Ho Dblpbhxbajhg}
+Applications of a numerical geometry system in engineering | James Mayfield {James Mayfield Dblpfjxcgib}; Richard M. Burkley {Richard M. Burkley Dblphhxebbg}
+Interactive graphics package for human engineering and layout of vehicle workspace | Gerald F. Rabideau {Gerald F. Rabideau Dblpcjxbajhf}; James Farnady {James Farnady Dblpagxbajhg}
+Functional simulation in the lamp system | Stephen G. Chappell {Stephen G. Chappell Dblpedxdgif}; Prem R. Menon {Prem R. Menon Dblpjdxfdee}; John F. Pellegrin {John F. Pellegrin Dblpcfixgafj}; A. M. Schowe {A. M. Schowe Dblpjbxbajhc}
+Development and application of a designer oriented cyclic simulator | G. J. Parasch {G. J. Parasch Dblpehxbajhe}; R. Leon Price {R. Leon Price Dblpajxbcih}
+An accurate time delay model for large digital network simulation | C. Chicoix {C. Chicoix Dblpjixbajhe}; J. Pedoussat {J. Pedoussat Dblpcfxbajhf}; Norbert Giambiasi {Norbert Giambiasi Dblpafxibb}
+Non-integral event timing for digital logic simulation | Ernest G. Ulrich {Ernest G. Ulrich Dblpedxbajhg}
+F/LOGIC - An interactive fault and logic simulator for digital circuits | Philip S. Wilcox {Philip S. Wilcox Dblpijxbajha}; H. Rombeek {H. Rombeek Dblphdxbajhc}
+A successful automated IC design system | William V. Herrick {William V. Herrick Dblpefxbajhd}; James R. Sims {James R. Sims Dblpdgxbajhg}
+Automatic layout of low-cost quick-turnaround random-logic custom LSI devices | A. Feller {A. Feller Dblpdixbajhb}
+Engagement of interactive graphic tools in a CAD-system for digital units | Egon Hörbst {Egon Hörbst Dblpbexdbfb}; R. Prechtl {R. Prechtl Dblpgdxbajhe}; Will Barker {Will Barker Dblpdhxgcac}
+Use of an on-line, time-shared graphics system to design and document printed circuit boards | Leonard Marks {Leonard Marks Dblpacxbajhe}
+Computer aided design of printed circuit boards using remote graphics and TSO | Harvey N. Lerman {Harvey N. Lerman Dblpjgxbajha}
+Petri nets as a common tool for design verification and hardware simulation | Pierre Azéma {Pierre Azéma Dblpbgxcgie}; Robert Valette {Robert Valette Dblpafxiai}; Michel Diaz {Michel Diaz Dblpdfxejdf}
+Transmission line models, a unified physical network approach | Sergio Bernstein {Sergio Bernstein Dblpffxbajhe}
+Bandpass filter approximation by interactive graphics | Herman Daae {Herman Daae Dblphaxbajhg}
+A system for computer assisted planning (Planning ADES) | Allan Cytryn {Allan Cytryn Dblpfgxbajhc}; William H. Parsons {William H. Parsons Dblpdgxbajhc}
+A language for selective distortion of spatial structures | Fatih Akben {Fatih Akben Dblpbjxbajhf}; S. G. Haider {S. G. Haider Dblpgaxbajhg}
+A new routing algorithm for two-sided boards with floating vias | Wenliang Wu {Wenliang Wu Dblphhxbajhe}; Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}
+A topologically adaptable cellular router | James R. Allen {James R. Allen Dblpdixbajhe}
+An organizational approach to routing printed circuit boards | Barry D. Heller {Barry D. Heller Dblpgixbajhe}; Robert S. Fisher {Robert S. Fisher Dblpajxbajhd}
+A solution to closeness checking of non-orthogonal printed circuit board wiring | R. N. Piscatelli {R. N. Piscatelli Dblpcbxbajhe}; P. Tingleff {P. Tingleff Dblpbfxbajhf}
+Multi-defect real time diagnosis using a single pin probe | Lubomyr M. Zobniw {Lubomyr M. Zobniw Dblpeaxeefa}
+CDALGO - a test pattern generation program | Glen D. Vaughn {Glen D. Vaughn Dblpfdxbajhd}
+An implementation of computer aided test generation techniques | Robert W. Rozeboom {Robert W. Rozeboom Dblpdaxbajhf}; Jeri Jane Crowley {Jeri Jane Crowley Dblpbgxbajhd}
+Current problems related to LSI functional testing | Robert W. Rozeboom {Robert W. Rozeboom Dblpdaxbajhf}
+An automated probing procedure for board testing | William A. Johnson {William A. Johnson Dblpdexbajhf}
+Some experimental results on placement techniques | Maurice Hanan {Maurice Hanan Dblpggxgjac}; Peter K. Wolff Sr. {Peter K. Wolff Sr. Dblpfixbjga}; Barbara J. Agule {Barbara J. Agule Dblpfexbajhg}
+A new philosophy for interconnection on multilayer boards | B. Ramakrishna Rau {B. Ramakrishna Rau Dblpidxfjjg}
+Common feature techniques for discrete optimization | A. J. Goldstein {A. J. Goldstein Dblpedxcfg}; A. B. Lesk {A. B. Lesk Dblpeixbajhd}
+Placement and routing program for master-slice LSI's | Ryotaro Kamikawai {Ryotaro Kamikawai Dblpgbxbgdc}; Kuniaki Kishida {Kuniaki Kishida Dblpbbxbfed}; Akira Osawa {Akira Osawa Dblpffxbajhg}; Isao Yasuda {Isao Yasuda Dblpbhxbajhf}; Tsuneyo Chiba {Tsuneyo Chiba Dblpdaxdjjd}
+An analytic technique for router comparison | David C. Wilson {David C. Wilson Dblpwxdavidcwilson}; Robert J. Smith {Robert J. Smith Dblpcdxjjd}
+A proven operational CAD system for P.W.B. design-based on a mini-computer and featuring fully automatic placement and routing | G. L. Patterson {G. L. Patterson Dblpgcxbajhd}; B. H. Phillips {B. H. Phillips Dblpiixbajhc}
+Analysis of actual fault mechanisms in CMOS logic gates | Glenn R. Case {Glenn R. Case Dblpejxbajhd}
+Partitioning logic circuits to maximize fault resolution | Ayee Goundan {Ayee Goundan Dblpfgxjjd}; John P. Hayes {John P. Hayes Dblpjcxcgci}
+SEGMA - A simulation package for conception aid and fault tolerance evaluation of computing systems | Jerome L. Paul {Jerome L. Paul Dblpjcxbgje}; R. Troy {R. Troy Dblpgixbajhd}
+Control and integration of a CAD data base | Peter L. Ciampi {Peter L. Ciampi Dblpebxbajhg}; A. D. Donovan {A. D. Donovan Dblpbhxbajhe}; J. Daniel Nash {J. Daniel Nash Dblpcigxjcac}
+Concepts in CAD data base structures | Peter L. Ciampi {Peter L. Ciampi Dblpebxbajhg}; J. Daniel Nash {J. Daniel Nash Dblpcigxjcac}
+An approach to program verification | Raymond T. Yeh {Raymond T. Yeh Dblphhxdif}
+Design rule checking and analysis of IC mask designs | Wray Lindsay Buntine {Wray Lindsay Buntine Dblphcxdiif}; Bryan Preas {Bryan Preas Dblpjaxfafc}
+Automatic circuit analysis based on mask information | Bryan Preas {Bryan Preas Dblpjaxfafc}; Wray Lindsay Buntine {Wray Lindsay Buntine Dblphcxdiif}; Charles W. Gwyn {Charles W. Gwyn Dblpgaxchjb}
+SLEUTH - a metal-to-metal audit program in an interactive environment | David W. Hightower {David W. Hightower Dblpghxcefg}
+The automatic recognition of silicon gate transistor geometries: An LSI design aid program | Ivan Dobes {Ivan Dobes Dblpjjxbajhd}; Ron Byrd {Ron Byrd Dblpafxbajhg}
+Correction and wiring check-system for master-slice LSI | Yasuhiro Ikemoto {Yasuhiro Ikemoto Dblpjjxbajhe}; Toshiki Sugiyama {Toshiki Sugiyama Dblpchxbajhg}; Kenichi Igarashi {Kenichi Igarashi Dblphjxbajhf}; Hiroshi Kano {Hiroshi Kano Dblpjcxcehi}
+A quantitative assessment of IBM's programming productivity techniques | Linda C. Jones {Linda C. Jones Dblpiixbajhe}; David A. Nelson {David A. Nelson Dblpnxdavidanelson}
+The design of program logic | Norman L. Soong {Norman L. Soong Dblpfjxfdif}
+An approach to interactive graphic programming | Pat Velderman {Pat Velderman Dblpbcxbajhe}; Gregory F. Pfister {Gregory F. Pfister Dblpfjxebai}; Pyung June Min {Pyung June Min Dblpbhxbaigf}
+Language extensibility and program design | Ronald D. Hubbard Jr. {Ronald D. Hubbard Jr. Dblpfixbajhe}
+Automatic generation of logic diagrams | James A. Smith {James A. Smith Dblpabxdjbc}; James G. Linders {James G. Linders Dblpaaxedfd}
+Non-gridded graphic input | Roger Rutman {Roger Rutman Dblpiexbajhf}
+LTX - a system for the directed automatic design of LSI circuits | G. Persky {G. Persky Dblpcjxfcgh}; David N. Deutsch {David N. Deutsch Dblpabxcjg}; Daniel G. Schweikert {Daniel G. Schweikert Dblpdgxbafdi}
+A 2-dimensional placement algorithm for the layout of electrical circuits | Daniel G. Schweikert {Daniel G. Schweikert Dblpdgxbafdi}
+PRO - an automatic string placement program for polycell layout | G. Persky {G. Persky Dblpcjxfcgh}
+A "Dogleg" channel router | David N. Deutsch {David N. Deutsch Dblpabxcjg}
+SLIC - Symbolic Layout of Integrated Circuits | Dave Gibson {Dave Gibson Dblphbxbajhf}; Scott Nance {Scott Nance Dblpcjxgbge}
+On the topological aspects of the circuit layout problem | William M. van Cleemput {William M. van Cleemput Dblpcbxfbfh}
+The literature of software engineering: Description and guide | A. R. Pierce {A. R. Pierce Dblpdjxbajhd}
+Automating the design of microprocessor-based real time control systems | Mathew N. Matelan {Mathew N. Matelan Dblpcgxbdfi}
+Specification techniques | Lawrence Robinson {Lawrence Robinson Dblpicxgbci}
+A principle of algorithm design on limited problem domain | Jayadev Misra {Jayadev Misra Dblpmxjayadevmisra}
+Software reliability and design: A survey | Peter Freeman {Peter Freeman Dblpfxpeterfreeman}
+The calculation of the dimensions for an electromagnet with a T armature | Grigore A. Cividjian {Grigore A. Cividjian Dblpdaxbajhd}; Profir Degeratu {Profir Degeratu Dblpdfxbajhd}; Oleg Cernian {Oleg Cernian Dblpafxbajhd}

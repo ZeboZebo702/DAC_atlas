@@ -1,0 +1,44 @@
+# DAC 1971
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+A digital system modeling philosophy and design language | Mehmet Baray {Mehmet Baray Dblpbfxgbj}; Stephen Y. H. Su {Stephen Y. H. Su Dblpaixcgjg}
+The structure and operation of a design language compatible simulator | Mehmet Baray {Mehmet Baray Dblpbfxgbj}; Stephen Y. H. Su {Stephen Y. H. Su Dblpaixcgjg}; Robert L. Carberry {Robert L. Carberry Dblpcexbajia}
+A system modeling language translator | Stephen Y. H. Su {Stephen Y. H. Su Dblpaixcgjg}; Mehmet Baray {Mehmet Baray Dblpbfxgbj}; Robert L. Carberry {Robert L. Carberry Dblpcexbajia}
+A summary of architectural involvement with computers | C. James Olsten {C. James Olsten Dblpjaxbajhj}
+The future of computer applications in the architectural profession | Gifford H. Albright {Gifford H. Albright Dblpagxbajia}
+Some computer-aided approaches to housing | Anthony Schnarsky {Anthony Schnarsky Dblpfcxbajhh}
+A microprogram simulator | Steve J. Young {Steve J. Young Dblpbbxjdbb}
+Race analysis of digital systems without logic simulation | Richard A. Harrison {Richard A. Harrison Dblpeaxbajhh}; Daniel J. Olson {Daniel J. Olson Dblpbaxbajhj}
+IMAGE: An interactive computer system for multi-constrained spatial synthesis | Guy Weinzapfel {Guy Weinzapfel Dblpggxbajhj}; Timothy E. Johnson {Timothy E. Johnson Dblpghxbajhi}; John Perkins {John Perkins Dblphexeedf}
+Revisiting an operational graphic design system | Stephen P. Krosner {Stephen P. Krosner Dblpiaxbajhf}; William H. Sass {William H. Sass Dblphixbajhi}
+ALMS: Automated logic mapping system | Roy L. Russo {Roy L. Russo Dblpiaxfcag}; Peter K. Wolff Sr. {Peter K. Wolff Sr. Dblpfixbjga}
+Partitioning and ordering of logic equations for optimum MOS LSI device layout | Robert P. Larsen {Robert P. Larsen Dblpbhxccfe}; L. Margol {L. Margol Dblpddxbajia}
+Automated placement of multi-terminal components | Taylor Scanlon {Taylor Scanlon Dblpdfxbbfj}
+Wire routing by optimizing channel assignment within large apertures | Akihiro Hashimoto {Akihiro Hashimoto Dblpgfxchgd}; James G. Stevens {James G. Stevens Dblpdgxcjgb}
+An approach to computerized space planning using graph theory | John Grason {John Grason Dblpaexbgda}
+Analyze - Compose - Display computer aided space planning | Franz S. Veit {Franz S. Veit Dblpfhxbajia}
+The automated generation of architectural form | William J. Mitchell {William J. Mitchell Dblpmxwilliamjmitchell}
+GSP: A system for computer assisted space planning | Charles E. Eastman {Charles E. Eastman Dblpcaxbajia}
+RELATE: Relationship layout technique | Richard N. White {Richard N. White Dblpcjxbajia}
+A path analysis approach to the diagnosis of combinational circuits | Sarma R. Vishnubhotla {Sarma R. Vishnubhotla Dblpcixdebe}; Ying Huang Chuang {Ying Huang Chuang Dblpabxbajhh}
+Application of a logic fault analyzer to the manufacture and maintenance of the CONTROL DATA 7600 computer | Lionel C. Bening Jr. {Lionel C. Bening Jr. Dblpcixbajhi}
+An automated method for designing logic circuit diagnostic programs | Masaaki Nagamine {Masaaki Nagamine Dblpgdxbajha}
+CLUSTR: A program for structuring design problems | Murray A. Milne {Murray A. Milne Dblpbgxbajhj}
+The three dimensions of architectural design automation | Harvey N. Lerman {Harvey N. Lerman Dblpjgxbajha}
+A computer simulation approach to elevator system design | Alton J. Penz {Alton J. Penz Dblpajxbajhi}
+Computer-controlled hardware testing: A programmer's view of the test center | Jean W. Sherman {Jean W. Sherman Dblpjexbajhi}
+Fault detection and diagnosis of memory system faults | A. R. Klayton {A. R. Klayton Dblpcbhxaeja}; W. A. Barrett {W. A. Barrett Dblpefxcijh}; A. I. Larky {A. I. Larky Dblpgdxbajhi}
+Minimum test patterns for residue networks | Douglas C. Bossen {Douglas C. Bossen Dblpecxfbd}; Daniel L. Ostapko {Daniel L. Ostapko Dblpccxcbfa}; Arvind M. Patel {Arvind M. Patel Dblpidxbifa}; Martin S. Schmookler {Martin S. Schmookler Dblpacxeahc}
+An information system in architectural practices | C. David Sides Jr. {C. David Sides Jr. Dblpcdxbajia}
+A computerized management control system | James F. Weaver {James F. Weaver Dblpgfxbajhh}; Richard E. Huffman {Richard E. Huffman Dblpijxbajhj}
+Rainbow: An integrated CAD system | Heinz U. Lemke {Heinz U. Lemke Dblpdfxcadc}; Chris J. Cheney {Chris J. Cheney Dblpgdxhbe}; M. Etherton {M. Etherton Dblpccxddjh}; Neil E. Wiseman {Neil E. Wiseman Dblpaixchbh}
+An interactive graphical logic design simulation system | W. B. Barker {W. B. Barker Dblphgxcfb}
+CIBOL - an interactive graphics program used in the design of printed wiring boards and generation of associated artmasters | Timothy J. Kriewall {Timothy J. Kriewall Dblpifxcce}; N. R. Miller {N. R. Miller Dblpgixbajhi}
+OLLS: The On-Line Logical Simulation System | H. Robert Howie {H. Robert Howie Dblpecxbajhi}; Richard M. Tavan {Richard M. Tavan Dblpjgxbajhj}
+Logic Design System | Frederick G. Linnemann {Frederick G. Linnemann Dblpeaxbajia}; Carl E. Minich {Carl E. Minich Dblpcbxbajia}
+NONLISA: Nonlinear network simulation and analysis program | Toru Tsuda {Toru Tsuda Dblpigxbajhh}; Takuhito Kojima {Takuhito Kojima Dblpjcxbajhh}; Shinji Goto {Shinji Goto Dblpbaxbajhi}; Toshihiko Nakamura {Toshihiko Nakamura Dblpehxbajhi}
+Multiply indexed data management | Thomas Beretvas {Thomas Beretvas Dblpcixdicf}
+Mask Shop Information System | Judith G. Brinsfield {Judith G. Brinsfield Dblpfgxbajhe}
+Computer expansion of Boolean expressions | Ying Huang Chuang {Ying Huang Chuang Dblpabxbajhh}; Chin-Chi Kao {Chin-Chi Kao Dblphexbajhh}

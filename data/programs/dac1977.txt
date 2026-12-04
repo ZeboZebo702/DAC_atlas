@@ -1,0 +1,82 @@
+# DAC 1977
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+A minicomputerized automatic layout system for two-layer printed wiring boards | Ikuo Nishioka {Ikuo Nishioka Dblpiixdhcg}; Takuji Kurimoto {Takuji Kurimoto Dblpbixcdjd}; Hisao Nishida {Hisao Nishida Dblpagxbajgj}
+A multi-contouring algorithm | Ivan Dobes {Ivan Dobes Dblpjjxbajhd}
+A rectangle-probe router for multilayer P.C. boards | W. G. Cage {W. G. Cage Dblpgbxbajhe}; Robert J. Smith {Robert J. Smith Dblpcdxjjd}
+Some theoretical aspects of algorithmic routing | Prathima Agrawal {Prathima Agrawal Dblpgfxgabi}; Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}
+Prediction of wiring space requirements for LSI | William R. Heller {William R. Heller Dblpgixeagb}; W. F. Michail {W. F. Michail Dblpafxbajhe}; Wilm E. Donath {Wilm E. Donath Dblpeixfijc}
+Computer/interactive cleanup of non-gridded PWB's after automatic routing | Donald P. Peterson {Donald P. Peterson Dblpcbxbajhf}
+A new look at test generation and verification | Predrag G. Kovijanic {Predrag G. Kovijanic Dblpddxghgj}
+An automated simultaneous probing system for testing complex logic assemblies 'the bed of nails system' | R. H. Somaia {R. H. Somaia Dblpidxbajhf}
+Computer aided test pattern generation for digital processors | Klaus Pfeuffer {Klaus Pfeuffer Dblpabxbajhf}
+Automatic test generation for large digital circuits | Akihiko Yamada {Akihiko Yamada Dblpiaxdbbg}; Nobuo Wakatsuki {Nobuo Wakatsuki Dblpejxbajhc}; Hideo Shibano {Hideo Shibano Dblpdjxeiag}; Osamu Itoh {Osamu Itoh Dblpffxbajhc}; Kyoji Tomita {Kyoji Tomita Dblpddxbajhc}; Shigehiro Funatsu {Shigehiro Funatsu Dblpfjxbdgg}
+Heuristic enhancement of an algorithmic test generator | Richard E. Strebendt {Richard E. Strebendt Dblpeaxbajhg}
+Simulator-oriented fault test generator | Thomas J. Snethen {Thomas J. Snethen Dblpfhxgbhb}
+Tools for map graphics | Patricia Fulton {Patricia Fulton Dblpiexcaih}
+Flight test analysis of missile control systems | Mark Domaszewicz {Mark Domaszewicz Dblpcfxbajhd}
+MIDAS an on-line real time material system | Richard S. Hall {Richard S. Hall Dblpfjxfhcg}
+Using a computer aided graphics system to help design and draft automotive components | Ned L. Brown {Ned L. Brown Dblphjxbajhe}
+Fault modeling in a hierarchical simulator | James J. Strunge {James J. Strunge Dblpdixbajhd}
+Concurrent fault simulation and functional level modeling | Miron Abramovici {Miron Abramovici Dblphgxfdcd}; Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}; K. Kumar {K. Kumar Dblpbdxjha}
+Floss: An approach to automated layout for high-volume designs | Y. Eric Cho {Y. Eric Cho Dblpabxejie}; A. J. Korenjak {A. J. Korenjak Dblpchxfcdb}; David E. Stockton {David E. Stockton Dblpdbxbajhg}
+Analytical power/timing optimization technique for digital system | Albert E. Ruehli {Albert E. Ruehli Dblpjhxcdcd}; Peter K. Wolff Sr. {Peter K. Wolff Sr. Dblpfixbjga}; Gerald Goertzel {Gerald Goertzel Dblpiexgbif}
+An experimental system for power/timing optimization of LSI chips | Barbara J. Agule {Barbara J. Agule Dblpfexbajhg}; Jean Davies Lesser {Jean Davies Lesser Dblpjdxbafj}; Albert E. Ruehli {Albert E. Ruehli Dblpjhxcdcd}; Peter K. Wolff Sr. {Peter K. Wolff Sr. Dblpfixbjga}
+The siemens-avesta-system for computer-aided design of MOS-standard cell circuits | Konrad W. Koller {Konrad W. Koller Dblpdexbajhd}; Ulrich Lauther {Ulrich Lauther Dblpbgxeged}
+Automatic ECL LSI design | Nigel R. Crocker {Nigel R. Crocker Dblpfgxbajha}; R. W. McGuffin {R. W. McGuffin Dblphhxbgjh}; A. Micklethwaite {A. Micklethwaite Dblpfdxbajhe}
+A production PCB layout system on a minicomputer | K. Bedard {K. Bedard Dblpibxbajhd}; Serge Fournier {Serge Fournier Dblpeixdiad}; B. Shastry {B. Shastry Dblpdjxbajhe}; U. Stockburger {U. Stockburger Dblphfxbajhf}
+DOCIL: An automatic system for printed circuit board (PCB) designing. A board description language and an algorithm to connect a set of points | Teresa de Pedro {Teresa de Pedro Dblpjixefdi}; Ricardo García {Ricardo García Dblpcaxbebe}
+A human engineered PCB design system | Andrew J. Matthews {Andrew J. Matthews Dblpgaxbajhc}
+A concept for the editing of hardware resulting in an automatic hardware-editor | Franz J. Rammig {Franz J. Rammig Dblprxfranzjoseframmig}
+Simulation of large communications networks using SPIN | I. L. Morris {I. L. Morris Dblpcdxbajhd}; J. McNulty {J. McNulty Dblpdexbajhg}; R. Gee {R. Gee Dblpgexbajhf}
+Logic design automation of diagnosable MOS combinational logic networks | Yacoub M. El-Ziq {Yacoub M. El-Ziq Dblpdgxbfce}; Stephen Y. H. Su {Stephen Y. H. Su Dblpaixcgjg}
+Practical experiences from signal probability simulation of digital designs | Bengt Magnhagen {Bengt Magnhagen Dblphgxbajhd}
+Detection of static and dynamic hazards in logic nets | Ajoy K. Bose {Ajoy K. Bose Dblpdixghh}; Stephen A. Szygenda {Stephen A. Szygenda Dblpjhxbdcc}
+Simulation techniques for microprocessors | James R. Armstrong {James R. Armstrong Dblpjaxgcch}; Garry W. Woodruff {Garry W. Woodruff Dblpfixbajhc}
+An efficient method of fault simulation for digital circuits modeled from boolean gates and memories | Donald M. Schuler {Donald M. Schuler Dblpfgxbajhb}; Roger K. Cleghorn {Roger K. Cleghorn Dblpjixbajhf}
+Uncertainty and optimization in the design of building subsystems | Elliott E. Dudnik {Elliott E. Dudnik Dblpdhxbajhg}
+Symbols, graphics and architectural education: The pagan experience | Michael Kennedy {Michael Kennedy Dblpfjxgdeayb}
+An affordable approach to an architectural computer system | Donald E. Bergeson {Donald E. Bergeson Dblpebxbajhf}; Robert Babbin {Robert Babbin Dblpaexbajhd}
+Evolution of a spatial allocation system: Allocate | Barry Jackson {Barry Jackson Dblpjexjbdc}
+THE SITE MACHINE Computer-aided instruction in architectural education | Edward F. Smith {Edward F. Smith Dblpejxbajhg}
+Computer aided design in North American Schools of Architecture | Robert Simpson Frew {Robert Simpson Frew Dblpcgxbajha}
+Computer-aided design and practice in city college school of architecture | Gordon A. Gebert {Gordon A. Gebert Dblpaixbajhf}
+Computer-aided architectural design | Eric Teicholz {Eric Teicholz Dblpdixbajhf}
+Department of architecture university of illinois | Kenneth E. Tanaka {Kenneth E. Tanaka Dblpbfxbajhe}; Donald E. Berseson {Donald E. Berseson Dblpeexbajhf}
+Computer aided design college of architecture University of Kentucky | Michael Kennedy {Michael Kennedy Dblpfjxgdeayb}
+A second chance at automation as a design tool | Robert J. Hogan {Robert J. Hogan Dblpdhxbajhf}
+Yale school of architecture | Robert Simpson Frew {Robert Simpson Frew Dblpcgxbajha}
+A class of min-cut placement algorithms | Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}
+The chip layout problem: A placement procedure for lsi | K. H. Khokhani {K. H. Khokhani Dblpijxbajgj}; Arvind M. Patel {Arvind M. Patel Dblpidxbifa}
+The chip layout problem: An automatic wiring procedure | K. A. Chen {K. A. Chen Dblpcdxbajhe}; Michael Feuer {Michael Feuer Dblpjcxfcja}; K. H. Khokhani {K. H. Khokhani Dblpijxbajgj}; Ning Nan {Ning Nan Dblpccxghdj}; S. Schmidt {S. Schmidt Dblpbixjja}
+Fast algorithms for LSI artwork analysis | Henry S. Baird {Henry S. Baird Dblpjaxdgf}
+A comprehensive approach to a connectivity audit, or a fruitful comparison of apples and oranges | R. M. Allgair {R. M. Allgair Dblpbcxbajhd}; D. S. Evans {D. S. Evans Dblpfexbajhf}
+A layout checking system for large scale integrated circuits | Kenji Yoshida {Kenji Yoshida Dblpcbxdfe}; Takashi Mitsuhashi {Takashi Mitsuhashi Dblpihxdhgh}; Yasuo Nakada {Yasuo Nakada Dblpfixbajhg}; Toshiaki Chiba {Toshiaki Chiba Dblpiexbajha}; Kiyoshi Ogita {Kiyoshi Ogita Dblpbbxbajhg}; Shinji Nakatsuka {Shinji Nakatsuka Dblpdexbajhe}
+The open shop interactive mask design operation at harris semiconductor | Justin E. Harlow III {Justin E. Harlow III Dblphdxggaj}
+Automatic optical design with accos v program | Max Amon {Max Amon Dblpchxbajhd}
+A design automation system for printed circuit board assemblies | A. Bobas {A. Bobas Dblpdbxbajhf}; J. Valihora {J. Valihora Dblpdcxbajhg}
+Computer designed multilayer hybrid substrate using thick film technology | Chester W. Waldvogel {Chester W. Waldvogel Dblpdfxbajhf}
+Design verification of large scientific computers | Howard E. Krohn {Howard E. Krohn Dblpjexbajgi}
+A Design Verification and Logic Validation System | William A. Noon {William A. Noon Dblpjfxgjcc}
+Designing with LCD: language for computer design | Carlo J. Evangelisti {Carlo J. Evangelisti Dblphhxcche}; Gerald Goertzel {Gerald Goertzel Dblpiexgbif}; Hillel Ofek {Hillel Ofek Dblpbjxghfh}
+An hierarchical language for the structural description of digital systems | William M. van Cleemput {William M. van Cleemput Dblpcbxfbfh}
+Cost effective layout digitizing and mask pen plotting of custom microelectronic devices | Robert P. Larsen {Robert P. Larsen Dblpbhxccfe}
+Automating analog circuit diagrams using a list processing language | Richard C. Jaffe {Richard C. Jaffe Dblpgcxbajhe}; Joseph P. Young {Joseph P. Young Dblpdexbajhc}
+CASS: Computer aided schematic system | Hedayat Markus Bayegan {Hedayat Markus Bayegan Dblpjcxbajhe}
+Manipulation of design data | Carol A. Linden {Carol A. Linden Dblpbexbajhf}
+Measuring designer performance to verify design automation systems | Donald E. Thomas {Donald E. Thomas Dblptxdonaldethomas}; Daniel P. Siewiorek {Daniel P. Siewiorek Dblpfaxiec}
+A design automation system for telephone electronic switching system | Frank E. Swiatek {Frank E. Swiatek Dblpbexbajgj}
+SWESS - the middle system of a design automation network | Denis K. Carley {Denis K. Carley Dblpefxbajhe}
+SPIDER - a Computer Aided Manufacturing Network | Michael E. Walsh {Michael E. Walsh Dblpcgxbajhe}
+PIRAMED project an integrated CAD/CAM system development | R. W. Srch {R. W. Srch Dblpfdxbajhc}
+CDL - A tool for concurrent hardware and software development | J. Robert Heath {J. Robert Heath Dblpeixdfji}; Bill D. Carroll {Bill D. Carroll Dblpjcxbajgi}; Terry T. Cwik {Terry T. Cwik Dblpjdxbajhc}
+Thick film substrate (Micropackage) design utilizing interactive Computer Aided Design systems | Freddie M. Christley {Freddie M. Christley Dblpdhxbajhe}
+Introduction to an LSI test system | M. Correia {M. Correia Dblphjxbajhc}; F. B. Petrini {F. B. Petrini Dblphexbajhd}
+A logic design structure for LSI testability | Edward B. Eichelberger {Edward B. Eichelberger Dblpbbxghhf}; Thomas W. Williams {Thomas W. Williams Dblpbbxecge}
+Automatic checking of logic design structures For compliance with testability ground rules | Humbert C. Godoy {Humbert C. Godoy Dblpgfxbajhe}; G. B. Franklin {G. B. Franklin Dblpghxbajhd}; Peter S. Bottorff {Peter S. Bottorff Dblpjhxfbhi}
+Test generation for large logic networks | Peter S. Bottorff {Peter S. Bottorff Dblpjhxfbhi}; Richard E. France {Richard E. France Dblpccxbajhg}; N. H. Garges {N. H. Garges Dblpghxbajhf}; E. J. Orosz {E. J. Orosz Dblpfexbajhe}
+Delay test generation | E. R. Hsieh {E. R. Hsieh Dblpedcxhbaa}; Robert A. Rasmussen {Robert A. Rasmussen Dblpcgxbfci}; L. J. Vidunas {L. J. Vidunas Dblpaixbajhc}; W. T. Davis {W. T. Davis Dblpgbxbajhd}
+Delay test simulation | Thomas M. Storey {Thomas M. Storey Dblpegxeegj}; J. W. Barry {J. W. Barry Dblpahxbajhf}
+Software engineering techniques in design automation - a tutorial | Robert J. Smith {Robert J. Smith Dblpcdxjjd}

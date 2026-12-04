@@ -1,0 +1,35 @@
+# DAC 1969
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+A solution to line-routing problems on the continuous plane | David W. Hightower {David W. Hightower Dblpghxcefg}
+Cellular wiring and the cellular modeling technique | Robert B. Hitchcock Sr. {Robert B. Hitchcock Sr. Dblpiexcjcc}
+Man-machine interaction in the design of rotating electrical machines | Bernard J. Bennington {Bernard J. Bennington Dblpfgxfbgc}
+Automation of re-entry vehicles' preliminary design | John M. Jeglic {John M. Jeglic Dblpebxbajic}; Roy F. Sewall {Roy F. Sewall Dblpigxbajic}; C. David Magrath {C. David Magrath Dblpejxbajic}
+The autopunch system or design automation comes to the sheet metal shop | Walter J. Samek {Walter J. Samek Dblpfdxbajib}
+Mos LSI computer aided design system | D. R. Lewallen {D. R. Lewallen Dblpgixbajia}
+Accurate simulation of high speed computer logic | Lionel C. Bening Jr. {Lionel C. Bening Jr. Dblpcixbajhi}
+Digital control simulation system | H. Rex Hartson {H. Rex Hartson Dblpcbxhji}
+An updated multilayer printed wiring C-A-D capability | Gerald L. Ginsberg {Gerald L. Ginsberg Dblpihxbajic}; Calvin R. Maurer Jr. {Calvin R. Maurer Jr. Dblpmxcalvinrmaurer}; E. H. Whitley {E. H. Whitley Dblpbixbajic}
+A discipline for generating practical optimal structural designs | R. T. Douty {R. T. Douty Dblpbexbajic}; Jyh Wen Chai {Jyh Wen Chai Dblpadxhgej}
+A network-variational basis for generalized computer representation of multifreedom, constrained, mechanical systems | Milton A. Chace {Milton A. Chace Dblpdcxbajhh}
+Automated design of open web steel joists | Albert D. M. Lewis {Albert D. M. Lewis Dblpgixbajhh}
+Trw's extended sceptre software-dc program (TESS-DC) a non-linear worst case program | B. A. Haas {B. A. Haas Dblpegxbajib}
+Laplace transform computer program | Robert H. Soli {Robert H. Soli Dblpdixbajic}
+Interactive trajectory analysis: the graphic rocket system | Barry W. Boehm {Barry W. Boehm Dblpbxbarrywboehm}; Vivian R. Lamb {Vivian R. Lamb Dblpafxbajib}; R. L. Mobley {R. L. Mobley Dblpcexbajib}; John E. Rieber {John E. Rieber Dblpeaxdgcg}
+POGO: Programmer-oriented graphics operation | John E. Rieber {John E. Rieber Dblpeaxdgcg}; Barry W. Boehm {Barry W. Boehm Dblpbxbarrywboehm}; Vivian R. Lamb {Vivian R. Lamb Dblpafxbajib}; R. L. Mobley {R. L. Mobley Dblpcexbajib}
+A justification of, and an improvement on, a useful rule for predicting circuit-to-pin ratios | Charles E. Radke {Charles E. Radke Dblpabxbdjc}
+WICOP a wire integration computer program | L. Garcia {L. Garcia Dblpgcxgfja}
+A computer aided interconnection system | Richard W. Wilson {Richard W. Wilson Dblpgjxbajic}
+Aw expanded logic equation list for checkout | Jock A. Rader {Jock A. Rader Dblpebxbicb}; D. A. Isaak {D. A. Isaak Dblpijxbajia}
+Simulation of urban growth as a function of accessibility | Donald T. Fairburn {Donald T. Fairburn Dblpjgxbajia}
+Misuse and limitations of simulation as a business research technique: Some comments | Aharon G. Beged Dov {Aharon G. Beged Dov Dblphdxbajib}
+Evolution of the design of a high volume automatic car merge | K. Chung {K. Chung Dblphhxgag}; J. E. Evans {J. E. Evans Dblpdhxbajic}; D. R. Hobaugh {D. R. Hobaugh Dblpgaxfafb}
+A simulation model for evaluating the effectiveness of various stock market strategies | Patrick D. Krolak {Patrick D. Krolak Dblpijxceib}; Robert E. Berquist {Robert E. Berquist Dblpchxdjad}; R. Conn {R. Conn Dblpcefxdejc}; H. Gilliland {H. Gilliland Dblpiixbajic}
+Computer-aided logic design on the TX-2 computer | Gary D. Hornbuckle {Gary D. Hornbuckle Dblpicxdjfd}; Elaine L. Thomas {Elaine L. Thomas Dblphcxbajic}; Richard N. Spann {Richard N. Spann Dblpdfxbajib}; R. J. Diephuis {R. J. Diephuis Dblpdgxbajic}
+A user looks at da - yesterday, today, tomorrow | A. E. Fitch {A. E. Fitch Dblpadxbajha}
+A discussion of CDLI, a computer description language and associated design aid systems | Chitoor V. Srinivasan {Chitoor V. Srinivasan Dblpedxeihg}
+A low cost plotting system for generating electrical/electronic drawings | Charles D. Martin {Charles D. Martin Dblpjjxbajib}
+Time-shared computer aided design with the digital plotters | Robert J. Cowan {Robert J. Cowan Dblpihxbajib}
+GLAD - a systems approach to artwork generation | C. M. Oualline {C. M. Oualline Dblpagxbajib}; Linda Fay Henley Mccalla {Linda Fay Henley Mccalla Dblphbxbajic}; P. Englebretson {P. Englebretson Dblpgaxbajib}; Steven P. Rhodes {Steven P. Rhodes Dblpgfxeaja}

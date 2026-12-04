@@ -1,0 +1,100 @@
+# DAC 1980
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+# dblp lists this paper twice, kept once: A hierarchical approach for layout versus circuit consistency check
+Chairman's introduction | Edwin B. Hassler Jr. {Edwin B. Hassler Jr. Dblpiaxbajha}
+Keynote speaker | Jerrier A. Haddad {Jerrier A. Haddad Dblpghxbajgi}
+The evolution of design automation to meet the challanges of VLSI | Lawrence M. Rosenberg {Lawrence M. Rosenberg Dblpicxbajgh}
+A generalized channel router | David W. Hightower {David W. Hightower Dblpghxcefg}; Robert L. Boyd {Robert L. Boyd Dblpbbxbajhb}
+A "grid-free" channel router | Koji Sato {Koji Sato Dblpchxgjcg}; Hiroyoshi Shimoyama {Hiroyoshi Shimoyama Dblpbixbajgj}; Takao Nagai {Takao Nagai Dblpjhxbajgh}; Masaru Ozaki {Masaru Ozaki Dblpfgxbacj}; Toshihiko Yahara {Toshihiko Yahara Dblpbdxfbcb}
+An over-the-cell router | David N. Deutsch {David N. Deutsch Dblpabxcjg}; Paul Glick {Paul Glick Dblpggxbajha}
+Design automation at a large architect-engineer | E. F. Chelotti {E. F. Chelotti Dblpcgxbajgi}; D. P. Bossie {D. P. Bossie Dblpdexbajgj}
+System facilities for CAD databases | Charles M. Eastman {Charles M. Eastman Dblpexcharlesmeastman}
+Weaknesses of commercial data base management systems in engineering applications | Thomas Sidle {Thomas Sidle Dblpecxegci}
+A new test pattern generation system | Yacoub M. El-Ziq {Yacoub M. El-Ziq Dblpdgxbfce}
+Fault diagnosis based on effect-cause analysis: An introduction | Miron Abramovici {Miron Abramovici Dblphgxfdcd}; Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}
+Test generation costs analysis and projections | Prabhakar Goel {Prabhakar Goel Dblpaixfiie}
+Issues in IC implementation of high level, abstract designs | Jin H. Kim {Jin H. Kim Dblpcexbajh}; Daniel P. Siewiorek {Daniel P. Siewiorek Dblpfaxiec}
+A layout system for the random logic portion of MOS LSI | Isao Shirakawa {Isao Shirakawa Dblpfixhaad}; Noboru Okuda {Noboru Okuda Dblpdgxfajf}; Takashi Harada {Takashi Harada Dblpfexgjde}; Sadahiro Tani {Sadahiro Tani Dblpiexdjba}; Hiroshi Ozaki {Hiroshi Ozaki Dblpccxccaj}
+Automation of design for uncommitted logic array | Frank R. Ramsay {Frank R. Ramsay Dblpihxbajgj}
+The standard transistor array (STAR): Part I A two-layer metal semicustom design system | John M. Gould {John M. Gould Dblpffxbajhb}; Teddy M. Edge {Teddy M. Edge Dblpjbxbajgh}
+Inter-active graphic methods for automating mechanical engineering design and analyses | Jacob M. Miller {Jacob M. Miller Dblpbcxbajgi}
+Computer-aided assignment of manufacturing tolerances | Arvind M. Patel {Arvind M. Patel Dblpidxbifa}
+Automation of sheet metal design and manufacturing | David W. Currier {David W. Currier Dblphhxbajgi}
+Verification of timing constraints on large digital systems | Thomas M. McWilliams {Thomas M. McWilliams Dblpifxbid}
+The SLIDE simulator: A facility for the design and analysis of computer interconnections | Arthur H. Altman {Arthur H. Altman Dblpgcxbajhb}; Alice C. Parker {Alice C. Parker Dblpffxedea}
+Developments in verification of design correctness (A Tutorial) | Wendell E. Cory {Wendell E. Cory Dblpeixbajha}; William M. van Cleemput {William M. van Cleemput Dblpcbxfbfh}
+A survey of space allocation algorithms in use in architectural design in the past twenty years | Robert Simpson Frew {Robert Simpson Frew Dblpcgxbajha}
+Digital test generation and design for testability | John Grason {John Grason Dblpaexbgda}; Andrew W. Nagle {Andrew W. Nagle Dblpaixgdeb}
+SCOAP: Sandia controllability/observability analysis program | Lawrence H. Goldstein {Lawrence H. Goldstein Dblpcaxbajgi}; Evelyn L. Thigpen {Evelyn L. Thigpen Dblpgjxbajha}
+The design and implementation of fault insertion capabilities for ISPS | J. Duane Northcutt {J. Duane Northcutt Dblpgdxggdc}
+An accurate functional level concurrent fault simulator | Manuel A. d'Abreu {Manuel A. d'Abreu Dblpdhxefad}; Edward W. Thompson {Edward W. Thompson Dblpdjxbccc}
+An integrated CAD system for architecture | B. T. David {B. T. David Dblphbxfcif}
+A prestructuring model for system arrangement problems | Keiichi Sato {Keiichi Sato Dblpaexbce}; Charles L. Owen {Charles L. Owen Dblpjgxbajgi}
+A data structure for interactive placement of rectangular objects | V. Jayakumar {V. Jayakumar Dblpcgxbhg}
+A line-expansion algorithm for the general routing problem with a guaranteed solution | Walter Heyns {Walter Heyns Dblpefxeddj}; Willy Sansen {Willy M. C. Sansen Dblpiixbcaa}; Herman Beke {Herman Beke Dblpbexcaci}
+A fast maze router with iterative use of variable search space restriction | Fumiya Tada {Fumiya Tada Dblpecxdcaj}; Kiyoshi Yoshimura {Kiyoshi Yoshimura Dblpadxbajgi}; Takashi Kagata {Takashi Kagata Dblpdcxbajgj}; Takeyoshi Shirakawa {Takeyoshi Shirakawa Dblpjdxbajgi}
+An implementation of a saturated zone multi-layer printed circuit board router | Michael J. Lorenzetti {Michael J. Lorenzetti Dblpaexbafdi}; Robert J. Smith {Robert J. Smith Dblpcdxjjd}
+Design integrity and immunity checking: A new look at layout verification and design rule checking | Edward J. McGrath {Edward J. McGrath Dblpaexbajhc}; Telle Whitney {Telle Whitney Dblpagxebec}
+A hierarchical approach for layout versus circuit consistency check | Shiu-Ping Chao {Shiu-Ping Chao Dblpahxbajgi}; Yen-Son Huang {Yen-Son Huang Dblpabxbajhb}; Lap Man Yam {Lap Man Yam Dblpacxbajhc}
+An integrated mask artwork analysis system | Takashi Mitsuhashi {Takashi Mitsuhashi Dblpihxdhgh}; Toshiaki Chiba {Toshiaki Chiba Dblpiexbajha}; Makoto Takashima {Makoto Takashima Dblpfexbhcd}; Kenji Yoshida {Kenji Yoshida Dblpcbxdfe}
+An IC design station needs a high performance color graphic display | Neil Weste {Neil Weste Dblpcaxgead}; Bryan D. Ackland {Bryan D. Ackland Dblpbaxbfah}
+SIDS (A Symbolic Interactive Design System) | Dave Clary {Dave Clary Dblpibxbajhb}; Robert Kirk {Robert Kirk Dblpabxjgie}; Steve Sapiro {Steve Sapiro Dblphfxgfac}
+Interactive wiring system | Frank D. Skinner {Frank D. Skinner Dblpehxbajgi}
+Optimization of the influence of problem modifications on given microprogrammed controllers | Günter Biehl {Günter Biehl Dblpbexecai}; Werner Grass {Werner Grass Dblpjbxddgh}; P. S. Hall {P. S. Hall Dblpdexbajha}
+Alex: A conversational, hierarchical logic design system | Keith A. Duke {Keith A. Duke Dblpbhxgagj}; Klim Maling {Klim Maling Dblpcjxbajhb}
+Verifying deep logic hierarchies with ALEX | George M. Koppelman {George M. Koppelman Dblphhxbeie}; Klim Maling {Klim Maling Dblpcjxbajhb}
+@panel Design automation and VLSI in the 80's (Panel Discussion) | Carl R. McCaw {Carl R. McCaw Dblphhxbajha}
+A contemporary perspective on design automation and VLSI in the 80's (Position Statement) | Jonathan Allen {Jonathan Allen Dblpedxdc}
+Design automation trends for VLSI in the 1980s (Position Statement) | Charles W. Gwyn {Charles W. Gwyn Dblpgaxchjb}
+Design automation and VLSI in the 80's (Position Statement) | R. M. Jacobs {R. M. Jacobs Dblpcaxbajgj}
+Design tools for VLSI (Position Statement) | Benjamin Lee {Benjamin Lee Dblpgbxbbeg}
+The VLSI design challenge of the 80's (Position Statement) | A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}
+VLSI - a challenge for system designers (Position Statement) | Martin B. Roberts {Martin B. Roberts Dblpfaxbajha}
+Desisn automation and VLSI in the 80's (Position Statement) | Steve Sapiro {Steve Sapiro Dblphfxgfac}
+The management of engineering changes using the PRIMUS system | Felix P. Mallmann {Felix P. Mallmann Dblpedxbajhb}
+An interactive test data system for LSI production testing | H. D. Schnurmann {H. D. Schnurmann Dblpdixbajgj}; R. M. Peters {R. M. Peters Dblphixbajgh}
+A tool to support design automation in batch manufacturing | Gregory L. Smith {Gregory L. Smith Dblpefxghbi}; Sharon A. Stephens {Sharon A. Stephens Dblpiaxfgdd}; Leonard L. Tripp {Leonard L. Tripp Dblpfhxeibg}; Wayne L. Warren {Wayne L. Warren Dblpeexbajgi}
+High-speed concurrent fault simulation with vectors and scalars | Ernst G. Ulrich {Ernst G. Ulrich Dblpjbxecgf}; D. Lacy {D. Lacy Dblpdaxbajgj}; N. Phillips {N. Phillips Dblpcbxfhac}; J. Tellier {J. Tellier Dblpidxbajhb}; M. Kearney {M. Kearney Dblpehxbajgj}; T. Elkind {T. Elkind Dblpcaxbajhb}; R. Beaven {R. Beaven Dblpbdxbajgj}
+An optimized ATPG | Samiha Mourad {Samiha Mourad Dblpicxedbh}
+Methods for generalized deductive fault simulation | Norbert Giambiasi {Norbert Giambiasi Dblpafxibb}; A. Miara {A. Miara Dblpfgxbajgi}; D. Muriach {D. Muriach Dblpcixbajha}
+The incorporation of functional level element routines into an existing digital simulation system | Edward W. Thompson {Edward W. Thompson Dblpdjxbccc}; Patrick G. Karger {Patrick G. Karger Dblpggxdhci}; W. R. Read Jr. {W. R. Read Jr. Dblpccxbajha}; Don Ross {Don Ross Dblpgfxjbci}; John Smith {John Smith Dblpjgxdeib}; Richard von Blucher {Richard von Blucher Dblpgdxbajgj}
+The complexity of design automation problems | Sartaj Sahni {Sartaj Sahni Dblpsxsartajsahni}; Atul Bhatt {Atul Bhatt Dblphdxbajgi}
+Complexity theory and design automation | Wilm E. Donath {Wilm E. Donath Dblpeixfijc}
+Design process analysis: A measurement and analysis technique | Kenneth D. Yates {Kenneth D. Yates Dblpedxbajgi}
+The electronics engineer's design station | D. E. Bering {D. E. Bering Dblphexbajgh}
+An Interactive Graphics System for custom design | P. Carmody {P. Carmody Dblpedxbajgj}; A. M. Barone {A. M. Barone Dblpecxjai}; J. K. Morrell {J. K. Morrell Dblpdixfcfe}; A. Weiner {A. Weiner Dblpfcxbajhb}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}
+Technical documentation by "MAGIC" (Machine Aided Graphics for Illustration and Composition | John B. Macdonald {John B. Macdonald Dblpdjxhhfg}; Mary K. Podlecki {Mary K. Podlecki Dblpfgxbajgh}; Milt J. Pappas {Milt J. Pappas Dblpicxbajgj}
+The use of graphics processors for circuit design simulation at GTE AE Labs | Joe Dyer {Joe Dyer Dblpgdxjcff}; Arijit Laha {Arijit Laha Dblpeexfbb}; Ernest J. Moran {Ernest J. Moran Dblpgcxghcf}; William D. Smart {William D. Smart Dblpfexbded}
+The Standard Transistor Array (star) (Part II automatic cell placement techniques) | Glenn W. Cox {Glenn W. Cox Dblpgbxebja}; Bill D. Carroll {Bill D. Carroll Dblpjcxbajgi}
+Efficient placement and routing techniques for master slice LSI | Hiroshi Shiraishi {Hiroshi Shiraishi Dblpihxcdee}; Fumiyasu Hirose {Fumiyasu Hirose Dblpfaxhaee}
+Comet - a fast component placer | Valerie K. Smith {Valerie K. Smith Dblpggxbajhb}; Robert J. Smith {Robert J. Smith Dblpcdxjjd}; Phil A. Preston {Phil A. Preston Dblpifxbajgh}
+Gate assignment and pack placement: Two approaches compared | Frank Luebbert {Frank Luebbert Dblpdcxbajha}; Mike Ulrey {Mike Ulrey Dblpiexbajhb}
+Algebraic analysis of nondeterministic behavior | Sany M. Leinwand {Sany M. Leinwand Dblpigxghie}; T. Lamdan {T. Lamdan Dblpdixdadf}
+Detecting bridging and stuck-at faults at input and output pins of standard digital components | Mark G. Karpovsky {Mark G. Karpovsky Dblpgcxbeed}; Stephen Y. H. Su {Stephen Y. H. Su Dblpaixcgjg}
+Automatic design with dependence graphs | Albert E. Casavant {Albert E. Casavant Dblpddxcdde}; Daniel D. Gajski {Daniel Gajski Dblpgxdanieldgajski}; David J. Kuck {David J. Kuck Dblpfjxbigh}
+@panel The real world of design automation - part III or The user's viewpoint chairman's introduction (Panel Discussion) | Paul Losleben {Paul Losleben Dblpcexdbgc}
+A CAD user's perspective what gets done right wrong and not at all (Position Paper) | R. A. Armstrong {R. A. Armstrong Dblpbhxbajha}
+Will your bridge stand the load? (Position Paper) | A. E. Fitch {A. E. Fitch Dblpadxbajha}
+Observations of a CAD user (Position Paper) | D. J. Garvin {D. J. Garvin Dblpabxbajgi}
+An automatic routing system for high density multilayer printed wiring boards | Ikuo Nishioka {Ikuo Nishioka Dblpiixdhcg}; Takuji Kurimoto {Takuji Kurimoto Dblpbixcdjd}; Hisao Nishida {Hisao Nishida Dblpagxbajgj}; Seiji Yamamoto {Seiji Yamamoto Dblpfcxgdde}; Toru Chiba {Toru Chiba Dblpdixeea}; Toshiaki Nagakawa {Toshiaki Nagakawa Dblphaxbajgi}; Takatsugu Fujioka {Takatsugu Fujioka Dblphfxbajgj}; Masashi Uchino {Masashi Uchino Dblpidxbajgi}
+The interchange algorithms for circuit placement problems | L. C. Cote {L. C. Cote Dblphgxeabh}; Arvind M. Patel {Arvind M. Patel Dblpidxbifa}
+The genealogical approach to the layout problem | Antoni A. Szepieniec {Antoni A. Szepieniec Dblphixciei}; Ralph H. J. M. Otten {Ralph H. J. M. Otten Dblpabxbfej}
+A new look at logic synthesis | John A. Darringer {John A. Darringer Dblpfaxfbhh}; William H. Joyner Jr. {William H. Joyner Jr. Dblpeexghcj}
+Combinational logic synthesis from an HDL description | Sajjan G. Shiva {Sajjan G. Shiva Dblpbfxbaif}
+Practical automated design of LSI for large computers | J. Philip Singleton {J. Philip Singleton Dblpaixbajgi}; Nigel R. Crocker {Nigel R. Crocker Dblpfgxbajha}
+Table lookup techniques for fast and flexible digital logic simulation | Ernst G. Ulrich {Ernst G. Ulrich Dblpjbxecgf}
+Justification and financial analysis for CAD | R. E. Powell {R. E. Powell Dblpgixbajhb}
+A prototyping and simulation approach to interactive computer system design | Paul R. Hanau {Paul R. Hanau Dblpefxbajgi}; David R. Lenorovitz {David R. Lenorovitz Dblpahxbajha}
+Selecting and successfully implementing a turnkey computer graphics system | Frank W. Bliss {Frank W. Bliss Dblpiixbajhj}; George M. Hyman {George M. Hyman Dblpfcxbajgj}
+A hierarchical bit-map format for the representation of IC mask data | James A. Wilmore {James A. Wilmore Dblpjexbajgh}
+Cell map representation for hierarchical layout | Jirí Soukup {Jirí Soukup Dblpigxefbc}; J. Royle {J. Royle Dblpcjxehbj}
+SLIM-the translation of symbolic layouts into mask data | Alfred E. Dunlop {Alfred E. Dunlop Dblpecxjef}
+A data structure for gridless routing | Ulrich Lauther {Ulrich Lauther Dblpbgxeged}
+A multiple delay simulator for MOS LSI circuits | Hao N. Nham {Hao N. Nham Dblpiexefdc}; Ajoy K. Bose {Ajoy K. Bose Dblpdixghh}
+A mixed-mode simulator | Vishwani D. Agrawal {Vishwani D. Agrawal Dblpfjxcief}; Ajoy K. Bose {Ajoy K. Bose Dblpdixghh}; Patrick Kozak {Patrick Kozak Dblpbbxjaai}; Hao N. Nham {Hao N. Nham Dblpiexefdc}; Ernesto Pacas-Skewes {Ernesto Pacas-Skewes Dblpeaxibe}
+MIXS: A mixed level simulator for large digital system logic verification | Tohru Sasaki {Tohru Sasaki Dblpagxggje}; Akihiko Yamada {Akihiko Yamada Dblpiaxdbbg}; Shunichi Kato {Shunichi Kato Dblpajxdijh}; Terufumi Nakazawa {Terufumi Nakazawa Dblpbixbajha}; Kyoji Tomita {Kyoji Tomita Dblpddxbajhc}; Nobuyoshi Nomizu {Nobuyoshi Nomizu Dblphjxgdfd}
+Functional level simulation at Raytheon | Dan C. Nash {Dan C. Nash Dblpgaxbajgi}; Keith Russell {Keith Russell Dblphfxbajha}; Paul Silverman {Paul Silverman Dblpchxbajhb}; Mary Thiel {Mary Thiel Dblpiixbajgj}
+Position statement - CAD for VLSI | Sam Bala Daram {Sam Bala Daram Dblpdfxbajgi}

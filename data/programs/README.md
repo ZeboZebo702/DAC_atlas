@@ -1,9 +1,9 @@
 # Programme files
 
 One text file per conference, `dac<year>.txt`. DAC has hundreds of papers a year, so these
-files are not copied by hand: `tools/import_crossref.py` writes them from Crossref
-(https://www.crossref.org), where the publishers list every paper of the proceedings with its
-authors. The file is named in `data/workshops.yaml` (field `program`).
+files are not copied by hand: `tools/import_dblp.py` writes them from dblp
+(https://dblp.org/db/conf/dac/), which lists every paper of the proceedings with its authors.
+The file is named in `data/workshops.yaml` (field `program`).
 
 ## Format
 
@@ -39,10 +39,10 @@ Characterization of Feasible Retimings | Philip Chong; Robert K. Brayton
 - Each file says where it was copied from and when (`# source:` line).
 - Known gaps are written at the top of the file with the word `GAP`.
 
-## DAC: namesakes with different ORCIDs
+## DAC: people carry their dblp id
 
-When one name belongs to two or more ORCIDs (for example "Wei Zhang"), every paper that carries an
-ORCID writes the person as `Name {Name Orcid<letters>}`, for example
-`Wei Zhang {Wei Zhang Orcidaaaaaaaadcgbfcgaj}`. The page shows "Wei Zhang"; the part in braces is
-the ORCID written in letters (digits 0-9 -> a-j, "X" -> x, "-" -> y). So these namesakes stay
-different circles.
+In the DAC files every person is written `Name {Name Dblp<letters>}`, for example
+`Gang Li {Gang Li Dblpgcxccffyfb}`. The page shows "Gang Li"; the part in braces is the
+dblp person id written in letters (digits 0-9 -> a-j, "/" -> x, "-" -> y). So two people
+with one name (dblp: "Gang Li 0015", "Gang Li 0001") stay two circles, and one person whose
+name is printed in two ways stays one circle.

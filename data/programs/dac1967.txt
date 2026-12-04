@@ -1,0 +1,29 @@
+# DAC 1967
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+A graphics aided drafting system (GRAD) | C. Alaimo {C. Alaimo Dblpggxbajie}
+Designing application versatility into a software package for numerically controlled drafting machines | A. R. Barkocy {A. R. Barkocy Dblpfixbajif}
+A general purpose design automation file system | Thomas Beretvas {Thomas Beretvas Dblpcixdicf}; C. H. Liu {C. H. Liu Dblpbcxchij}; Lee R. Taylor {Lee R. Taylor Dblpeaxceea}
+Computer methods of network analysis | Franklin H. Branin Jr. {Franklin H. Branin Jr. Dblpgbxcdhf}
+Design and analysis of electronic circuits | E. L. Calvin {E. L. Calvin Dblpbdxbajig}; L. C. Casady {L. C. Casady Dblpdbxbajie}; J. R. Edenhofer {J. R. Edenhofer Dblpjbxbajif}; R. S. Miles {R. S. Miles Dblpbaxbajie}
+Computer aided design projects | H. Coin {H. Coin Dblpjfxbajie}; M. U. Ayres {M. U. Ayres Dblpbixhhff}
+Graphic applications to aerospace structural design problems | A. L. Eshleman {A. L. Eshleman Dblpifxbajie}; H. D. Meriwether {H. D. Meriwether Dblpjjxbajid}
+Topographic simulation as an aid to printed circuit board design | Clifford J. Fisk {Clifford J. Fisk Dblpbixbajig}; David L. Caskey {David L. Caskey Dblpihxbajif}; Leslie E. West {Leslie E. West Dblpccxbajif}
+Multilayer printed wiring - computer aided design | Murray F. Freeman {Murray F. Freeman Dblpfgxbajib}; Allen Ginsberg {Allen Ginsberg Dblpedxfbeb}; Mark Resnick {Mark Resnick Dblpigxbajia}; E. H. Whitley {E. H. Whitley Dblpbixbajic}
+Bundling (cable signal assignment) | J. L. Kenney {J. L. Kenney Dblphdxbajie}
+Coupling graphics and circuit analysis techniques | J. L. Malakoff {J. L. Malakoff Dblpadxbajig}
+Synchronous Logic Simulator | Jay G. McKinney {Jay G. McKinney Dblpjfxbajif}
+Design automation's challenge to defense technical data | Douglas R. Mitchell {Douglas R. Mitchell Dblpgexdiee}
+A digital computer simulation of a class of lumped and/or distributed four ports | M. A. Murray-Lasso {M. A. Murray-Lasso Dblpbgxbajhi}
+Design automation challenges for the 1970's | C. S. Perry {C. S. Perry Dblpfhxbajid}
+A survey of transient circuit analysis programs | Gary K. Pritchard {Gary K. Pritchard Dblpagxbajif}
+SWAP - a programming system for automatic simulation, wiring and placement of logical equations | Donald L. Richards {Donald L. Richards Dblphgxbeig}
+The design and programming of a display interface system integrating multi-access and satellite computers | Douglas T. Ross {Douglas T. Ross Dblpdbxceii}; Robert H. Stotz {Robert H. Stotz Dblpehxbidh}; Daniel E. Thornhill {Daniel E. Thornhill Dblpdaxbajif}
+Generalized information system - a tool for design automation | Parlan Semple {Parlan Semple Dblpcjaxcaei}
+On-line operation of CADIC (Computer aided design of integrated circuits) | Arnold Spitalny {Arnold Spitalny Dblpbexbajia}; Martin J. Goldberg {Martin J. Goldberg Dblpcbxbajif}
+Automated diagram drafting | R. Meeks Strong {R. Meeks Strong Dblpbgxbajif}; Henry G. deZwart {Henry G. deZwart Dblphfxbajid}
+Is there a "Best" Programming Language For Design Automation? | M. Weindlin {M. Weindlin Dblpaaxbajif}
+A package of computer subprograms for control system analysis | G. J. Williams {G. J. Williams Dblphhxbajif}; R. S. Miles {R. S. Miles Dblpbaxbajie}; L. C. Casady {L. C. Casady Dblpdbxbajie}; J. P. Edenhofer {J. P. Edenhofer Dblphixbajie}
+Manufacturing engineering and information | Caj Zell {Caj Zell Dblpacxjib}

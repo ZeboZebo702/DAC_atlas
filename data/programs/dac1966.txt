@@ -1,0 +1,21 @@
+# DAC 1966
+# source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# Left out: 0 records with no authors.
+Digital simulation for control system design | Robert D. Brennan {Robert D. Brennan Dblpibxffhi}
+The application of integer programming in design automation | Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}
+Change control in automated design | John K. Brown {John K. Brown Dblpfaxbajif}
+The Bell Telephone Laboratories automatic graphic schematic drawing program | William R. DeHaan {William R. DeHaan Dblpdexbajif}
+Information technology a management problem | O. E. Dunn {O. E. Dunn Dblpjbxbajie}
+Use of design optimization techniques at Norden | Leon Feigin {Leon Feigin Dblpfbxbajie}
+Combinatorial aspects of automated designs | Solomon W. Golomb {Solomon W. Golomb Dblpabxbdcc}
+DISPLAYTRAN a graphic oriented conversational system | D. Green {D. Green Dblpcixgfff}; R. Cornish {R. Cornish Dblpgjxbajid}
+Artificial intelligence in automated design | D. Jirauch {D. Jirauch Dblpidxbajif}
+MADS - a machine aided drafting system | Harvey N. Lerman {Harvey N. Lerman Dblpjgxbajha}
+A design study on graphics support in a Fortran environment | R. G. Loomis {R. G. Loomis Dblpfexige}
+Concepts of building a design automation system | D. Lyons {D. Lyons Dblpbfxbajig}; M. McLuhan {M. McLuhan Dblpjdxbajid}
+A meta-compiler as a design automation tool | Richard L. Mandell {Richard L. Mandell Dblpddxbdha}; Gerald Estrin {Gerald Estrin Dblpecxgggi}
+A data structure for a computer aided design system | Charles E. Robinson {Charles E. Robinson Dblpafxbajig}
+Design automation at Norden | Arnold Spitalny {Arnold Spitalny Dblpbexbajia}
+Logic partitioning | A. J. Stone {A. J. Stone Dblpebxbajid}
