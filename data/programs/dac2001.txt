@@ -1,7 +1,7 @@
 # DAC 2001
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 @panel Panel: The Electronics Industry Supply Chain: Who Will Do What? | Rita Glover {Rita Glover Dblpeaxfhdf}; Marc Halpern {Marc Halpern Dblpgjxbaji}; Rich Becks {Rich Becks Dblpdixeaii}; Richard Kubin {Richard Kubin Dblpgdxdcjc}; Henry Jurgens {Henry Jurgens Dblpdgxcbch}; Rick Cassidy {Rick Cassidy Dblpfaxehhj}; Ted Vucurevich {Ted Vucurevich Dblpfhxbicg}
 Future Performance Challenges in Nanometer Design | Dennis Sylvester {Dennis Sylvester Dblpidxgaea}; Himanshu Kaul {Himanshu Kaul Dblpaaxeebg}

@@ -1,8 +1,10 @@
 # DAC 2015
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): Boolean logic optimization in majority-inverter graphs (Crossref)
+Boolean logic optimization in majority-inverter graphs | Luca Amarù {Luca G. Amarù Dblpbcjxhhbj}; Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
 A model-based and simulation-assisted FMEDA approach for safety-relevant E/E systems | Moomen Chaari {Moomen Chaari Dblpbgdxdgdc}; Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}; Cristiano Novello {Cristiano Novello Dblpbgdxdffb}; Bogdan-Andrei Tabacaru {Bogdan-Andrei Tabacaru Dblpbgdxdhah}; Thomas Kruse {Thomas Kruse Dblpdbxcebd}
 Evaluation of functional mock-up interface for vehicle power network modeling | Kenji Nishimiya {Kenji Nishimiya Dblpbgdxdhba}; Toru Saito {Toru Saito Dblpjexhjij}; Satoshi Shimada {Satoshi Shimada Dblpgjxfafe}
 System simulation from operational data | Armin Wasicek {Armin Wasicek Dblpfjxjhbf}; Edward A. Lee {Edward A. Lee Dblpidxieg}; Hokeun Kim {Hokeun Kim Dblpcexddhh}; Lev Greenberg {Lev Greenberg Dblpdexbbaih}; Akihito Iwai {Akihito Iwai Dblpifxbeg}; Ilge Akkaya {Ilge Akkaya Dblpbdjxegfg}

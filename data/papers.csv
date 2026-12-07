@@ -703,7 +703,7 @@ edition,year,kind,title,people,session,programme
 16,1979,paper,Computer hardware description languages and their applications,William M. van Cleemput,,dac1979.txt
 16,1979,paper,Developments in computer simulation of gate level physical logic,Lionel Bening,,dac1979.txt
 17,1980,paper,Chairman's introduction,Edwin B. Hassler Jr.,,dac1980.txt
-17,1980,paper,Keynote speaker,Jerrier A. Haddad,,dac1980.txt
+17,1980,keynote,Keynote speaker,Jerrier A. Haddad,,dac1980.txt
 17,1980,paper,The evolution of design automation to meet the challanges of VLSI,Lawrence M. Rosenberg,,dac1980.txt
 17,1980,paper,A generalized channel router,David W. Hightower; Robert L. Boyd,,dac1980.txt
 17,1980,paper,"A ""grid-free"" channel router",Koji Sato; Hiroyoshi Shimoyama; Takao Nagai; Masaru Ozaki; Toshihiko Yahara,,dac1980.txt
@@ -796,6 +796,7 @@ edition,year,kind,title,people,session,programme
 17,1980,paper,MIXS: A mixed level simulator for large digital system logic verification,Tohru Sasaki; Akihiko Yamada; Shunichi Kato; Terufumi Nakazawa; Kyoji Tomita; Nobuyoshi Nomizu,,dac1980.txt
 17,1980,paper,Functional level simulation at Raytheon,Dan C. Nash; Keith Russell; Paul Silverman; Mary Thiel,,dac1980.txt
 17,1980,paper,Position statement - CAD for VLSI,Sam Bala Daram,,dac1980.txt
+18,1981,keynote,Keynote speaker,H. D. Toombs,,dac1981.txt
 18,1981,paper,"CAD for military systems, an essential link to LSI, VLSI and VHSIC technology",Randolph Reitmeyer Jr.,,dac1981.txt
 18,1981,paper,Recent developments in representation in the science of design,Charles M. Eastman,,dac1981.txt
 18,1981,paper,The Hughes Automated Layout System - automated LSI/VLSI layout based on channel routing,G. Persky; C. Enger; D. M. Selove,,dac1981.txt
@@ -1284,6 +1285,7 @@ edition,year,kind,title,people,session,programme
 21,1984,paper,An MOS digital network model on a modified thevenin equivalent for logic simulation,Tsuyoshi Takahashi; Satoshi Kojima; Osamu Yamashiro; Kazuhiko Eguchi; Hideki Fukuda,,dac1984.txt
 21,1984,paper,The VHSIC hardware description language (VHDL) program,Al Dewey,,dac1984.txt
 21,1984,paper,Phled45: An enhanced version of caesar supporting 45° geometries,Ann R. Lanfri,,dac1984.txt
+21,1984,paper,MICON: A Knowledge Based Single Board Computer Designer,William P. Birmingham; Daniel P. Siewiorek,,dac1984.txt
 21,1984,paper,MGX: An integrated symbolic layout system for VLSI,Masaru Ozaki; Miho Watanabe; Morio Kakinuma; Mikio Ikeda; Koji Sato,,dac1984.txt
 21,1984,paper,UTMC's LSI CAD system - highland,K. Anderson; R. Powell,,dac1984.txt
 21,1984,paper,The mimola design system: Tools for the design of digital processors,Peter Marwedel,,dac1984.txt
@@ -1716,6 +1718,7 @@ edition,year,kind,title,people,session,programme
 25,1988,paper,Automatic Insertion of BIST Hardware Using VHDL,Kwanghyun Kim; Joseph G. Tront; Dong Sam Ha,,dac1988.txt
 25,1988,paper,VLSI Design Synthesis with Testability,Catherine H. Gebotys; Mohamed I. Elmasry,,dac1988.txt
 25,1988,paper,A Defect-Tolerant and Fully Testable PLA,Norbert Wehn; Manfred Glesner; K. Caesar; P. Mann; A. Roth,,dac1988.txt
+25,1988,paper,Experience with the VHDL environment,M. Loughzail; M. Cote; M. Aboulhamid; Eduard Cerny,,dac1988.txt
 25,1988,paper,The Role of VHDL in the MCC CAD System,Ramón D. Acosta; Mark Alexandre; Gary Imken; Bill Read,,dac1988.txt
 25,1988,paper,VHDL: A Call for Standards,David R. Coelho,,dac1988.txt
 25,1988,paper,Verification of VHDL Designs Using VAL,Larry M. Augustin; Benoit A. Gennart; Youm Huh; David C. Luckham; Alec G. Stanculescu,,dac1988.txt
@@ -2967,6 +2970,7 @@ edition,year,kind,title,people,session,programme
 33,1996,paper,Hot-Carrier Reliability Enhancement via Input Reordering and Transistor Sizing,Aurobindo Dasgupta; Ramesh Karri,,dac1996.txt
 33,1996,paper,A Methodology for Concurrent Fabrication Process/Cell Library Optimization,Arun N. Lokanathan; Jay B. Brockman; John E. Renaud,,dac1996.txt
 33,1996,paper,Computing Parametric Yield Adaptively Using Local Linear Models,Mien Li; Linda S. Milor,,dac1996.txt
+34,1997,panel,An executive view of the EDA industry (panel),Richard Newton; Mike Murray; Joseph B. Costello; Aart J. de Geus; William Herman; Gerald Hsu; Keith Lobo; Walden C. Rhines,,dac1997.txt
 34,1997,paper,An Improved Algorithm for Minimum-Area Retiming,Naresh Maheshwari; Sachin S. Sapatnekar,,dac1997.txt
 34,1997,paper,Efficient Latch Optimization Using Exclusive Sets,Ellen Sentovich; Horia Toma; Gérard Berry,,dac1997.txt
 34,1997,paper,Sequence Compaction for Probabilistic Analysis of Finite-State Machines,Diana Marculescu; Radu Marculescu; Massoud Pedram,,dac1997.txt
@@ -2981,6 +2985,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,Data Memory Minimisation for Synchronous Data Flow Graphs Emulated on DSP-FPGA Targets,Marleen Adé; Rudy Lauwereins; J. A. Peperstraete,,dac1997.txt
 34,1997,paper,An Efficient Implementation of Reactivity for Modeling Hardware in the Scenic Design Environment,Stan Y. Liao; Steven W. K. Tjiang; Rajesh K. Gupta,,dac1997.txt
 34,1997,paper,Tools and Methodologies for Low Power Design,Jerry Frenkil,,dac1997.txt
+34,1997,panel,Low-power design tools: where is the impact? (panel),Jan M. Rabaey; Nanette Collins; Bill Bell; Jerry Frenkil; Vassilios Gerousis; Massoud Pedram; Deo Singh; Jim Sproch,,dac1997.txt
 34,1997,paper,A C-Based RTL Design Verification Methodology for Complex Microprocessor,Joon-Seo Yim; Yoon-Ho Hwang; Chang-Jae Park; Hoon Choi; Woo-Seung Yang; Hun-Seung Oh; In-Cheol Park; Chong-Min Kyung,,dac1997.txt
 34,1997,paper,Hierarchical Random Simulation Approach for the Verification of S/390 CMOS Multiprocessors,Jörg A. Walter; Jens Leenstra; Gerhard Döttling; Bernd Leppla; Hans-Jürgen Münster; Kevin W. Kark; Bruce Wile,,dac1997.txt
 34,1997,paper,Efficient Testing of Clock Regenerator Circuits in Scan Designs,Rajesh Raina; Robert Bailey; Charles Njinda; Robert F. Molyneaux; Charlie Beh,,dac1997.txt
@@ -3009,6 +3014,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,Exact Required Time Analysis via False Path Detection,Yuji Kukimoto; Robert K. Brayton,,dac1997.txt
 34,1997,paper,Symbolic Timing Verification of Timing Diagrams using Presburger Formulas,Tod Amon; Gaetano Borriello; Taokuan Hu; Jiwen Liu,,dac1997.txt
 34,1997,paper,Code Generation for Core Processors,Peter Marwedel,,dac1997.txt
+34,1997,panel,Physical design and synthesis (panel),Richard Bushroe; Massoud Pedram; Raul Camposano; Giovanni De Micheli; Antun Domic; Chi-Ping Hsu; Michael Jackson,,dac1997.txt
 34,1997,paper,Interface Timing Verification Drives System Design,Ajay J. Daga; Peter Suaris,,dac1997.txt
 34,1997,paper,Memory-CPU Size Optimization for Embedded System Designs,Barry Shackleford; Mitsuhiro Yasuda; Etsuko Okushi; Hisao Koizumi; Hiroyuki Tomiyama; Hiroto Yasuura,,dac1997.txt
 34,1997,paper,Methodology for Behavioral Synthesis-Based Algorithm-Level Design Space Exploration: DCT Case Study,Miodrag Potkonjak; Kyosun Kim; Ramesh Karri,,dac1997.txt
@@ -3038,6 +3044,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,Vector Generation for Maximum Instantaneous Current Through Supply Lines for CMOS Circuits,Angela Krstic; Kwang-Ting Cheng,,dac1997.txt
 34,1997,paper,Fast Hardware/Software Co-Simulation for Virtual Prototyping and Trade-Off Analysis,Claudio Passerone; Luciano Lavagno; Massimiliano Chiodo; Alberto L. Sangiovanni-Vincentelli,,dac1997.txt
 34,1997,paper,Dynamic Communication Models in Embedded System Co-Simulation,Ken Hines; Gaetano Borriello,,dac1997.txt
+34,1997,panel,Challenges in worldwide IP reuse (panel with embedded tutorial),Rita Glover; Takahide Inoue; John Teets; Doug Fairbairn; Larry Cooke; Steve Schulz; Raj Raghavan; Jean-Louis Bories; Wally Rhines,,dac1997.txt
 34,1997,paper,Device-Circuit Optimization for Minimal Energy and Power Consumption in CMOS Random Logic Networks,Pankaj Pant; Vivek De; Abhijit Chatterjee,,dac1997.txt
 34,1997,paper,Transistor Sizing Issues and Tool For Multi-Threshold CMOS Technology,James T. Kao; Anantha P. Chandrakasan; Dimitri A. Antoniadis,,dac1997.txt
 34,1997,paper,Architectural Exploration Using Verilog-Based Power Estimation: A Case Study of the IDCT,Thucydides Xanthopoulos; Yoshifumi Yaoi; Anantha P. Chandrakasan,,dac1997.txt
@@ -3053,6 +3060,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,A Test Synthesis Approach to Reducing BALLAST DFT Overhead,Douglas Chang; Mike Tien-Chien Lee; Malgorzata Marek-Sadowska; Takashi Aikyo; Kwang-Ting Cheng,,dac1997.txt
 34,1997,paper,STARBIST: Scan Autocorrelated Random Pattern Generation,Kun-Han Tsai; Sybille Hellebrand; Janusz Rajski; Malgorzata Marek-Sadowska,,dac1997.txt
 34,1997,paper,A Hybrid Algorithm for Test Point Selection for Scan-Based BIST,Huan-Chih Tsai; Kwang-Ting Cheng; Chih-Jen Lin; Sudipta Bhawmik,,dac1997.txt
+34,1997,panel,Hardware/software co-verification (panel),Gary Smith; Willis Hendley; Michel Courtoy; Marion Kenefick; Brian Bailey; Kurt Keutzer; Amr Mohsen; Richard Moseley; Jim Rowson; Geoff Bunza,,dac1997.txt
 34,1997,paper,Design and Synthesis of Array Structured Telecommunication Processing Applications,Wolfgang Meyer; Andrew Seawright; Fumiya Tada,,dac1997.txt
 34,1997,paper,RASSP Virtual Prototyping of DSP Systems,C. Hein; J. Pridgen; W. Kline,,dac1997.txt
 34,1997,paper,A Parallel/Serial Trade-Off Methodology for Look-Up Table Based Decoders,Claus Schneider,,dac1997.txt
@@ -3065,6 +3073,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,Hierarchical Test Generation and Design for Testability of ASPPs and ASIPs,Indradeep Ghosh; Anand Raghunathan; Niraj K. Jha,,dac1997.txt
 34,1997,paper,Frequency-Domain Compatibility in Digital Filter BIST,Laurence Goodby; Alex Orailoglu,,dac1997.txt
 34,1997,paper,A Scheme for Integrated Controller-Datapath Fault Testing,Mehrdad Nourani; Joan Carletta; Christos A. Papachristou,,dac1997.txt
+34,1997,panel,The next-generation HDL (panel),Richard Goering; Nanette Collins; Steven E. Schulz; Kurt Keutzer; James A. Rowson; Larry Saunders; Alberto L. Sangiovanni-Vincentelli; Maq Mannan; Gérard Berry,,dac1997.txt
 34,1997,paper,Executable Workflows: A Paradigm for Collaborative Design on the Internet,Hemang Lavana; Amit Khetawat; Franc Brglez; Krzysztof Kozminski,,dac1997.txt
 34,1997,paper,Electronic Component Information Exchange (ECIX),Donald R. Cottrell,,dac1997.txt
 34,1997,paper,Modeling Design Tasks and Tools: The Link Between Product and Flow Model,Bernd Schürmann; Joachim Altmeyer,,dac1997.txt
@@ -3078,6 +3087,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,Fault Simulation under the Multiple Observation Time Approach using Backward Implications,Irith Pomeranz; Sudhakar M. Reddy,,dac1997.txt
 34,1997,paper,ATPG for Heat Dissipation Minimization During Scan Testing,Seongmoon Wang; Sandeep K. Gupta,,dac1997.txt
 34,1997,paper,Automatic Generation of Synchronous Test Patterns for Asynchronous Circuits,Oriol Roig; Jordi Cortadella; Marco A. Peña; Enric Pastor,,dac1997.txt
+34,1997,panel,The road ahead in CPLD & FPGA design methodology (panel),Rhondalee Rohleder; John Birkner; Don Faria; Steve Golson; Robert K. Beachler; Bruce Kleinman; Mike Dini; Bob Donaldson; Davie Kohlmeier,,dac1997.txt
 34,1997,paper,"Analysis and Justification of a Simple, Practical 2 1/2-D Capacitance Extraction Methodology",Jason Cong; Lei He; Andrew B. Kahng; David Noice; Nagesh Shirali; Steve H.-C. Yen,,dac1997.txt
 34,1997,paper,Accurate and Efficient Macromodel of Submicron Digital Standard Cells,Cristiano Forzan; Bruno Franzini; Carlo Guardiani,,dac1997.txt
 34,1997,paper,Power Supply Noise Analysis Methodology for Deep-Submicron VLSI Chip Design,Howard H. Chen; David D. Ling,,dac1997.txt
@@ -3096,6 +3106,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,Data-Flow Assisted Behavioral Partitioning for Embedded Systems,Samir Agrawal; Rajesh K. Gupta,,dac1997.txt
 34,1997,paper,Hardware/Software Partitioning and Pipelining,Smita Bakshi; Daniel Gajski,,dac1997.txt
 34,1997,paper,Chip Parasitic Extraction and Signal Integrity Verification (Extended Abstract),Wayne Wei-Ming Dai,,dac1997.txt
+34,1997,panel,Noise and signal integrity in deep submicron design (panel),William E. Guthrie; Massoud Pedram; Wayne Wei-Ming Dai; Rakesh Chadha; Jason Cong; Charlie Xiaoli Huang; Anirudh Devgan; Tom Mozdzen; Andrew Yang,,dac1997.txt
 34,1997,paper,Designing High Performance CMOS Microprocessors Using Full Custom Techniques,William J. Grundmann; Dan Dobberpuhl; Randy L. Allmon; Nicholas L. Rethman,,dac1997.txt
 34,1997,paper,Disjunctive Partitioning and Partial Iterative Squaring: An Effective Approach for Symbolic Traversal of Large Circuits,Gianpiero Cabodi; Paolo Camurati; Luciano Lavagno; Stefano Quer,,dac1997.txt
 34,1997,paper,An Efficient Assertion Checker for Combinational Properties,Gagan Hasteer; Anmol Mathur; Prithviraj Banerjee,,dac1997.txt
@@ -3104,6 +3115,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,Quadratic Placement Revisited,Charles J. Alpert; Tony F. Chan; Dennis J.-H. Huang; Igor L. Markov; Kenneth Yan,,dac1997.txt
 34,1997,paper,Unification of Budgeting and Placement,Majid Sarrafzadeh; David A. Knol; Gustavo E. Téllez,,dac1997.txt
 34,1997,paper,Cluster Refinement for Block Placement,Jin Xu; Pei-Ning Guo; Chung-Kuan Cheng,,dac1997.txt
+34,1997,panel,The EDA startup experience (panel),A. K. Kalekos; Mike Murray; Marty Walker; Penny Herscher; Lucio Lanza; Peter Odrina; John Cooper; Gerald Langeler,,dac1997.txt
 34,1997,paper,Computer-Aided Design of Free-Space Opto-Electronic Systems,Steven P. Levitan; Philippe J. Marchand; Timothy P. Kurzweg; M. A. Rempel; Donald M. Chiarulli; C. Fan; F. B. McCormick,,dac1997.txt
 34,1997,paper,Hardware/Software Co-Simulation in a VHDL-Based Test Bench Approach,Matthias Bauer; Wolfgang Ecker,,dac1997.txt
 34,1997,paper,Am Embedded System Case Study: The Firm Ware Development Environment for a Multimedia Audio Processor,Clifford Liem; Marco Cornero; Miguel Santana; Pierre G. Paulin; Ahmed Amine Jerraya; Jean-Marc Gentit; Jean Lopez; Xavier Figari; Laurent Bergher,,dac1997.txt
@@ -3444,6 +3456,8 @@ edition,year,kind,title,people,session,programme
 36,1999,paper,The Simulation and Design of Integrated Inductors,N. R. Belk; Michel R. Frei; M. Tsai; Andrew J. Becker; K. L. Tokuda,,dac1999.txt
 36,1999,paper,Optimization of Inductor Circuits via Geometric Programming,Maria del Mar Hershenson; Sunderarajan S. Mohan; Stephen P. Boyd; Thomas H. Lee,,dac1999.txt
 36,1999,panel,Panel: What is the Proper System on Chip Design Methodology,Richard Goering; Pierre Bricaud; James G. Dougherty; Steve Glaser; Michael Keating; Robert Payne; Davoud Samani,,dac1999.txt
+37,2000,keynote,"First-time-right silicon, but to the right specification (keynote address)",Theo A. C. M. Claasen,,dac2000.txt
+37,2000,keynote,System design challenges in the post-PC era (keynote address),Hugo De Man,,dac2000.txt
 37,2000,paper,A case study of synthesis for industrial-scale analog IP: redesign of the equalizer/filter frontend for an ADSL CODEC,Rodney Phelps; Michael Krasnicki; Rob A. Rutenbar; L. Richard Carley; James R. Hellums,,dac2000.txt
 37,2000,paper,Optimal RF design using smart evolutionary algorithms,Peter J. Vancorenland; Carl De Ranter; Michiel Steyaert; Georges G. E. Gielen,,dac2000.txt
 37,2000,paper,CYCLONE: automated design and layout of RF LC-oscillators,Carl De Ranter; Bram De Muer; Geert Van der Plas; Peter J. Vancorenland; Michiel Steyaert; Georges G. E. Gielen; Willy M. C. Sansen,,dac2000.txt
@@ -6281,6 +6295,7 @@ edition,year,kind,title,people,session,programme
 51,2014,paper,System-Level Security for Network Processors with Hardware Monitors,Kekai Hu; Tilman Wolf; Thiago Teixeira; Russell Tessier,,dac2014.txt
 51,2014,paper,Protecting SRAM-based FPGAs Against Multiple Bit Upsets Using Erasure Codes,Parthasarathy M. B. Rao; Mojtaba Ebrahimi; Razi Seyyedi; Mehdi Baradaran Tahoori,,dac2014.txt
 51,2014,paper,The First EDA MOOC: Teaching Design Automation to Planet Earth,Rob A. Rutenbar,,dac2014.txt
+52,2015,paper,Boolean logic optimization in majority-inverter graphs,Luca G. Amarù; Pierre-Emmanuel Gaillardon; Giovanni De Micheli,,dac2015.txt
 52,2015,paper,A model-based and simulation-assisted FMEDA approach for safety-relevant E/E systems,Moomen Chaari; Wolfgang Ecker; Cristiano Novello; Bogdan-Andrei Tabacaru; Thomas Kruse,,dac2015.txt
 52,2015,paper,Evaluation of functional mock-up interface for vehicle power network modeling,Kenji Nishimiya; Toru Saito; Satoshi Shimada,,dac2015.txt
 52,2015,paper,System simulation from operational data,Armin Wasicek; Edward A. Lee; Hokeun Kim; Lev Greenberg; Akihito Iwai; Ilge Akkaya,,dac2015.txt
@@ -8005,6 +8020,7 @@ edition,year,kind,title,people,session,programme
 59,2022,paper,Thermal-aware drone battery management: late breaking results,Hojun Choi; Youngmoon Lee,,dac2022.txt
 59,2022,paper,Waveform-based performance analysis of RISC-V processors: late breaking results,Lucas Klemmer; Daniel Große,,dac2022.txt
 59,2022,paper,"ADA, the Center for Applications Driving Architectures: accomplishments and vision forward",Valeria Bertacco; Todd M. Austin; David M. Brooks; Sharad Malik; Zachary Tatlock; Gu-Yeon Wei; Thomas F. Wenisch,,dac2022.txt
+60,2023,paper,Late Breaking Results: PyAIE: A Python-based Programming Framework for Versal ACAP Platforms,Hongzheng Tian; Shining Yang; Yoonha Cha; Sitao Huang,,dac2023.txt
 60,2023,paper,Architecting Selective Refresh based Multi-Retention Cache for Heterogeneous System (ARMOUR),Sukarn Agarwal; Shounak Chakraborty; Magnus Själander,,dac2023.txt
 60,2023,paper,PertNAS: Architectural Perturbations for Memory-Efficient Neural Architecture Search,Afzal Ahmad; Zhiyao Xie; Wei Zhang,,dac2023.txt
 60,2023,paper,Cryogenic In-Memory Matrix-Vector Multiplication using Ferroelectric Superconducting Quantum Interference Device (FE-SQUID),Shamiul Alam; Jack Hutchins; Md. Shafayat Hossain; Kai Ni; Vijaykrishnan Narayanan; Ahmedullah Aziz,,dac2023.txt
@@ -9152,6 +9168,7 @@ edition,year,kind,title,people,session,programme
 62,2025,paper,Leveraging Critical Proof Obligations for Efficient IC3 Verification,Lingfeng Zhu; Xindi Zhang; Yongjian Li; Shaowei Cai,,dac2025.txt
 62,2025,paper,OutlierCIM: Outlier-Aware Digital CIM-Based LLM Accelerator with Hybrid-Strategy Quantization and Unified FP-INT Computation,Zihan Zou; Shikuang Chen; Chen Zhang; Xing Wang; Zhichao Liu; Haoran Du; Xin Si; Hao Cai; Bo Liu,,dac2025.txt
 62,2025,paper,FireGuard: A Generalized Microarchitecture for Fine-Grained Security Analysis on OoO Superscalar Cores,Zhe Jiang; Sam Ainsworth; Timothy M. Jones,,dac2025.txt
+63,2026,paper,"Late Breaking Results: ""Describing"" Your Way to a Functional Microfluidic Chip",Yushen Zhang; Louis Dickgießer; Siyuan Liang; Tsun-Ming Tseng; Shigeru Yamashita; Tsung-Yi Ho; Ulf Schlichtmann,,dac2026.txt
 63,2026,paper,FuseDot: A Multiplication-Fused Dot Product Accelerator for Efficient LLM Inference,Wenju Zhao; Jianhui Yue; Pengcheng Yao; Yujia Cui; Qinggang Wang; Yufei Sun; Jiaqi Zhai; Hai Jin; Xiaofei Liao,,dac2026.txt
 63,2026,paper,TDH-GNN: An Efficient Topology-driven Accelerator for Dynamic Heterogeneous GNN,Hui Yu; Wei Zhang; Ligang He; Jin Zhao; Yu Zhang; Zixiao Wang,,dac2026.txt
 63,2026,paper,MASQ: Accelerating Masked Diffusion via Stage-Wise Multi-Precision Quantization,Seeyeon Kim; Jaehun Lee; Sungyeob Yoo; Joo-Young Kim,,dac2026.txt

@@ -1,8 +1,18 @@
 # DAC 1997
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): An executive view of the EDA industry (panel) (Crossref)
+# added (not in dblp): Low-power design tools: where is the impact? (panel) (Crossref; title dashes tidied)
+# added (not in dblp): Physical design and synthesis (panel) (Crossref)
+# added (not in dblp): Challenges in worldwide IP reuse (panel with embedded tutorial) (Crossref)
+# added (not in dblp): Hardware/software co-verification (panel) (Crossref)
+# added (not in dblp): The next-generation HDL (panel) (Crossref; Crossref: Steven E. Shulz)
+# added (not in dblp): The road ahead in CPLD & FPGA design methodology (panel) (Crossref)
+# added (not in dblp): Noise and signal integrity in deep submicron design (panel) (Crossref; Crossref: "Nosie", Massaud Pedram, Andreq Yang)
+# added (not in dblp): The EDA startup experience (panel) (Crossref)
+@panel An executive view of the EDA industry (panel) | A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}; Mike Murray {Mike Murray Dblpcgxjjc}; Joseph Costello {Joseph B. Costello Dblpbexcdc}; Aart de Geus {Aart J. de Geus Dblpecxdbhb}; William Herman; Gerald Hsu; Keith Lobo; Walden Rhines {Walden C. Rhines Dblpcexbddh}
 An Improved Algorithm for Minimum-Area Retiming | Naresh Maheshwari {Naresh Maheshwari Dblphcxbhf}; Sachin S. Sapatnekar {Sachin S. Sapatnekar Dblpsxsachinssapatnekar}
 Efficient Latch Optimization Using Exclusive Sets | Ellen Sentovich {Ellen Sentovich Dblpsxellensentovich}; Horia Toma {Horia Toma Dblpgaxdjag}; Gérard Berry {Gérard Berry Dblpgaxbcdg}
 Sequence Compaction for Probabilistic Analysis of Finite-State Machines | Diana Marculescu {Diana Marculescu Dblpfjxchbf}; Radu Marculescu {Radu Marculescu Dblpiixdeje}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
@@ -17,6 +27,7 @@ Incorporating Imprecise Computation into System-Level Design of Application-Spec
 Data Memory Minimisation for Synchronous Data Flow Graphs Emulated on DSP-FPGA Targets | Marleen Adé {Marleen Adé Dblpabxgiii}; Rudy Lauwereins {Rudy Lauwereins Dblpffxfhgg}; J. A. Peperstraete {J. A. Peperstraete Dblpcixdjaf}
 An Efficient Implementation of Reactivity for Modeling Hardware in the Scenic Design Environment | Stan Y. Liao {Stan Y. Liao Dblpjbxegdi}; Steven W. K. Tjiang {Steven W. K. Tjiang Dblpedxbgj}; Rajesh K. Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}
 Tools and Methodologies for Low Power Design | Jerry Frenkil {Jerry Frenkil Dblpjgxegfg}
+@panel Low-power design tools: where is the impact? (panel) | Jan M. Rabaey {Jan M. Rabaey Dblprxjmrabaey}; Nanette Collins {Nanette Collins Dblpidxciba}; Bill Bell; Jerry Frenkil {Jerry Frenkil Dblpjgxegfg}; Vassilios Gerousis; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}; Deo Singh {Deo Singh Dblpghxecji}; Jim Sproch
 A C-Based RTL Design Verification Methodology for Complex Microprocessor | Joon-Seo Yim {Joon-Seo Yim Dblpjaxbaha}; Yoon-Ho Hwang {Yoon-Ho Hwang Dblpbcxcijf}; Chang-Jae Park {Chang-Jae Park Dblphexegcg}; Hoon Choi {Hoon Choi Dblpcdxdgce}; Woo-Seung Yang {Woo-Seung Yang Dblpdhxfbbj}; Hun-Seung Oh {Hun-Seung Oh Dblpccxdibj}; In-Cheol Park {In-Cheol Park Dblpehxeghg}; Chong-Min Kyung {Chong-Min Kyung Dblpdaxcgib}
 Hierarchical Random Simulation Approach for the Verification of S/390 CMOS Multiprocessors | Jörg A. Walter {Jörg A. Walter Dblpiexbhf}; Jens Leenstra {Jens Leenstra Dblpecxfbjd}; Gerhard Döttling {Gerhard Döttling Dblpfixdhhd}; Bernd Leppla {Bernd Leppla Dblpfcxec}; Hans-Jürgen Münster {Hans-Jürgen Münster Dblpebxbiib}; Kevin W. Kark {Kevin W. Kark Dblpccxcbgi}; Bruce Wile {Bruce Wile Dblpijxdfgb}
 Efficient Testing of Clock Regenerator Circuits in Scan Designs | Rajesh Raina {Rajesh Raina Dblpafxbjff}; Robert Bailey {Robert Bailey Dblpedxbjga}; Charles Njinda {Charles Njinda Dblpgaxeejb}; Robert F. Molyneaux {Robert F. Molyneaux Dblpehxgfib}; Charlie Beh {Charlie Beh Dblpbjxccfi}
@@ -45,6 +56,7 @@ Timing Optimization for Multi-Source Nets: Characterization and Optimal Repeater
 Exact Required Time Analysis via False Path Detection | Yuji Kukimoto {Yuji Kukimoto Dblpbhxebjd}; Robert K. Brayton {Robert K. Brayton Dblpbxrobertkbrayton}
 Symbolic Timing Verification of Timing Diagrams using Presburger Formulas | Tod Amon {Tod Amon Dblpbfxgeai}; Gaetano Borriello {Gaetano Borriello Dblpbxgborriello}; Taokuan Hu {Taokuan Hu Dblphaxbbhf}; Jiwen Liu {Jiwen Liu Dblpedxcjid}
 Code Generation for Core Processors | Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+@panel Physical design and synthesis (panel) | Richard Bushroe; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}; Raul Camposano {Raul Camposano Dblpfbxbfab}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}; Antun Domic {Antun Domic Dblpafxjgi}; Chi-Ping Hsu; Michael Jackson {Michael Jackson Dblpcbdxjcdi}
 Interface Timing Verification Drives System Design | Ajay J. Daga {Ajay J. Daga Dblpaexdiha}; Peter Suaris {Peter Suaris Dblpsxpetersuaris}
 Memory-CPU Size Optimization for Embedded System Designs | Barry Shackleford {Barry Shackleford Dblpdjxcfce}; Mitsuhiro Yasuda {Mitsuhiro Yasuda Dblpbixcgde}; Etsuko Okushi {Etsuko Okushi Dblpcbxdfjc}; Hisao Koizumi {Hisao Koizumi Dblphjxcheg}; Hiroyuki Tomiyama {Hiroyuki Tomiyama Dblpgixbdbe}; Hiroto Yasuura {Hiroto Yasuura Dblpedxebej}
 Methodology for Behavioral Synthesis-Based Algorithm-Level Design Space Exploration: DCT Case Study | Miodrag Potkonjak {Miodrag Potkonjak Dblppxmiodragpotkonjak}; Kyosun Kim {Kyosun Kim Dblpjixbcdd}; Ramesh Karri {Ramesh Karri Dblpcgxbfij}
@@ -74,6 +86,7 @@ Statistical Estimation of Average Power Dissipation in Sequential Circuits | Li-
 Vector Generation for Maximum Instantaneous Current Through Supply Lines for CMOS Circuits | Angela Krstic {Angela Krstic Dblpajxcgbh}; Kwang-Ting Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}
 Fast Hardware/Software Co-Simulation for Virtual Prototyping and Trade-Off Analysis | Claudio Passerone {Claudio Passerone Dblpdbxgghh}; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}; Massimiliano Chiodo {Massimiliano Chiodo Dblpaexehcf}; Alberto L. Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}
 Dynamic Communication Models in Embedded System Co-Simulation | Ken Hines {Ken Hines Dblpehxbbjg}; Gaetano Borriello {Gaetano Borriello Dblpbxgborriello}
+@panel Challenges in worldwide IP reuse (panel with embedded tutorial) | Rita Glover {Rita Glover Dblpeaxfhdf}; Takahide Inoue; John Teets; Doug Fairbairn {Doug Fairbairn Dblpgcxcahh}; Larry Cooke; Steve Schulz {Steve Schulz Dblpaexjgd}; Raj Raghavan; Jean-Louis Bories; Wally Rhines
 Device-Circuit Optimization for Minimal Energy and Power Consumption in CMOS Random Logic Networks | Pankaj Pant {Pankaj Pant Dblpbgxegaf}; Vivek De {Vivek De Dblpjhxddde}; Abhijit Chatterjee {Abhijit Chatterjee Dblpdbxjci}
 Transistor Sizing Issues and Tool For Multi-Threshold CMOS Technology | James T. Kao {James T. Kao Dblpbdfxcaej}; Anantha P. Chandrakasan {Anantha P. Chandrakasan Dblpcxananthachandrakasan}; Dimitri A. Antoniadis {Dimitri A. Antoniadis Dblpcgxgdag}
 Architectural Exploration Using Verilog-Based Power Estimation: A Case Study of the IDCT | Thucydides Xanthopoulos {Thucydides Xanthopoulos Dblpgbxfbjg}; Yoshifumi Yaoi {Yoshifumi Yaoi Dblpeaxfegi}; Anantha P. Chandrakasan {Anantha P. Chandrakasan Dblpcxananthachandrakasan}
@@ -89,6 +102,7 @@ Technology Retargeting for IC Layout | John Lakos {John Lakos Dblpfgxbgcg}
 A Test Synthesis Approach to Reducing BALLAST DFT Overhead | Douglas Chang {Douglas Chang Dblphdxdifj}; Mike Tien-Chien Lee {Mike Tien-Chien Lee Dblpedxbdeg}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}; Takashi Aikyo {Takashi Aikyo Dblpegxcidg}; Kwang-Ting Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}
 STARBIST: Scan Autocorrelated Random Pattern Generation | Kun-Han Tsai {Kun-Han Tsai Dblpfcxbfae}; Sybille Hellebrand {Sybille Hellebrand Dblpjdxfhjj}; Janusz Rajski {Janusz Rajski Dblpfdxgfff}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
 A Hybrid Algorithm for Test Point Selection for Scan-Based BIST | Huan-Chih Tsai {Huan-Chih Tsai Dblpaixcffc}; Kwang-Ting Cheng {Kwang-Ting Cheng Dblpcxkwangtingcheng}; Chih-Jen Lin {Chih-Jen Lin Dblpgbxbcbi}; Sudipta Bhawmik {Sudipta Bhawmik Dblpdixgchf}
+@panel Hardware/software co-verification (panel) | Gary Smith {Gary Smith Dblpadxbidhyb}; Willis Hendley; Michel Courtoy {Michel Courtoy Dblpdcxbbig}; Marion Kenefick; Brian Bailey {Brian Bailey Dblpebxgeih}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}; Amr Mohsen; Richard Moseley; Jim Rowson; Geoff Bunza
 Design and Synthesis of Array Structured Telecommunication Processing Applications | Wolfgang Meyer {Wolfgang Meyer Dblpdexdeyc}; Andrew Seawright {Andrew Seawright Dblpffxfee}; Fumiya Tada {Fumiya Tada Dblpecxdcaj}
 RASSP Virtual Prototyping of DSP Systems | C. Hein {C. Hein Dblpcgxcihj}; J. Pridgen {J. Pridgen Dblpcexbfji}; W. Kline {W. Kline Dblpbaxcgeg}
 A Parallel/Serial Trade-Off Methodology for Look-Up Table Based Decoders | Claus Schneider {Claus Schneider Dblpjixejid}
@@ -101,6 +115,7 @@ Multilevel Circuit Partitioning | Charles J. Alpert {Charles J. Alpert Dblpebxed
 Hierarchical Test Generation and Design for Testability of ASPPs and ASIPs | Indradeep Ghosh {Indradeep Ghosh Dblpegxghdb}; Anand Raghunathan {Anand Raghunathan Dblphexdheh}; Niraj K. Jha {Niraj K. Jha Dblpjxnirajkjha}
 Frequency-Domain Compatibility in Digital Filter BIST | Laurence Goodby {Laurence Goodby Dblpejxieh}; Alex Orailoglu {Alex Orailoglu Dblpoxalexorailoglu}
 A Scheme for Integrated Controller-Datapath Fault Testing | Mehrdad Nourani {Mehrdad Nourani Dblpnxmehrdadnourani}; Joan Carletta {Joan Carletta Dblpcxjoancarletta}; Christos A. Papachristou {Christos A. Papachristou Dblpiaxefdc}
+@panel The next-generation HDL (panel) | Richard Goering {Richard Goering Dblpahxbgid}; Nanette Collins {Nanette Collins Dblpidxciba}; Steven E. Schulz {Steven E. Schulz Dblpiixebih}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}; James A. Rowson {James A. Rowson Dblpgaxbbbg}; Larry Saunders; Alberto Sangiovanni-Vincentelli {Alberto L. Sangiovanni-Vincentelli Dblpsxalsangiovanniv}; Maq Mannan; Gérard Berry {Gérard Berry Dblpgaxbcdg}
 Executable Workflows: A Paradigm for Collaborative Design on the Internet | Hemang Lavana {Hemang Lavana Dblpdgxgeha}; Amit Khetawat {Amit Khetawat Dblpabxcbge}; Franc Brglez {Franc Brglez Dblpfdxbdgg}; Krzysztof Kozminski {Krzysztof Kozminski Dblpijxbdh}
 Electronic Component Information Exchange (ECIX) | Donald R. Cottrell {Donald R. Cottrell Dblpgdxbhjb}
 Modeling Design Tasks and Tools: The Link Between Product and Flow Model | Bernd Schürmann {Bernd Schürmann Dblpsxberndschurmann}; Joachim Altmeyer {Joachim Altmeyer Dblpbcxecjj}
@@ -114,6 +129,7 @@ Optimal Wire-Sizing Function with Fringing Capacitance Consideration | Chung-Pin
 Fault Simulation under the Multiple Observation Time Approach using Backward Implications | Irith Pomeranz {Irith Pomeranz Dblppxirithpomeranz}; Sudhakar M. Reddy {Sudhakar M. Reddy Dblprxsudhakarmreddy}
 ATPG for Heat Dissipation Minimization During Scan Testing | Seongmoon Wang {Seongmoon Wang Dblpacxbebc}; Sandeep K. Gupta {Sandeep K. Gupta Dblpgxsandeepkgupta}
 Automatic Generation of Synchronous Test Patterns for Asynchronous Circuits | Oriol Roig {Oriol Roig Dblpejxbjb}; Jordi Cortadella {Jordi Cortadella Dblpjixcja}; Marco A. Peña {Marco A. Peña Dblpdcxcfeg}; Enric Pastor {Enric Pastor Dblpccxfbbg}
+@panel The road ahead in CPLD & FPGA design methodology (panel) | Rhondalee Rohleder; John Birkner; Don Faria; Steve Golson; Robert K. Beachler; Bruce Kleinman; Mike Dini; Bob Donaldson; Davie Kohlmeier
 Analysis and Justification of a Simple, Practical 2 1/2-D Capacitance Extraction Methodology | Jason Cong {Jason Cong Dblpcxjasoncong}; Lei He {Lei He Dblphfxfghdyb}; Andrew B. Kahng {Andrew B. Kahng Dblpkxandrewbkahng}; David Noice {David Noice Dblpigxcdib}; Nagesh Shirali {Nagesh Shirali Dblpcdxeiij}; Steve H.-C. Yen {Steve H.-C. Yen Dblpffxdeje}
 Accurate and Efficient Macromodel of Submicron Digital Standard Cells | Cristiano Forzan {Cristiano Forzan Dblpbhxfjde}; Bruno Franzini {Bruno Franzini Dblpaaxedhb}; Carlo Guardiani {Carlo Guardiani Dblpggxbjha}
 Power Supply Noise Analysis Methodology for Deep-Submicron VLSI Chip Design | Howard H. Chen {Howard H. Chen Dblpcjxegfb}; David D. Ling {David D. Ling Dblpdgxedai}
@@ -132,6 +148,7 @@ COSYN: Hardware-Software Co-Synthesis of Embedded Systems | Bharat P. Dave {Bhar
 Data-Flow Assisted Behavioral Partitioning for Embedded Systems | Samir Agrawal {Samir Agrawal Dblpfbxcjfh}; Rajesh K. Gupta {Rajesh K. Gupta Dblpcbdxjbdiyb}
 Hardware/Software Partitioning and Pipelining | Smita Bakshi {Smita Bakshi Dblpjixeje}; Daniel Gajski {Daniel Gajski Dblpgxdanieldgajski}
 Chip Parasitic Extraction and Signal Integrity Verification (Extended Abstract) | Wayne Wei-Ming Dai {Wayne Wei-Ming Dai Dblpdxwwmdai}
+@panel Noise and signal integrity in deep submicron design (panel) | William E. Guthrie; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}; Wayne Dai {Wayne Wei-Ming Dai Dblpdxwwmdai}; Rakesh Chadha; Jason Cong {Jason Cong Dblpcxjasoncong}; Charlie Xiaoli Huang; Anirudh Devgan {Anirudh Devgan Dblpfbxdgac}; Tom Mozdzen; Andrew Yang {Andrew Yang Dblpdhxgegf}
 Designing High Performance CMOS Microprocessors Using Full Custom Techniques | William J. Grundmann {William J. Grundmann Dblpjbxcchg}; Dan Dobberpuhl {Dan Dobberpuhl Dblpabxdcic}; Randy L. Allmon {Randy L. Allmon Dblpcdxbbji}; Nicholas L. Rethman {Nicholas L. Rethman Dblpdbxdhag}
 Disjunctive Partitioning and Partial Iterative Squaring: An Effective Approach for Symbolic Traversal of Large Circuits | Gianpiero Cabodi {Gianpiero Cabodi Dblphaxcjhb}; Paolo Camurati {Paolo Camurati Dblpbcxbej}; Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}; Stefano Quer {Stefano Quer Dblpfixghgh}
 An Efficient Assertion Checker for Combinational Properties | Gagan Hasteer {Gagan Hasteer Dblpfdxfeci}; Anmol Mathur {Anmol Mathur Dblpeexdhic}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
@@ -140,6 +157,7 @@ Algorithms for Large-Scale Flat Placement | Jens Vygen {Jens Vygen Dblpdixcfih}
 Quadratic Placement Revisited | Charles J. Alpert {Charles J. Alpert Dblpebxedhj}; Tony F. Chan {Tony F. Chan Dblpgbxcfif}; Dennis J.-H. Huang {Dennis J.-H. Huang Dblphxdjhhuang}; Igor L. Markov {Igor L. Markov Dblpmxigorlmarkov}; Kenneth Yan {Kenneth Yan Dblpcexcchb}
 Unification of Budgeting and Placement | Majid Sarrafzadeh {Majid Sarrafzadeh Dblpsxmajidsarrafzadeh}; David A. Knol {David A. Knol Dblpegxfcdg}; Gustavo E. Téllez {Gustavo E. Téllez Dblpgjxccdj}
 Cluster Refinement for Block Placement | Jin Xu {Jin Xu Dblpjhxdcgf}; Pei-Ning Guo {Pei-Ning Guo Dblpefxdffj}; Chung-Kuan Cheng {Chung-Kuan Cheng Dblpcxchungkuancheng}
+@panel The EDA startup experience (panel) | A. K. Kalekos; Mike Murray {Mike Murray Dblpcgxjjc}; Marty Walker {Marty Walker Dblpegxcgbh}; Penny Herscher; Lucio Lanza {Lucio Lanza Dblpdjxejfg}; Peter Odrina; John Cooper; Gerald Langeler
 Computer-Aided Design of Free-Space Opto-Electronic Systems | Steven P. Levitan {Steven P. Levitan Dblpicxfchb}; Philippe J. Marchand {Philippe J. Marchand Dblpbixbjij}; Timothy P. Kurzweg {Timothy P. Kurzweg Dblpihxeacg}; M. A. Rempel {M. A. Rempel Dblpgfxgchi}; Donald M. Chiarulli {Donald M. Chiarulli Dblpcgxbdbc}; C. Fan {C. Fan Dblpdixcbbi}; F. B. McCormick {F. B. McCormick Dblpecxec}
 Hardware/Software Co-Simulation in a VHDL-Based Test Bench Approach | Matthias Bauer {Matthias Bauer Dblpjaxdfiiyd}; Wolfgang Ecker {Wolfgang Ecker Dblpexwolfgangecker}
 Am Embedded System Case Study: The Firm Ware Development Environment for a Multimedia Audio Processor | Clifford Liem {Clifford Liem Dblpahxgfie}; Marco Cornero {Marco Cornero Dblpgexbbjd}; Miguel Santana {Miguel Santana Dblpfjxbdhe}; Pierre G. Paulin {Pierre G. Paulin Dblpcfxgjdc}; Ahmed Amine Jerraya {Ahmed Amine Jerraya Dblpcgxdcd}; Jean-Marc Gentit {Jean-Marc Gentit Dblpjhxgaij}; Jean Lopez {Jean Lopez Dblpfjxffif}; Xavier Figari {Xavier Figari Dblpcdxehba}; Laurent Bergher {Laurent Bergher Dblpbhxebg}

@@ -1,7 +1,7 @@
 # DAC 1968
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 ACCLAIM - a computer aided design system | Miles D. Aakhus {Miles D. Aakhus Dblphdxbajic}; D. Michael Seeman {D. Michael Seeman Dblpjjxbajic}; Donna C. Mazzola {Donna C. Mazzola Dblphgxbajia}; Eugene J. Ptak {Eugene J. Ptak Dblpcdxbajic}
 A syntax-directed logic simulator | Charles M. Allen {Charles M. Allen Dblpbixbajib}; Donald D. Givone {Donald D. Givone Dblpggxdafg}; William M. Horner {William M. Horner Dblpefxbajic}; Robert W. Snelsire {Robert W. Snelsire Dblpjexbajia}

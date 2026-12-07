@@ -1,7 +1,7 @@
 # DAC 2022
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 1 records with no authors.
 QuantumNAT: quantum noise-aware training with noise injection, quantization and normalization | Hanrui Wang {Hanrui Wang Dblpcbexjibjyc}; Jiaqi Gu {Jiaqi Gu Dblpbehxbbjayc}; Yongshan Ding {Yongshan Ding Dblpgexdjabyb}; Zirui Li {Zirui Li Dblpgbxeafj}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}; David Z. Pan {David Z. Pan Dblppxdavidzhigangpan}; Song Han {Song Han Dblpiaxiagyd}
 Optimizing quantum circuit synthesis for permutations using recursion | Cynthia Chen {Cynthia Chen Dblpfbxicec}; Bruno Schmitt {Bruno Schmitt Dblpbjfxebec}; Helena Zhang {Helena Zhang Dblpdcexfcid}; Lev S. Bishop {Lev S. Bishop Dblpdcexfbaf}; Ali Javadi-Abhari {Ali Javadi-Abhari Dblpbegxjfjf}

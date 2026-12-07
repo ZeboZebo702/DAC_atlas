@@ -1,7 +1,7 @@
 # DAC 2019
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 LAMA: Link-Aware Hybrid Management for Memory Accesses in Emerging CPU-FPGA Platforms | Liang Feng {Liang Feng Dblpahxfgibyb}; Jieru Zhao {Jieru Zhao Dblpcbbxaahi}; Tingyuan Liang {Tingyuan Liang Dblpcagxjbah}; Sharad Sinha {Sharad Sinha Dblpcexjjhi}; Wei Zhang {Wei Zhang Dblpbaxeggbybc}
 Thread Weaving: Static Resource Scheduling for Multithreaded High-Level Synthesis | Hsuan Hsiao {Hsuan Hsiao Dblpbifxfiaj}; Jason Helge Anderson {Jason Helge Anderson Dblpegxehfd}

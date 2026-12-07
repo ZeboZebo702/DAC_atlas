@@ -1,11 +1,11 @@
 # DAC 1980
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 # dblp lists this paper twice, kept once: A hierarchical approach for layout versus circuit consistency check
 Chairman's introduction | Edwin B. Hassler Jr. {Edwin B. Hassler Jr. Dblpiaxbajha}
-Keynote speaker | Jerrier A. Haddad {Jerrier A. Haddad Dblpghxbajgi}
+@keynote Keynote speaker | Jerrier A. Haddad {Jerrier A. Haddad Dblpghxbajgi}
 The evolution of design automation to meet the challanges of VLSI | Lawrence M. Rosenberg {Lawrence M. Rosenberg Dblpicxbajgh}
 A generalized channel router | David W. Hightower {David W. Hightower Dblpghxcefg}; Robert L. Boyd {Robert L. Boyd Dblpbbxbajhb}
 A "grid-free" channel router | Koji Sato {Koji Sato Dblpchxgjcg}; Hiroyoshi Shimoyama {Hiroyoshi Shimoyama Dblpbixbajgj}; Takao Nagai {Takao Nagai Dblpjhxbajgh}; Masaru Ozaki {Masaru Ozaki Dblpfgxbacj}; Toshihiko Yahara {Toshihiko Yahara Dblpbdxfbcb}

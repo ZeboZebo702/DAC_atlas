@@ -1,7 +1,7 @@
 # DAC 2010
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 EDA challenges and options: investing for the future | Ruchir Puri {Ruchir Puri Dblpiexbhec}; William H. Joyner {William H. Joyner Dblpahxbgb}; Raj Jammy {Raj Jammy Dblpiexidbe}; Ahmed Jerraya {Ahmed Jerraya Dblpedxibii}; Jan M. Rabaey {Jan M. Rabaey Dblprxjmrabaey}; Walden C. Rhines {Walden C. Rhines Dblpcexbddh}; Leon Stok {Leon Stok Dblpaixefhb}
 Post-silicon validation challenges: how EDA and academia can help | Jagannath Keshava {Jagannath Keshava Dblphgxdbha}; Nagib Hakim {Nagib Hakim Dblpibxfjbi}; Chinna Prudvi {Chinna Prudvi Dblpbbxidbe}

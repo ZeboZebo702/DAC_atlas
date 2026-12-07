@@ -1,9 +1,11 @@
 # DAC 1981
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 1 records with no authors.
+# added (not in dblp): Keynote speaker (Crossref)
 # dblp lists this paper twice, kept once: The role of engineering in the evolving technology/automation interface
+@keynote Keynote speaker | H. D. Toombs
 CAD for military systems, an essential link to LSI, VLSI and VHSIC technology | Randolph Reitmeyer Jr. {Randolph Reitmeyer Jr. Dblpfjxbajha}
 Recent developments in representation in the science of design | Charles M. Eastman {Charles M. Eastman Dblpexcharlesmeastman}
 The Hughes Automated Layout System - automated LSI/VLSI layout based on channel routing | G. Persky {G. Persky Dblpcjxfcgh}; C. Enger {C. Enger Dblpifxbajgj}; D. M. Selove {D. M. Selove Dblpeaxhihh}

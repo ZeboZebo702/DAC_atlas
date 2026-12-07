@@ -1,7 +1,7 @@
 # DAC 2004
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 EDA: this is serious business | Robert Dahlberg {Robert Dahlberg Dblpahxgbjg}; Kurt Keutzer {Kurt Keutzer Dblpkxkurtkeutzer}; R. Bingham {R. Bingham Dblphaxfded}; Aart J. de Geus {Aart J. de Geus Dblpecxdbhb}; Walden C. Rhines {Walden C. Rhines Dblpcexbddh}
 Design optimizations for microprocessors at low temperature | Arman Vassighi {Arman Vassighi Dblpjexcbjj}; Ali Keshavarzi {Ali Keshavarzi Dblpcaxebbd}; Siva G. Narendra {Siva G. Narendra Dblpadxfhaj}; Gerhard Schrom {Gerhard Schrom Dblpfexcecb}; Yibin Ye {Yibin Ye Dblpaixddge}; Seri Lee {Seri Lee Dblpaexeeeg}; Greg Chrysler {Greg Chrysler Dblpdgxbihe}; Manoj Sachdev {Manoj Sachdev Dblpifxcjcd}; Vivek De {Vivek De Dblpjhxddde}

@@ -1,7 +1,7 @@
 # DAC 1972
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Estimating software development schedules and costs | Richard E. Merwin {Richard E. Merwin Dblpghxgdj}
 A mental health project programmed and designed with the aid of interactive computer graphics | Kaiman Lee {Kaiman Lee Dblpgexbajhi}; Robert Correira {Robert Correira Dblpeixbajhj}; Owen F. Hackett Jr. {Owen F. Hackett Jr. Dblpfaxbajhh}

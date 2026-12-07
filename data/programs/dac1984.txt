@@ -1,8 +1,9 @@
 # DAC 1984
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): MICON: A Knowledge Based Single Board Computer Designer (Crossref)
 An experimental MOS fault simulation program CSASIM | Masato Kawai {Masato Kawai Dblphdxbifa}; John P. Hayes {John P. Hayes Dblpjcxcgci}
 The second generation motis mixed-mode simulator | Chin-Fu Chen {Chin-Fu Chen Dblpaexfgia}; Chi-Yuan Lo {Chi-Yuan Lo Dblphhxgjhe}; Hao N. Nham {Hao N. Nham Dblpiexefdc}; Prasad Subramaniam {Prasad Subramaniam Dblpdexcddh}
 STAFAN: An alternative to fault simulation | Sunil K. Jain {Sunil K. Jain Dblpffxcdge}; Vishwani D. Agrawal {Vishwani D. Agrawal Dblpfjxcief}
@@ -92,6 +93,7 @@ Switch-level delay models for digital MOS VLSI | John K. Ousterhout {John K. Ous
 An MOS digital network model on a modified thevenin equivalent for logic simulation | Tsuyoshi Takahashi {Tsuyoshi Takahashi Dblphcxchbj}; Satoshi Kojima {Satoshi Kojima Dblpeaxbajgi}; Osamu Yamashiro {Osamu Yamashiro Dblpfjxcfcj}; Kazuhiko Eguchi {Kazuhiko Eguchi Dblpifxdcfb}; Hideki Fukuda {Hideki Fukuda Dblpjbxecjg}
 The VHSIC hardware description language (VHDL) program | Al Dewey {Al Dewey Dblpebxbajha}
 Phled45: An enhanced version of caesar supporting 45° geometries | Ann R. Lanfri {Ann R. Lanfri Dblpafxbajhb}
+MICON: A Knowledge Based Single Board Computer Designer | W. P. Birmingham {William P. Birmingham Dblpgjxbjcj}; D. P. Siewiorek {Daniel P. Siewiorek Dblpfaxiec}
 MGX: An integrated symbolic layout system for VLSI | Masaru Ozaki {Masaru Ozaki Dblpfgxbacj}; Miho Watanabe {Miho Watanabe Dblpbcxbbfc}; Morio Kakinuma {Morio Kakinuma Dblpdfxbajha}; Mikio Ikeda {Mikio Ikeda Dblpicxgbda}; Koji Sato {Koji Sato Dblpchxgjcg}
 UTMC's LSI CAD system - highland | K. Anderson {K. Anderson Dblphfxecde}; R. Powell {R. Powell Dblpgcxbajgj}
 The mimola design system: Tools for the design of digital processors | Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}

@@ -1,0 +1,21 @@
+# Items of the DAC proceedings that dblp does not list, added by hand. Read by tools/import_dblp.py.
+# Found by comparing every DAC year with Crossref (2026-12-07); the rest of the differences are front matter.
+# Columns (TAB): year, kind (paper, keynote, talk, panel), title, people as printed (";"), pages, doi, note
+# Names are written as Crossref gives them; an obvious typo is corrected and said in the note.
+1997	panel	An executive view of the EDA industry (panel)	A. Richard Newton;Mike Murray;Joseph Costello;Aart de Geus;William Herman;Gerald Hsu;Keith Lobo;Walden Rhines	1	10.1145/266021.266024	Crossref
+1997	panel	Low-power design tools: where is the impact? (panel)	Jan M. Rabaey;Nanette Collins;Bill Bell;Jerry Frenkil;Vassilios Gerousis;Massoud Pedram;Deo Singh;Jim Sproch	82	10.1145/266021.266039	Crossref; title dashes tidied
+1997	panel	Physical design and synthesis (panel)	Richard Bushroe;Massoud Pedram;Raul Camposano;Giovanni De Micheli;Antun Domic;Chi-Ping Hsu;Michael Jackson	238-239	10.1145/266021.266076	Crossref
+1997	panel	Challenges in worldwide IP reuse (panel with embedded tutorial)	Rita Glover;Takahide Inoue;John Teets;Doug Fairbairn;Larry Cooke;Steve Schulz;Raj Raghavan;Jean-Louis Bories;Wally Rhines	401-402	10.1145/266021.266179	Crossref
+1997	panel	Hardware/software co-verification (panel)	Gary Smith;Willis Hendley;Michel Courtoy;Marion Kenefick;Brian Bailey;Kurt Keutzer;Amr Mohsen;Richard Moseley;Jim Rowson;Geoff Bunza	484-485	10.1145/266021.266207	Crossref
+1997	panel	The next-generation HDL (panel)	Richard Goering;Nanette Collins;Steven E. Schulz;Kurt Keutzer;James A. Rowson;Larry Saunders;Alberto Sangiovanni-Vincentelli;Maq Mannan;Gérard Berry	552	10.1145/266021.266282	Crossref; Crossref: Steven E. Shulz
+1997	panel	The road ahead in CPLD & FPGA design methodology (panel)	Rhondalee Rohleder;John Birkner;Don Faria;Steve Golson;Robert K. Beachler;Bruce Kleinman;Mike Dini;Bob Donaldson;Davie Kohlmeier	626	10.1145/266021.266302	Crossref
+1997	panel	Noise and signal integrity in deep submicron design (panel)	William E. Guthrie;Massoud Pedram;Wayne Dai;Rakesh Chadha;Jason Cong;Charlie Xiaoli Huang;Anirudh Devgan;Tom Mozdzen;Andrew Yang	720-721	10.1145/266021.266352	Crossref; Crossref: "Nosie", Massaud Pedram, Andreq Yang
+1997	panel	The EDA startup experience (panel)	A. K. Kalekos;Mike Murray;Marty Walker;Penny Herscher;Lucio Lanza;Peter Odrina;John Cooper;Gerald Langeler	766-767	10.1145/266021.266368	Crossref
+2000	keynote	First-time-right silicon, but to the right specification (keynote address)	Theo A. C. M. Claasen		10.1145/337292.337294	Crossref; Crossref title: First-time-right si but to the right specification
+2000	keynote	System design challenges in the post-PC era (keynote address)	Hugo De Man		10.1145/337292.337296	Crossref
+2015	paper	Boolean logic optimization in majority-inverter graphs	Luca Amarù;Pierre-Emmanuel Gaillardon;Giovanni De Micheli	1-6	10.1145/2744769.2744806	Crossref
+2023	paper	Late Breaking Results: PyAIE: A Python-based Programming Framework for Versal ACAP Platforms	Hongzheng Tian;Shining Yang;Yoonha Cha;Sitao Huang	1-2	10.1109/DAC56929.2023.10247843	Crossref
+2026	paper	Late Breaking Results: "Describing" Your Way to a Functional Microfluidic Chip	Yushen Zhang;Louis Dickgießer;Siyuan Liang;Tsun-Ming Tseng;Shigeru Yamashita;Tsung-Yi Ho;Ulf Schlichtmann	1-2	10.1145/3770743.3807695	Crossref
+1981	keynote	Keynote speaker	H. D. Toombs	2	10.1109/DAC.1981.1585324	Crossref
+1984	paper	MICON: A Knowledge Based Single Board Computer Designer	W. P. Birmingham;D. P. Siewiorek	565-571	10.1109/DAC.1984.1585854	Crossref
+1988	paper	Experience with the VHDL environment	M. Loughzail;M. Cote;M. Aboulhamid;E. Cerny	28-33	10.1109/DAC.1988.14730	Crossref

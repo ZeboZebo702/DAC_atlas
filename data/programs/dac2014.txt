@@ -1,7 +1,7 @@
 # DAC 2014
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Verification of Non-Mainline Functions in Todays Processor Chips | Johannes Koesters {Johannes Koesters Dblpbefxjcja}; Alex Goryachev {Alex Goryachev Dblpdixbaage}
 Validation of SoC Firmware-Hardware Flows: Challenges and Solution Directions | Yael Abarbanel {Yael Abarbanel Dblpibxfjih}; Eli Singerman {Eli Singerman Dblpidxggih}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
