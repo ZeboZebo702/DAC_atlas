@@ -3,12 +3,14 @@
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
 # GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): Experience with the VHDL environment (Crossref)
 Future Developments in Information Technology (abstract) | Ian M. Ross {Ian M. Ross Dblpahxeig}
 Twenty-Five Years of Electronic Design Automation | A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}
 An Automated BIST Approach for General Sequential Logic Synthesis | Charles E. Stroud {Charles E. Stroud Dblpecxdfci}
 Automatic Insertion of BIST Hardware Using VHDL | Kwanghyun Kim {Kwanghyun Kim Dblpjfxdfbj}; Joseph G. Tront {Joseph G. Tront Dblphfxcicb}; Dong Sam Ha {Dong Sam Ha Dblpfcxbfbh}
 VLSI Design Synthesis with Testability | Catherine H. Gebotys {Catherine H. Gebotys Dblpaaxdibi}; Mohamed I. Elmasry {Mohamed I. Elmasry Dblpfjxdade}
 A Defect-Tolerant and Fully Testable PLA | Norbert Wehn {Norbert Wehn Dblpeixgjia}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}; K. Caesar {K. Caesar Dblpggxcbef}; P. Mann {P. Mann Dblpiixbdch}; A. Roth {A. Roth Dblpfbxcdca}
+Experience with the VHDL environment | M. Loughzail; M. Cote; M. Aboulhamid; E. Cerny {Eduard Cerny Dblpeexgde}
 The Role of VHDL in the MCC CAD System | Ramón D. Acosta {Ramón D. Acosta Dblpegxbgeb}; Mark Alexandre {Mark Alexandre Dblpcaxddhf}; Gary Imken {Gary Imken Dblpjhxdhig}; Bill Read {Bill Read Dblpedxegee}
 VHDL: A Call for Standards | David R. Coelho {David R. Coelho Dblpfixdcfd}
 Verification of VHDL Designs Using VAL | Larry M. Augustin {Larry M. Augustin Dblpfhxejdg}; Benoit A. Gennart {Benoit A. Gennart Dblpfjxcgia}; Youm Huh {Youm Huh Dblpeexcjbe}; David C. Luckham {David C. Luckham Dblpjcxdhgd}; Alec G. Stanculescu {Alec G. Stanculescu Dblphaxbgid}

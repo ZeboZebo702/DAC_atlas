@@ -1718,6 +1718,7 @@ edition,year,kind,title,people,session,programme
 25,1988,paper,Automatic Insertion of BIST Hardware Using VHDL,Kwanghyun Kim; Joseph G. Tront; Dong Sam Ha,,dac1988.txt
 25,1988,paper,VLSI Design Synthesis with Testability,Catherine H. Gebotys; Mohamed I. Elmasry,,dac1988.txt
 25,1988,paper,A Defect-Tolerant and Fully Testable PLA,Norbert Wehn; Manfred Glesner; K. Caesar; P. Mann; A. Roth,,dac1988.txt
+25,1988,paper,Experience with the VHDL environment,M. Loughzail; M. Cote; M. Aboulhamid; Eduard Cerny,,dac1988.txt
 25,1988,paper,The Role of VHDL in the MCC CAD System,Ramón D. Acosta; Mark Alexandre; Gary Imken; Bill Read,,dac1988.txt
 25,1988,paper,VHDL: A Call for Standards,David R. Coelho,,dac1988.txt
 25,1988,paper,Verification of VHDL Designs Using VAL,Larry M. Augustin; Benoit A. Gennart; Youm Huh; David C. Luckham; Alec G. Stanculescu,,dac1988.txt

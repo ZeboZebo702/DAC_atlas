@@ -26,7 +26,7 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   `tools/import_dblp.py` turns it into one text file per year in [`data/programs/`](data/programs/).
   Panels and keynotes are marked as such and counted apart from the papers; records with no authors are left out.
 - **Papers that dblp misses**: every year that Crossref (the DOI registry of the ACM and IEEE proceedings)
-  holds was compared with dblp, title by title. Four papers (1984, 2015, and Late Breaking Results of 2023
+  holds was compared with dblp, title by title. Five papers (1984, 1988, 2015, and Late Breaking Results of 2023
   and 2026), nine panels of 1997 and three keynotes (1981, 2000) are missing in dblp and are added from
   Crossref: they are listed in [`data/additions.tsv`](data/additions.tsv). Crossref has no records for
   DAC 1973-1975 and 1977.
