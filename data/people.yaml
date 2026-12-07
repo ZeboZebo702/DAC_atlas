@@ -10,7 +10,17 @@
 #
 # confidence: high / medium / low.  evidence: what we checked, in one line.
 
-same: []
+same:
+  # Names printed without a dblp id (speakers, chairs, papers found only in Crossref or the programme)
+  # that are surely one dblp person of DAC: same surname and first name, and a shared co-author or
+  # no namesake in dblp (common short names like 'Wei Chen' are left apart). Found 2026-12-07.
+  - {ids: [name:chi-ping-hsu-dblpbixccgj, name:chi-ping-hsu], confidence: high, evidence: "speaker or chair 'Chi-Ping Hsu' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
+  - {ids: [name:larry-cooke-dblpagxbajhc, name:larry-cooke], confidence: high, evidence: "speaker or chair 'Larry Cooke' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
+  - {ids: [name:larry-f-saunders-dblpcigxjbjb, name:larry-saunders], confidence: high, evidence: "speaker or chair 'Larry Saunders' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
+  - {ids: [name:rakesh-chadha-dblpgfxdihf, name:rakesh-chadha], confidence: high, evidence: "speaker or chair 'Rakesh Chadha' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
+  - {ids: [name:steve-golson-dblphaxdd, name:steve-golson], confidence: high, evidence: "speaker or chair 'Steve Golson' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
+  - {ids: [name:vassilios-gerousis-dblphaxgjhg, name:vassilios-gerousis], confidence: high, evidence: "speaker or chair 'Vassilios Gerousis' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
+  - {ids: [name:william-j-herman-dblpdgxbajhb, name:william-herman], confidence: high, evidence: "speaker or chair 'William Herman' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
 different: []
 
 info:

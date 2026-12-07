@@ -2970,7 +2970,7 @@ edition,year,kind,title,people,session,programme
 33,1996,paper,Hot-Carrier Reliability Enhancement via Input Reordering and Transistor Sizing,Aurobindo Dasgupta; Ramesh Karri,,dac1996.txt
 33,1996,paper,A Methodology for Concurrent Fabrication Process/Cell Library Optimization,Arun N. Lokanathan; Jay B. Brockman; John E. Renaud,,dac1996.txt
 33,1996,paper,Computing Parametric Yield Adaptively Using Local Linear Models,Mien Li; Linda S. Milor,,dac1996.txt
-34,1997,panel,An executive view of the EDA industry (panel),Richard Newton; Mike Murray; Joseph B. Costello; Aart J. de Geus; William Herman; Gerald Hsu; Keith Lobo; Walden C. Rhines,,dac1997.txt
+34,1997,panel,An executive view of the EDA industry (panel),Richard Newton; Mike Murray; Joseph B. Costello; Aart J. de Geus; William J. Herman; Gerald Hsu; Keith Lobo; Walden C. Rhines,,dac1997.txt
 34,1997,paper,An Improved Algorithm for Minimum-Area Retiming,Naresh Maheshwari; Sachin S. Sapatnekar,,dac1997.txt
 34,1997,paper,Efficient Latch Optimization Using Exclusive Sets,Ellen Sentovich; Horia Toma; Gérard Berry,,dac1997.txt
 34,1997,paper,Sequence Compaction for Probabilistic Analysis of Finite-State Machines,Diana Marculescu; Radu Marculescu; Massoud Pedram,,dac1997.txt
@@ -3073,7 +3073,7 @@ edition,year,kind,title,people,session,programme
 34,1997,paper,Hierarchical Test Generation and Design for Testability of ASPPs and ASIPs,Indradeep Ghosh; Anand Raghunathan; Niraj K. Jha,,dac1997.txt
 34,1997,paper,Frequency-Domain Compatibility in Digital Filter BIST,Laurence Goodby; Alex Orailoglu,,dac1997.txt
 34,1997,paper,A Scheme for Integrated Controller-Datapath Fault Testing,Mehrdad Nourani; Joan Carletta; Christos A. Papachristou,,dac1997.txt
-34,1997,panel,The next-generation HDL (panel),Richard Goering; Nanette Collins; Steven E. Schulz; Kurt Keutzer; James A. Rowson; Larry Saunders; Alberto L. Sangiovanni-Vincentelli; Maq Mannan; Gérard Berry,,dac1997.txt
+34,1997,panel,The next-generation HDL (panel),Richard Goering; Nanette Collins; Steven E. Schulz; Kurt Keutzer; James A. Rowson; Larry F. Saunders; Alberto L. Sangiovanni-Vincentelli; Maq Mannan; Gérard Berry,,dac1997.txt
 34,1997,paper,Executable Workflows: A Paradigm for Collaborative Design on the Internet,Hemang Lavana; Amit Khetawat; Franc Brglez; Krzysztof Kozminski,,dac1997.txt
 34,1997,paper,Electronic Component Information Exchange (ECIX),Donald R. Cottrell,,dac1997.txt
 34,1997,paper,Modeling Design Tasks and Tools: The Link Between Product and Flow Model,Bernd Schürmann; Joachim Altmeyer,,dac1997.txt
