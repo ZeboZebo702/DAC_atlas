@@ -1,7 +1,7 @@
 # DAC 2018
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Ensemble learning for effective run-time hardware-based malware detection: a comprehensive analysis and classification | Hossein Sayadi {Hossein Sayadi Dblpbfhxijfi}; Nisarg Patel {Nisarg Patel Dblpbhjxdecb}; Sai Manoj P. D. {Sai Manoj P. D. Dblpbchxjafi}; Avesta Sasan {Avesta Sasan Dblpidxhdfg}; Setareh Rafatirad {Setareh Rafatirad Dblpjjxhbbf}; Houman Homayoun {Houman Homayoun Dblpgdxdabc}
 Deepsecure: scalable provably-secure deep learning | Bita Darvish Rouhani {Bita Darvish Rouhani Dblpbfhxjcce}; M. Sadegh Riazi {M. Sadegh Riazi Dblpbibxjbib}; Farinaz Koushanfar {Farinaz Koushanfar Dblpkxfarinazkoushanfar}

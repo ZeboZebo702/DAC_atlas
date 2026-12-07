@@ -1,8 +1,10 @@
 # DAC 2023
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): Late Breaking Results: PyAIE: A Python-based Programming Framework for Versal ACAP Platforms (Crossref)
+Late Breaking Results: PyAIE: A Python-based Programming Framework for Versal ACAP Platforms | Hongzheng Tian; Shining Yang; Yoonha Cha; Sitao Huang {Sitao Huang Dblpbcgxdeia}
 Architecting Selective Refresh based Multi-Retention Cache for Heterogeneous System (ARMOUR) | Sukarn Agarwal {Sukarn Agarwal Dblpbjbxgihj}; Shounak Chakraborty {Shounak Chakraborty Dblpbfgxifgfyb}; Magnus Själander {Magnus Själander Dblpfdxbhch}
 PertNAS: Architectural Perturbations for Memory-Efficient Neural Architecture Search | Afzal Ahmad {Afzal Ahmad Dblpcajxbffiyb}; Zhiyao Xie {Zhiyao Xie Dblpccjxedgb}; Wei Zhang {Wei Zhang Dblpbaxeggbybc}
 Cryogenic In-Memory Matrix-Vector Multiplication using Ferroelectric Superconducting Quantum Interference Device (FE-SQUID) | Shamiul Alam {Shamiul Alam Dblpchixaaii}; Jack Hutchins {Jack Hutchins Dblpddcxjhai}; Md. Shafayat Hossain {Md. Shafayat Hossain Dblpjhxbbehd}; Kai Ni {Kai Ni Dblpegxdibfye}; Vijaykrishnan Narayanan {Vijaykrishnan Narayanan Dblpvxnarayananvijaykrishnan}; Ahmedullah Aziz {Ahmedullah Aziz Dblpgexbbehd}

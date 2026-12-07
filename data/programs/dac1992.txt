@@ -1,7 +1,7 @@
 # DAC 1992
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Maximum Current Estimation in CMOS Circuits | Harish Kriplani {Harish Kriplani Dblpefxbhig}; Farid N. Najm {Farid N. Najm Dblpnxfaridnnajm}; Ibrahim N. Hajj {Ibrahim N. Hajj Dblpcixdjef}
 Incremental Circuit Simulation Using Waveform Relaxation | Yun-Cheng Ju {Yun-Cheng Ju Dblpgaxgeah}; Resve A. Saleh {Resve A. Saleh Dblpsxresveasaleh}

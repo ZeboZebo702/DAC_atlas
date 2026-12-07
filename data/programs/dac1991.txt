@@ -1,7 +1,7 @@
 # DAC 1991
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Simultaneous Scheduling and Allocation for Cost Constrained Optimal Architectural Synthesis | Catherine H. Gebotys {Catherine H. Gebotys Dblpaaxdibi}; Mohamed I. Elmasry {Mohamed I. Elmasry Dblpfjxdade}
 Synthesis of Application-Specific Multiprocessor Architectures | Shiv Prakash {Shiv Prakash Dblphixgecd}; Alice C. Parker {Alice C. Parker Dblpffxedea}

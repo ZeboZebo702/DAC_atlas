@@ -1,7 +1,7 @@
 # DAC 1987
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 SSIM: A Software Levelized Compiled-Code Simulator | L.-T. Wang {L.-T. Wang Dblpicxbgff}; Nathan E. Hoover {Nathan E. Hoover Dblpeixebah}; Edwin H. Porter {Edwin H. Porter Dblphaxcbdj}; John J. Zasio {John J. Zasio Dblphjxhjf}
 COSMOS: A Compiled Simulator for MOS Circuits | Randal E. Bryant {Randal E. Bryant Dblpbxrebryant}; Derek L. Beatty {Derek L. Beatty Dblpadxdhci}; Karl S. Brace {Karl S. Brace Dblpjexecc}; Kyeongsoon Cho {Kyeongsoon Cho Dblpebxcace}; Thomas J. Sheffler {Thomas J. Sheffler Dblpjhxefgf}

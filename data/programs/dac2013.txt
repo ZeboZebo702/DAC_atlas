@@ -1,7 +1,7 @@
 # DAC 2013
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Mapping on multi/many-core systems: survey of current and emerging trends | Amit Kumar Singh {Amit Kumar Singh Dblpbaxhgehyc}; Muhammad Shafique {Muhammad Shafique Dblpsxmuhammadshafique}; Akash Kumar {Akash Kumar Dblpcjxebe}; Jörg Henkel {Jörg Henkel Dblphxjorghenkel}
 Workload and user experience-aware dynamic reliability management in multicore processors | Pietro Mercati {Pietro Mercati Dblpbdaxbdid}; Andrea Bartolini {Andrea Bartolini Dblpefxbbjd}; Francesco Paterna {Francesco Paterna Dblpbdxhdff}; Tajana Simunic Rosing {Tajana Rosing Dblpsxtajanasimunic}; Luca Benini {Luca Benini Dblpbxlucabenini}

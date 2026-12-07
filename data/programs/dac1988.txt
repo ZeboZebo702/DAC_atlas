@@ -1,7 +1,7 @@
 # DAC 1988
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Future Developments in Information Technology (abstract) | Ian M. Ross {Ian M. Ross Dblpahxeig}
 Twenty-Five Years of Electronic Design Automation | A. Richard Newton {A. Richard Newton Dblpnxarichardnewton}

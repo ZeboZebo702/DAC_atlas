@@ -1,7 +1,7 @@
 # DAC 2016
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Invited - Airtouch: a novel single layer 3D touch sensing system for human/mobile devices interactions | Li Du {Li Du Dblpddxcccf}; Chun-Chen Liu {Chun-Chen Liu Dblpcexccdi}; Adrian Tang {Adrian Tang Dblpgixfeceyc}; Yan Zhang {Yan Zhang Dblpaexddeiyfa}; Yilei Li {Yilei Li Dblpeaxbaifa}; Kye Cheung {Kye Cheung Dblpbiaxdidh}; Mau-Chung Frank Chang {M.-C. Frank Chang Dblpcxmcfrankchang}
 Invited - A 2.2 GHz SRAM with high temperature variation immunity for deep learning application under 28nm | Chun-Chen Liu {Chun-Chen Liu Dblpcexccdi}; Yen-Hsiang Wang {Yen-Hsiang Wang Dblpbhxbabbe}; Yilei Li {Yilei Li Dblpeaxbaifa}; Chien-Heng Wong {Chien-Heng Wong Dblpbcjxajcf}; Tien Pei Chou {Tien Pei Chou Dblpbiaxdicj}; Young-Kai Chen {Young-Kai Chen Dblpegxhjci}; M.-C. Frank Chang {M.-C. Frank Chang Dblpcxmcfrankchang}

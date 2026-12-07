@@ -1,7 +1,7 @@
 # DAC 2009
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 System prototypes: virtual, hardware or hybrid? | Tom Borgstrom {Tom Borgstrom Dblpeexhefa}; Eshel Haritan {Eshel Haritan Dblpjbxecai}; Ron Wilson {Ron Wilson Dblpgaxgfje}; David Abada {David Abada Dblpcfxhefa}; Andrew Dauman {Andrew Dauman Dblpgcxhefa}; Ramesh Chandra {Ramesh Chandra Dblpbfxdhie}; Olivier Mielo {Olivier Mielo Dblpfexhefa}; Chuck Cruse {Chuck Cruse Dblpecxhefa}; Achim Nohl {Achim Nohl Dblpgixcafh}
 Circuit techniques for dynamic variation tolerance | Keith A. Bowman {Keith A. Bowman Dblpaixdagf}; James W. Tschanz {James W. Tschanz Dblpifxfiad}; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj}; Shih-Lien Lu {Shih-Lien Lu Dblpdfxfcjc}; Tanay Karnik {Tanay Karnik Dblpagxegdi}; Vivek De {Vivek De Dblpjhxddde}; Shekhar Y. Borkar {Shekhar Borkar Dblpbxshekharyborkar}

@@ -24,7 +24,12 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
 - **Papers and authors**: from **dblp**, the computer science bibliography (https://dblp.org/db/conf/dac/):
   every paper of the proceedings with its authors, read from the dblp XML dump (https://dblp.org/xml/).
   `tools/import_dblp.py` turns it into one text file per year in [`data/programs/`](data/programs/).
-  Panels are marked as panels and counted apart from the papers; records with no authors are left out.
+  Panels and keynotes are marked as such and counted apart from the papers; records with no authors are left out.
+- **Papers that dblp misses**: every year that Crossref (the DOI registry of the ACM and IEEE proceedings)
+  holds was compared with dblp, title by title. Four papers (1984, 2015, and Late Breaking Results of 2023
+  and 2026), nine panels of 1997 and three keynotes (1981, 2000) are missing in dblp and are added from
+  Crossref: they are listed in [`data/additions.tsv`](data/additions.tsv). Crossref has no records for
+  DAC 1973-1975 and 1977.
 - **Dates and places** of the conferences: the dblp records of the proceedings for 1964-2000, and the
   DAC conference archive (https://dac.com/conference-archive) for 2001-2026.
   They are in [`data/workshops.yaml`](data/workshops.yaml).
@@ -39,7 +44,7 @@ so that every user of dblp gets the fix.
 
 ## Not in yet
 
-- Keynotes and session chairs (dblp lists the papers only).
+- Session chairs, and most keynotes (dblp lists the papers only).
 - Affiliations.
 
 ## One of several conference atlases
@@ -57,6 +62,7 @@ across conferences.
 | `data/atlas.yaml` | settings of this atlas: name, links, texts of the page |
 | `data/programs/dac<year>.txt` | the papers of one conference ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | number, year, dates and place of every DAC |
+| `data/additions.tsv` | papers, panels and keynotes that dblp misses, added from Crossref |
 | `data/people.yaml` | fixes to dblp, and the dblp id of every person |
 | `data/authors.csv` | one line per person: name, papers, co-authors, group |
 | `data/papers.csv` | one line per paper |

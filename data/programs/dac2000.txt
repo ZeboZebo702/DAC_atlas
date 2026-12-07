@@ -1,8 +1,12 @@
 # DAC 2000
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): First-time-right silicon, but to the right specification (keynote address) (Crossref; Crossref title: First-time-right si but to the right specification)
+# added (not in dblp): System design challenges in the post-PC era (keynote address) (Crossref)
+@keynote First-time-right silicon, but to the right specification (keynote address) | Theo A. C. M. Claasen
+@keynote System design challenges in the post-PC era (keynote address) | Hugo De Man {Hugo De Man Dblpaexcdhh}
 A case study of synthesis for industrial-scale analog IP: redesign of the equalizer/filter frontend for an ADSL CODEC | Rodney Phelps {Rodney Phelps Dblpjgxdch}; Michael Krasnicki {Michael Krasnicki Dblpfjxecfg}; Rob A. Rutenbar {Rob A. Rutenbar Dblprxrobarutenbar}; L. Richard Carley {L. Richard Carley Dblpigxcfhc}; James R. Hellums {James R. Hellums Dblpjixeg}
 Optimal RF design using smart evolutionary algorithms | Peter J. Vancorenland {Peter J. Vancorenland Dblpccxgcjc}; Carl De Ranter {Carl De Ranter Dblpdhxfgae}; Michiel Steyaert {Michiel Steyaert Dblpcixehia}; Georges G. E. Gielen {Georges G. E. Gielen Dblphbxdbij}
 CYCLONE: automated design and layout of RF LC-oscillators | Carl De Ranter {Carl De Ranter Dblpdhxfgae}; Bram De Muer {Bram De Muer Dblpbfxbbbhg}; Geert Van der Plas {Geert Van der Plas Dblpcexfbab}; Peter J. Vancorenland {Peter J. Vancorenland Dblpccxgcjc}; Michiel Steyaert {Michiel Steyaert Dblpcixehia}; Georges G. E. Gielen {Georges G. E. Gielen Dblphbxdbij}; Willy M. C. Sansen {Willy M. C. Sansen Dblpiixbcaa}

@@ -1,8 +1,10 @@
 # DAC 2026
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
+# added (not in dblp): Late Breaking Results: "Describing" Your Way to a Functional Microfluidic Chip (Crossref)
+Late Breaking Results: "Describing" Your Way to a Functional Microfluidic Chip | Yushen Zhang {Yushen Zhang Dblpcfixgfbe}; Louis Dickgießer; Siyuan Liang {Siyuan Liang Dblpcafxihghyc}; Tsun-Ming Tseng {Tsun-Ming Tseng Dblpgfxidfi}; Shigeru Yamashita {Shigeru Yamashita Dblpiexihi}; Tsung-Yi Ho {Tsung-Yi Ho Dblpgdxebib}; Ulf Schlichtmann {Ulf Schlichtmann Dblpahxgieb}
 FuseDot: A Multiplication-Fused Dot Product Accelerator for Efficient LLM Inference | Wenju Zhao {Wenju Zhao Dblpbbgxbehi}; Jianhui Yue {Jianhui Yue Dblpcdxgddb}; Pengcheng Yao {Pengcheng Yao Dblpbidxfdgbyb}; Yujia Cui {Yujia Cui Dblpbdbxccfb}; Qinggang Wang {Qinggang Wang Dblpbfxefh}; Yufei Sun {Yufei Sun Dblpgaxdjbeyf}; Jiaqi Zhai {Jiaqi Zhai Dblpjfxjhcg}; Hai Jin {Hai Jin Dblpjixebfg}; Xiaofei Liao {Xiaofei Liao Dblpfgxeeac}
 TDH-GNN: An Efficient Topology-driven Accelerator for Dynamic Heterogeneous GNN | Hui Yu {Hui Yu Dblpcgxgbjaycj}; Wei Zhang {Wei Zhang Dblpbaxeggbybdi}; Ligang He {Ligang He Dblpdgxfgff}; Jin Zhao {Jin Zhao Dblpjhxehgfyd}; Yu Zhang {Yu Zhang Dblpfaxghbych}; Zixiao Wang {Zixiao Wang Dblpbebxbjedyf}
 MASQ: Accelerating Masked Diffusion via Stage-Wise Multi-Precision Quantization | Seeyeon Kim {Seeyeon Kim Dblpdihxagai}; Jaehun Lee {Jaehun Lee Dblpbexice}; Sungyeob Yoo {Sungyeob Yoo Dblpdccxbagc}; Joo-Young Kim {Joo-Young Kim Dblpedxcgajyb}

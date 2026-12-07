@@ -1,7 +1,7 @@
 # DAC 2021
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 Invited: Security Beyond Bulk Silicon: Opportunities and Challenges of Emerging Devices | Lejla Batina {Lejla Batina Dblpghxbjdj}; Rosario Cammarota {Rosario Cammarota Dblpbexjjch}; Nele Mentens {Nele Mentens Dblpcdxdiha}; Ahmad-Reza Sadeghi {Ahmad-Reza Sadeghi Dblpsxahmadrezasadeghi}; Johanna Sepúlveda {Johanna Sepúlveda Dblpijxiiid}; Shaza Zeitouni {Shaza Zeitouni Dblpbdhxjeda}
 HADFL: Heterogeneity-aware Decentralized Federated Learning Framework | Jing Cao {Jing Cao Dblphexidh}; Zirui Lian {Zirui Lian Dblpdafxjfgb}; Weihong Liu {Weihong Liu Dblpijxfbai}; Zongwei Zhu {Zongwei Zhu Dblpidxbbdaa}; Cheng Ji {Cheng Ji Dblpdcxfjiyc}

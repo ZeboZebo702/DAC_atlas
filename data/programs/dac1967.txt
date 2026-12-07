@@ -1,7 +1,7 @@
 # DAC 1967
 # source: https://dblp.org/db/conf/dac/ (dblp XML dump https://dblp.org/xml/, read 2026-12-04)
 # All papers of the proceedings as dblp lists them, in the order of their first pages.
-# GAP: no sessions, session chairs or keynotes (dblp lists the papers only); panels are marked @panel.
+# GAP: no sessions or session chairs (dblp lists the papers only); panels and keynotes are marked @panel / @keynote.
 # Left out: 0 records with no authors.
 A graphics aided drafting system (GRAD) | C. Alaimo {C. Alaimo Dblpggxbajie}
 Designing application versatility into a software package for numerically controlled drafting machines | A. R. Barkocy {A. R. Barkocy Dblpfixbajif}
